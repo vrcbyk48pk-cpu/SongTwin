@@ -32,12 +32,25 @@ trait scores and the 5 closest songs.
 | `index.html` | The page itself: all 4 screens (start, mode, question, result). |
 | `style.css` | All the colours, fonts and the "sticker" look. |
 | `app.js` | Switches screens, keeps score, finds your song twin, sharing, debug panel. |
+| `share-card.js` | Draws your result as a 1080x1920 picture (story size) for the Share button. |
+| `share-preview.png` | An example of that picture. |
 | `data/questions.json` | The two quiz modes, 10 questions each, with the trait effects of every answer. |
 | `data/songs.json` | The song catalog (1,656 songs) with trait scores, tags, the "why it's you" text, genre and release year. The app reads this. |
 | `data/artists.json` | The 184 artists, each with a genre group. |
 | `data/songlist.json` | Which songs we want per artist, with their scores, tags and "why" text. Written by hand. |
 | `scripts/fetch-songs.js` | Looks up the songs from `songlist.json` on iTunes and adds them to `songs.json` (run by hand). |
 | `scripts/check-balance.js` | Simulates thousands of players to check the scoring is fair. |
+
+## Sharing
+
+- **Share** makes a picture of your result (album cover, title, artist, tags, "Why it's you")
+  and opens your phone's share menu with it. Computers that can't share files download the
+  picture instead and show "Image saved".
+- **Copy result link** copies a link like `?r=<songId>&m=today`. Whoever opens it sees that
+  exact result card, marked "A friend's song twin", with a button to take the quiz themselves.
+- The album covers come from Apple's server, which allows other websites to draw them
+  (CORS), so they can go on the picture. If a cover ever fails, the picture uses a free image
+  proxy (images.weserv.nl), and if that fails too, a coloured placeholder cover.
 
 ## How the scoring works
 

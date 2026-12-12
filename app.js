@@ -27,6 +27,8 @@
     reached: 0,     // furthest question you've opened (so you can jump forward again)
     pool: [],
     winner: null,
+    friendView: false, // true when someone opened a shared result link
+    card: null,        // promise of the share picture for the current result
   };
 
   // ---------- Small helpers ----------
@@ -264,6 +266,7 @@
     state.reached = 0;
     state.winner = null;
     state.pool = [];
+    leaveFriendView();
     renderQuestion();
     show('question');
   }
@@ -295,7 +298,16 @@
 
   function renderResult(song) {
     const mode = currentMode();
-    $('#r-label').textContent = mode.resultLabel;
+    const label = state.friendView ? "A friend's song twin" : mode.resultLabel;
+    $('#r-label').textContent = label;
+    // a friend's result: no share buttons, but a big "find your own" button
+    $('#r-share').hidden = state.friendView;
+    $('#r-copy').hidden = state.friendView;
+    $('#r-again').hidden = state.friendView;
+    $('#r-own').hidden = !state.friendView;
+    // start drawing the share picture right away, so it's ready when Share is tapped
+    // (phones only allow sharing straight after a tap, there's no time to wait)
+    state.card = state.friendView || !window.SongTwinCard ? null : window.SongTwinCard.draw(song, 'My song twin');
     $('#r-title').textContent = song.title;
     $('#r-artist').textContent = song.artist;
     $('#r-why').textContent = song.why;
@@ -309,7 +321,13 @@
         width: 600,
         height: 600,
       });
-      img.addEventListener('error', () => cover.replaceChildren(fallbackCover(song)));
+      // crossOrigin: the same picture is used for the share image, and the browser
+      // must load it the same way both times. If Apple refuses, try once without it.
+      img.crossOrigin = 'anonymous';
+      img.addEventListener('error', () => {
+        if (img.crossOrigin) { img.removeAttribute('crossorigin'); img.src = song.artworkUrl; return; }
+        cover.replaceChildren(fallbackCover(song));
+      });
       cover.replaceChildren(img);
     } else {
       cover.replaceChildren(fallbackCover(song));
@@ -321,27 +339,91 @@
   }
 
   // ---------- Share ----------
-  function shareUrl() {
-    return location.origin + location.pathname; // without ?debug=1
+  // Before: Share sent location.origin + location.pathname, which is just the homepage,
+  // so friends only saw the start screen. Now Share sends a PICTURE of your result,
+  // and "Copy result link" copies a link that opens your exact result card.
+
+  /** Link to this exact result: ?r=<songId>&m=<mode> */
+  function resultUrl(song = state.winner) {
+    return `${location.origin}${location.pathname}?r=${encodeURIComponent(song.id)}&m=${encodeURIComponent(state.mode)}`;
+  }
+
+  function fileName(song) {
+    const slug = `${song.title}-${song.artist}`.toLowerCase().normalize('NFKD')
+      .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+    return `songtwin-${slug || 'result'}.png`;
+  }
+
+  function download(blob, name) {
+    const url = URL.createObjectURL(blob);
+    const a = el('a', { href: url, download: name });
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
   }
 
   async function share() {
     const song = state.winner;
     if (!song) return;
-    const text = `My song twin is ${song.title} by ${song.artist}. Find yours:`;
-    const url = shareUrl();
+    const button = $('#r-share');
+    button.disabled = true;
+    try {
+      if (!state.card && window.SongTwinCard) state.card = window.SongTwinCard.draw(song, 'My song twin');
+      const { blob } = await state.card;
+      const file = new File([blob], fileName(song), { type: 'image/png' });
+      const text = `My song twin is ${song.title} by ${song.artist}`;
 
-    if (navigator.share) {
-      try {
-        await navigator.share({ title: 'SongTwin', text, url });
-        return;
-      } catch (err) {
-        if (err.name === 'AbortError') return; // user closed the share sheet
-        // anything else: fall through to copying
+      // Phones (and Safari on Mac) can share files. Most desktop browsers can't.
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        try {
+          await navigator.share({ files: [file], text });
+          return;
+        } catch (err) {
+          if (err.name === 'AbortError') return; // user closed the share sheet
+          // anything else: save the picture instead
+        }
       }
+      download(blob, file.name);
+      toast('Image saved');
+    } catch (err) {
+      console.error(err);
+      toast('Could not make the image. Sorry!');
+    } finally {
+      button.disabled = false;
     }
-    const ok = await copyText(`${text} ${url}`);
-    toast(ok ? 'Copied! Paste it in the group chat.' : 'Could not copy. Sorry!');
+  }
+
+  async function copyLink() {
+    if (!state.winner) return;
+    const ok = await copyText(resultUrl());
+    toast(ok ? 'Link copied!' : 'Could not copy. Sorry!');
+  }
+
+  // ---------- Shared result links (?r=<songId>&m=<mode>) ----------
+  /** If the page was opened with a result link, show that result card. */
+  function openSharedResult() {
+    const params = new URLSearchParams(location.search);
+    const song = state.songs.find((s) => s.id === params.get('r'));
+    const mode = params.get('m');
+    if (!song || !state.modes[mode]) return false;
+    state.mode = mode;
+    state.winner = song;
+    state.friendView = true;
+    renderResult(song);
+    show('result');
+    return true;
+  }
+
+  /** Back to normal: forget the shared result and take ?r=&m= out of the address bar. */
+  function leaveFriendView() {
+    if (!state.friendView) return;
+    state.friendView = false;
+    const params = new URLSearchParams(location.search);
+    params.delete('r');
+    params.delete('m');
+    const query = params.toString();
+    history.replaceState(null, '', location.pathname + (query ? `?${query}` : ''));
   }
 
   async function copyText(text) {
@@ -463,7 +545,7 @@
   function bindEvents() {
     $('#btn-start').addEventListener('click', () => show('mode'));
     document.querySelectorAll('[data-action="home"]').forEach((b) =>
-      b.addEventListener('click', () => { state.mode = null; show('start'); })
+      b.addEventListener('click', () => { leaveFriendView(); state.mode = null; show('start'); })
     );
     document.querySelectorAll('[data-mode]').forEach((b) =>
       b.addEventListener('click', () => startMode(b.dataset.mode))
@@ -471,6 +553,8 @@
     $('#q-back').addEventListener('click', goBack);
     $('#q-next').addEventListener('click', goNext);
     $('#r-share').addEventListener('click', share);
+    $('#r-copy').addEventListener('click', copyLink);
+    $('#r-own').addEventListener('click', () => { leaveFriendView(); state.mode = null; show('mode'); });
     $('#r-again').addEventListener('click', () => { state.mode = null; show('mode'); });
   }
 
@@ -483,6 +567,7 @@
       ]);
       state.songs = songs.filter((s) => s.traits); // skip songs that aren't scored yet
       state.modes = modes;
+      openSharedResult();
       updateDebug();
     } catch (err) {
       console.error(err);
