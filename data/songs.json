@@ -7,9 +7,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/dd/fd/a0ddfd72-ee9e-f046-6466-a5dbefc696fa/26UM1IM21436.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/patient-zero/6814997249?i=6814997425&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 5,
-      "social": 4,
+      "social": 3,
       "romance": 5,
       "drama": 6
     },
@@ -28,11 +28,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/57/5f/fe575f85-b843-e190-b043-2605d5f6ec59/14UMGIM34830.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/shake-it-off/1445881848?i=1445882199&uo=4",
     "traits": {
-      "energy": 9,
+      "energy": 10,
       "happiness": 10,
-      "social": 9,
-      "romance": 1,
-      "drama": 3
+      "social": 10,
+      "romance": 0,
+      "drama": 2
     },
     "tags": [
       "Unbothered",
@@ -49,11 +49,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/3d/ab/493dab54-f920-9043-6181-80993b8116c9/19UMGIM53909.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/cruel-summer/1468058165?i=1468058171&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
-      "social": 8,
-      "romance": 7,
-      "drama": 8
+      "social": 9,
+      "romance": 8,
+      "drama": 9
     },
     "tags": [
       "Summer crush",
@@ -74,7 +74,7 @@
       "happiness": 7,
       "social": 6,
       "romance": 7,
-      "drama": 8
+      "drama": 9
     },
     "tags": [
       "Self-aware",
@@ -92,8 +92,8 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/love-story-taylors-version/1552791073?i=1552791427&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 8,
-      "social": 7,
+      "happiness": 9,
+      "social": 8,
       "romance": 10,
       "drama": 5
     },
@@ -112,10 +112,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/59/13/5c/59135ccc-8425-415c-7f89-8aeada60088e/22UM1IM22440.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/anti-hero/1650841512?i=1650841515&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 4,
+      "energy": 4,
+      "happiness": 3,
       "social": 5,
-      "romance": 2,
+      "romance": 0,
       "drama": 6
     },
     "tags": [
@@ -134,10 +134,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/you-need-to-calm-down/1468058165?i=1468058704&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 8,
-      "social": 7,
-      "romance": 2,
-      "drama": 4
+      "happiness": 9,
+      "social": 8,
+      "romance": 0,
+      "drama": 3
     },
     "tags": [
       "Unbothered",
@@ -154,10 +154,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/57/5f/fe575f85-b843-e190-b043-2605d5f6ec59/14UMGIM34830.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/wildest-dreams/1445881848?i=1445882363&uo=4",
     "traits": {
-      "energy": 4,
+      "energy": 3,
       "happiness": 5,
-      "social": 3,
-      "romance": 8,
+      "social": 2,
+      "romance": 9,
       "drama": 6
     },
     "tags": [
@@ -176,10 +176,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/bad-blood/1445881848?i=1445882358&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 3,
+      "happiness": 2,
       "social": 6,
       "romance": 0,
-      "drama": 9
+      "drama": 10
     },
     "tags": [
       "Petty",
@@ -199,8 +199,8 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 9,
-      "drama": 8
+      "romance": 10,
+      "drama": 9
     },
     "tags": [
       "Obsessed",
@@ -218,9 +218,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/style/1445881848?i=1445882179&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 7,
+      "happiness": 8,
       "social": 5,
-      "romance": 8,
+      "romance": 9,
       "drama": 5
     },
     "tags": [
@@ -239,9 +239,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/look-what-you-made-me-do/1440933849?i=1440934255&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 4,
+      "happiness": 3,
       "social": 5,
-      "romance": 1,
+      "romance": 0,
       "drama": 10
     },
     "tags": [
@@ -281,9 +281,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/new-rules/1228739599?i=1228739609&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
-      "social": 8,
-      "romance": 3,
+      "happiness": 8,
+      "social": 9,
+      "romance": 2,
       "drama": 6
     },
     "tags": [
@@ -301,11 +301,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/dd/af/ea/ddafeab5-797a-5b6f-7735-f96c537b45e0/5054197894091.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/houdini/1714502820?i=1714502827&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 8,
-      "social": 7,
+      "energy": 9,
+      "happiness": 9,
+      "social": 8,
       "romance": 6,
-      "drama": 4
+      "drama": 3
     },
     "tags": [
       "Dance floor",
@@ -322,10 +322,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/54/2d/c1542d45-c6c2-12ca-7308-6eacd762c562/190295807870.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/be-the-one/1228739599?i=1228739603&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 6,
-      "social": 4,
-      "romance": 8,
+      "social": 3,
+      "romance": 9,
       "drama": 5
     },
     "tags": [
@@ -344,10 +344,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/love-again/1538003494?i=1538004007&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 8,
+      "happiness": 9,
       "social": 6,
-      "romance": 8,
-      "drama": 4
+      "romance": 9,
+      "drama": 3
     },
     "tags": [
       "Healed era",
@@ -364,11 +364,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c0/54/97/c05497aa-c19f-bf4f-de29-71edf30fbefb/075679688767.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/dance-the-night/1689238301?i=1689238922&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 8,
-      "social": 8,
-      "romance": 4,
-      "drama": 4
+      "energy": 9,
+      "happiness": 9,
+      "social": 9,
+      "romance": 3,
+      "drama": 3
     },
     "tags": [
       "Disco",
@@ -386,8 +386,8 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/physical/1538003494?i=1538003644&uo=4",
     "traits": {
       "energy": 10,
-      "happiness": 8,
-      "social": 8,
+      "happiness": 9,
+      "social": 9,
       "romance": 6,
       "drama": 5
     },
@@ -407,9 +407,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/training-season/1727526670?i=1727526894&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
+      "happiness": 8,
       "social": 6,
-      "romance": 7,
+      "romance": 8,
       "drama": 5
     },
     "tags": [
@@ -427,11 +427,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/11/d6/6c11d681-aa3a-d59e-4c2e-f77e181026ab/190295092665.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/levitating/1538003494?i=1538003843&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 9,
-      "social": 7,
-      "romance": 7,
-      "drama": 3
+      "energy": 9,
+      "happiness": 10,
+      "social": 8,
+      "romance": 8,
+      "drama": 2
     },
     "tags": [
       "Dance floor",
@@ -448,10 +448,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/11/d6/6c11d681-aa3a-d59e-4c2e-f77e181026ab/190295092665.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/dont-start-now/1538003494?i=1538003635&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 8,
-      "social": 8,
-      "romance": 3,
+      "energy": 9,
+      "happiness": 9,
+      "social": 9,
+      "romance": 2,
       "drama": 6
     },
     "tags": [
@@ -473,7 +473,7 @@
       "happiness": 6,
       "social": 6,
       "romance": 6,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Fierce",
@@ -490,10 +490,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/54/2d/c1542d45-c6c2-12ca-7308-6eacd762c562/190295807870.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/homesick/1228739599?i=1228739611&uo=4",
     "traits": {
-      "energy": 2,
-      "happiness": 3,
-      "social": 2,
-      "romance": 7,
+      "energy": 0,
+      "happiness": 2,
+      "social": 0,
+      "romance": 8,
       "drama": 5
     },
     "tags": [
@@ -511,11 +511,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/9f/69/929f69f1-9977-3a44-d674-11f70c852d1b/24UMGIM36186.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/wildflower/1739659134?i=1739659144&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 3,
-      "social": 3,
-      "romance": 8,
-      "drama": 7
+      "energy": 1,
+      "happiness": 2,
+      "social": 2,
+      "romance": 9,
+      "drama": 8
     },
     "tags": [
       "Guilty feelings",
@@ -533,10 +533,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/birds-of-a-feather/1739659134?i=1739659142&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 9,
+      "happiness": 10,
       "social": 6,
       "romance": 10,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "Forever love",
@@ -556,8 +556,8 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 2,
-      "drama": 8
+      "romance": 0,
+      "drama": 9
     },
     "tags": [
       "Sly",
@@ -574,11 +574,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/94/d4/2794d4fc-c3e2-2373-3e6c-dd82fd5aefe6/18UMGIM18200.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/lovely/1369379667?i=1369380479&uo=4",
     "traits": {
-      "energy": 2,
-      "happiness": 1,
-      "social": 2,
-      "romance": 4,
-      "drama": 8
+      "energy": 0,
+      "happiness": 0,
+      "social": 0,
+      "romance": 3,
+      "drama": 9
     },
     "tags": [
       "Heavy mood",
@@ -595,11 +595,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/02/1d/30/021d3036-5503-3ed3-df00-882f2833a6ae/17UM1IM17026.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/ocean-eyes/1440898929?i=1440899467&uo=4",
     "traits": {
-      "energy": 2,
-      "happiness": 4,
-      "social": 2,
-      "romance": 9,
-      "drama": 4
+      "energy": 0,
+      "happiness": 3,
+      "social": 0,
+      "romance": 10,
+      "drama": 3
     },
     "tags": [
       "Dreamy",
@@ -619,7 +619,7 @@
       "energy": 1,
       "happiness": 2,
       "social": 1,
-      "romance": 2,
+      "romance": 1,
       "drama": 5
     },
     "tags": [
@@ -637,10 +637,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c5/6c/b1/c56cb16a-52c3-33b5-5189-6c65028001fb/19UM1IM00404.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/everything-i-wanted/1487502456?i=1487502476&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 3,
-      "social": 3,
-      "romance": 3,
+      "energy": 1,
+      "happiness": 2,
+      "social": 2,
+      "romance": 2,
       "drama": 6
     },
     "tags": [
@@ -658,11 +658,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/05/68/41/0568414d-c25e-2ffe-2577-960fcc09308f/20UMGIM09330.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/no-time-to-die/1498647640?i=1498647654&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 2,
-      "social": 2,
+      "energy": 1,
+      "happiness": 0,
+      "social": 0,
       "romance": 6,
-      "drama": 9
+      "drama": 10
     },
     "tags": [
       "Cinematic",
@@ -679,10 +679,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/37/d1/1a37d1b1-8508-54f2-f541-bf4e437dda76/19UMGIM05028.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/i-love-you/1450695723?i=1450695895&uo=4",
     "traits": {
-      "energy": 1,
-      "happiness": 2,
-      "social": 1,
-      "romance": 9,
+      "energy": 0,
+      "happiness": 0,
+      "social": 0,
+      "romance": 10,
       "drama": 6
     },
     "tags": [
@@ -700,11 +700,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/9f/69/929f69f1-9977-3a44-d674-11f70c852d1b/24UMGIM36186.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/chihiro/1739659134?i=1739659141&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 4,
-      "social": 3,
-      "romance": 7,
-      "drama": 7
+      "energy": 4,
+      "happiness": 3,
+      "social": 2,
+      "romance": 8,
+      "drama": 8
     },
     "tags": [
       "Hypnotic",
@@ -721,11 +721,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/02/1d/30/021d3036-5503-3ed3-df00-882f2833a6ae/17UM1IM17026.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/bellyache/1440898929?i=1440899447&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 4,
-      "social": 3,
-      "romance": 1,
-      "drama": 8
+      "energy": 4,
+      "happiness": 3,
+      "social": 2,
+      "romance": 0,
+      "drama": 9
     },
     "tags": [
       "Guilty conscience",
@@ -742,10 +742,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/37/d1/1a37d1b1-8508-54f2-f541-bf4e437dda76/19UMGIM05028.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/when-the-partys-over/1450695723?i=1450695872&uo=4",
     "traits": {
-      "energy": 1,
-      "happiness": 2,
-      "social": 1,
-      "romance": 7,
+      "energy": 0,
+      "happiness": 0,
+      "social": 0,
+      "romance": 8,
       "drama": 6
     },
     "tags": [
@@ -764,8 +764,8 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/taste/1750307020?i=1750307079&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 8,
-      "social": 7,
+      "happiness": 9,
+      "social": 8,
       "romance": 5,
       "drama": 8
     },
@@ -785,9 +785,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/tears/1819861154?i=1819861157&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
+      "happiness": 8,
       "social": 6,
-      "romance": 7,
+      "romance": 8,
       "drama": 6
     },
     "tags": [
@@ -806,10 +806,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/house-tour/1819861154?i=1819861170&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 8,
+      "happiness": 9,
       "social": 6,
-      "romance": 7,
-      "drama": 4
+      "romance": 8,
+      "drama": 3
     },
     "tags": [
       "Flirty",
@@ -826,10 +826,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/84/a8/3184a84d-a6bd-ead9-2264-e97d41754fa0/25UM1IM51069.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/such-a-funny-way/1862550592?i=1862550868&uo=4",
     "traits": {
-      "energy": 4,
+      "energy": 3,
       "happiness": 5,
-      "social": 4,
-      "romance": 7,
+      "social": 3,
+      "romance": 8,
       "drama": 5
     },
     "tags": [
@@ -848,10 +848,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/bed-chem/1750307020?i=1750307088&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 8,
+      "happiness": 9,
       "social": 6,
-      "romance": 8,
-      "drama": 4
+      "romance": 9,
+      "drama": 3
     },
     "tags": [
       "Flirty",
@@ -869,10 +869,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/when-did-you-get-hot/1819861154?i=1819861167&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 9,
-      "social": 7,
-      "romance": 7,
-      "drama": 4
+      "happiness": 10,
+      "social": 8,
+      "romance": 8,
+      "drama": 3
     },
     "tags": [
       "Glow-up",
@@ -890,9 +890,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/sue-me/1438671104?i=1438671365&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 8,
-      "social": 7,
-      "romance": 3,
+      "happiness": 9,
+      "social": 8,
+      "romance": 2,
       "drama": 6
     },
     "tags": [
@@ -911,10 +911,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/nonsense/1631578046?i=1631579019&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 9,
-      "social": 7,
-      "romance": 7,
-      "drama": 4
+      "happiness": 10,
+      "social": 8,
+      "romance": 8,
+      "drama": 3
     },
     "tags": [
       "Silly",
@@ -931,11 +931,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/42/aa/46/42aa4685-c952-8847-32fc-6cb82e5c4d5a/21UMGIM04868.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/skin/1550026132?i=1550026144&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 4,
-      "social": 4,
-      "romance": 4,
-      "drama": 8
+      "energy": 4,
+      "happiness": 3,
+      "social": 3,
+      "romance": 3,
+      "drama": 9
     },
     "tags": [
       "Subtle shade",
@@ -955,7 +955,7 @@
       "energy": 7,
       "happiness": 6,
       "social": 6,
-      "romance": 2,
+      "romance": 0,
       "drama": 5
     },
     "tags": [
@@ -973,10 +973,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/03/30/9e/03309ee0-dd2f-1665-5d25-3d0427a9853b/00050087373733.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/why/1444270106?i=1444270119&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 5,
       "social": 5,
-      "romance": 7,
+      "romance": 8,
       "drama": 6
     },
     "tags": [
@@ -994,9 +994,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/15/d0/f615d0ab-e0c4-575d-907e-1cc084642357/24UMGIM61704.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/dont-smile/1750307020?i=1750307379&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 6,
-      "social": 4,
+      "social": 3,
       "romance": 6,
       "drama": 5
     },
@@ -1015,11 +1015,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/stupid-song/1889992111?i=1889992115&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 4,
-      "social": 4,
-      "romance": 7,
-      "drama": 7
+      "energy": 3,
+      "happiness": 3,
+      "social": 3,
+      "romance": 8,
+      "drama": 8
     },
     "tags": [
       "Overthinking",
@@ -1040,7 +1040,7 @@
       "happiness": 5,
       "social": 5,
       "romance": 6,
-      "drama": 8
+      "drama": 9
     },
     "tags": [
       "Big feelings",
@@ -1057,11 +1057,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/33/fd/32/33fd32b1-0e43-9b4a-8ed6-19643f23544e/21UMGIM26092.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/traitor/1560735414?i=1560735421&uo=4",
     "traits": {
-      "energy": 2,
-      "happiness": 1,
-      "social": 2,
-      "romance": 8,
-      "drama": 8
+      "energy": 0,
+      "happiness": 0,
+      "social": 0,
+      "romance": 9,
+      "drama": 9
     },
     "tags": [
       "Betrayed",
@@ -1078,11 +1078,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/honeybee/1889992111?i=1889992116&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 7,
-      "social": 4,
-      "romance": 8,
-      "drama": 4
+      "energy": 4,
+      "happiness": 8,
+      "social": 3,
+      "romance": 9,
+      "drama": 3
     },
     "tags": [
       "Sweet",
@@ -1103,7 +1103,7 @@
       "happiness": 5,
       "social": 6,
       "romance": 6,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Duet",
@@ -1121,10 +1121,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/jealousy-jealousy/1560735414?i=1560735561&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 3,
-      "social": 4,
-      "romance": 3,
-      "drama": 8
+      "happiness": 2,
+      "social": 3,
+      "romance": 2,
+      "drama": 9
     },
     "tags": [
       "Scrolling",
@@ -1141,9 +1141,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/less/1889992111?i=1889992127&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 3,
-      "social": 3,
+      "energy": 1,
+      "happiness": 2,
+      "social": 2,
       "romance": 6,
       "drama": 6
     },
@@ -1162,11 +1162,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/33/fd/32/33fd32b1-0e43-9b4a-8ed6-19643f23544e/21UMGIM26092.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/enough-for-you/1560735414?i=1560735555&uo=4",
     "traits": {
-      "energy": 1,
-      "happiness": 1,
-      "social": 2,
-      "romance": 8,
-      "drama": 7
+      "energy": 0,
+      "happiness": 0,
+      "social": 0,
+      "romance": 9,
+      "drama": 8
     },
     "tags": [
       "Acoustic",
@@ -1183,10 +1183,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/17/df/2f/17df2ffe-56ff-a168-9f9b-82a045bf12c3/19UMGIM96294.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/all-i-want/1485659112?i=1485659134&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 3,
-      "social": 3,
-      "romance": 9,
+      "energy": 1,
+      "happiness": 2,
+      "social": 2,
+      "romance": 10,
       "drama": 6
     },
     "tags": [
@@ -1204,11 +1204,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/17/5c/8e/175c8ec4-a8fd-6a14-5a1e-ea5917a1e687/23UM1IM46888.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/cant-catch-me-now-from-the-hunger-games-the/1714727603?i=1714727613&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 3,
-      "social": 3,
-      "romance": 4,
-      "drama": 8
+      "energy": 3,
+      "happiness": 2,
+      "social": 2,
+      "romance": 3,
+      "drama": 9
     },
     "tags": [
       "Cinematic",
@@ -1226,10 +1226,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/maggots-for-brains/1889992111?i=1889992117&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 4,
-      "social": 4,
-      "romance": 3,
-      "drama": 8
+      "happiness": 3,
+      "social": 3,
+      "romance": 2,
+      "drama": 9
     },
     "tags": [
       "Messy",
@@ -1246,9 +1246,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/02/ed/8c/02ed8cab-c089-2fdd-7ce6-ab334a9a4e19/21UMGIM26093.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/good-4-u/1560734944?i=1560735856&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 4,
-      "social": 7,
+      "energy": 10,
+      "happiness": 3,
+      "social": 8,
       "romance": 6,
       "drama": 10
     },
@@ -1267,11 +1267,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/5e/aa/3d5eaaa3-9a86-c264-5cd5-7fac83f99a59/886446451978.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/sign-of-the-times/1226034336?i=1226034393&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 3,
-      "social": 3,
-      "romance": 4,
-      "drama": 8
+      "energy": 1,
+      "happiness": 2,
+      "social": 2,
+      "romance": 3,
+      "drama": 9
     },
     "tags": [
       "Epic ballad",
@@ -1289,10 +1289,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/american-girls/1870984032?i=1870984036&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 8,
-      "social": 7,
+      "happiness": 9,
+      "social": 8,
       "romance": 6,
-      "drama": 4
+      "drama": 3
     },
     "tags": [
       "Road trip",
@@ -1310,10 +1310,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/watermelon-sugar/1485802965?i=1485802967&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 9,
-      "social": 8,
-      "romance": 7,
-      "drama": 2
+      "happiness": 10,
+      "social": 9,
+      "romance": 8,
+      "drama": 0
     },
     "tags": [
       "Summer",
@@ -1331,10 +1331,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/coming-up-roses/1870984032?i=1870984045&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 8,
+      "happiness": 9,
       "social": 5,
-      "romance": 7,
-      "drama": 3
+      "romance": 8,
+      "drama": 2
     },
     "tags": [
       "Optimistic",
@@ -1354,8 +1354,8 @@
       "energy": 6,
       "happiness": 5,
       "social": 5,
-      "romance": 4,
-      "drama": 4
+      "romance": 3,
+      "drama": 3
     },
     "tags": [
       "Bittersweet",
@@ -1394,10 +1394,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/adore-you/1485802965?i=1485802970&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 8,
+      "happiness": 9,
       "social": 6,
       "romance": 10,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "Smitten",
@@ -1415,10 +1415,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/golden/1485802965?i=1485802966&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 9,
+      "happiness": 10,
       "social": 6,
-      "romance": 8,
-      "drama": 3
+      "romance": 9,
+      "drama": 2
     },
     "tags": [
       "Sunshine",
@@ -1435,11 +1435,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2b/c4/c9/2bc4c9d4-3bc6-ab13-3f71-df0b89b173de/886448022213.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/falling/1485802965?i=1485802975&uo=4",
     "traits": {
-      "energy": 1,
-      "happiness": 2,
-      "social": 1,
+      "energy": 0,
+      "happiness": 0,
+      "social": 0,
       "romance": 6,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Piano",
@@ -1457,10 +1457,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/late-night-talking/1615584999?i=1615585006&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 9,
+      "happiness": 10,
       "social": 6,
-      "romance": 9,
-      "drama": 2
+      "romance": 10,
+      "drama": 0
     },
     "tags": [
       "Cozy",
@@ -1478,10 +1478,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/daydreaming/1615584999?i=1615585098&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 8,
+      "happiness": 9,
       "social": 6,
-      "romance": 7,
-      "drama": 3
+      "romance": 8,
+      "drama": 2
     },
     "tags": [
       "Groovy",
@@ -1498,11 +1498,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/5e/aa/3d5eaaa3-9a86-c264-5cd5-7fac83f99a59/886446451978.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/kiwi/1226034336?i=1226034810&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 7,
-      "social": 8,
-      "romance": 4,
-      "drama": 8
+      "energy": 10,
+      "happiness": 8,
+      "social": 9,
+      "romance": 3,
+      "drama": 9
     },
     "tags": [
       "Rock out",
@@ -1520,10 +1520,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/one-dance-feat-wizkid-kyla/1440842556?i=1440843496&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 8,
-      "social": 8,
+      "happiness": 9,
+      "social": 9,
       "romance": 6,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "Summer night",
@@ -1540,11 +1540,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/df/2c/14df2ca7-0056-3c7f-724d-75ee42345728/13UAAIM79861.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/hold-on-were-going-home/1440872495?i=1440873033&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 7,
+      "energy": 4,
+      "happiness": 8,
       "social": 6,
-      "romance": 9,
-      "drama": 3
+      "romance": 10,
+      "drama": 2
     },
     "tags": [
       "Smooth",
@@ -1561,7 +1561,7 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/f5/87/95f587f7-21c3-d5f9-d81a-4350f9caa020/16UMGIM27643.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/hotline-bling/1440842556?i=1440843974&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 5,
       "social": 6,
       "romance": 6,
@@ -1582,11 +1582,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/9d/b8/189db80b-bfa8-89d1-1514-5fcb7e5cf8f4/00602557611526.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/blem/1440891750?i=1440892397&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 7,
+      "energy": 4,
+      "happiness": 8,
       "social": 6,
       "romance": 5,
-      "drama": 4
+      "drama": 3
     },
     "tags": [
       "Laid-back",
@@ -1603,11 +1603,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/84/2c/b4/842cb419-243c-b3f4-4da9-b6b980996062/22UMGIM67371.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/massive/1630230040?i=1630230657&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 7,
-      "social": 7,
-      "romance": 4,
-      "drama": 4
+      "energy": 9,
+      "happiness": 8,
+      "social": 8,
+      "romance": 3,
+      "drama": 3
     },
     "tags": [
       "House beat",
@@ -1624,11 +1624,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1f/37/43/1f374304-2e04-2be3-53ea-41dd6f0b6fb8/00602567892410.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/dont-matter-to-me/1418213110?i=1418213403&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 3,
-      "social": 3,
-      "romance": 7,
-      "drama": 7
+      "energy": 3,
+      "happiness": 2,
+      "social": 2,
+      "romance": 8,
+      "drama": 8
     },
     "tags": [
       "Heartbreak",
@@ -1649,7 +1649,7 @@
       "happiness": 6,
       "social": 5,
       "romance": 6,
-      "drama": 4
+      "drama": 3
     },
     "tags": [
       "Smooth",
@@ -1666,11 +1666,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1f/37/43/1f374304-2e04-2be3-53ea-41dd6f0b6fb8/00602567892410.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/finesse/1418213110?i=1418213392&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 7,
+      "energy": 4,
+      "happiness": 8,
       "social": 5,
-      "romance": 7,
-      "drama": 3
+      "romance": 8,
+      "drama": 2
     },
     "tags": [
       "Smooth",
@@ -1690,7 +1690,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 4,
+      "romance": 3,
       "drama": 5
     },
     "tags": [
@@ -1709,10 +1709,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/flights-booked/1630230040?i=1630230762&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
+      "happiness": 8,
       "social": 6,
-      "romance": 7,
-      "drama": 4
+      "romance": 8,
+      "drama": 3
     },
     "tags": [
       "House",
@@ -1730,9 +1730,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/falling-back/1630230040?i=1630230060&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 4,
+      "happiness": 3,
       "social": 5,
-      "romance": 7,
+      "romance": 8,
       "drama": 6
     },
     "tags": [
@@ -1751,7 +1751,7 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/summer-games/1418213110?i=1418213381&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 4,
+      "happiness": 3,
       "social": 5,
       "romance": 6,
       "drama": 6
@@ -1771,11 +1771,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/c2/cc/50c2cc95-3658-9417-0d4b-831abde44ba1/24UM1IM28978.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/luther/1781270319?i=1781270323&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 8,
+      "energy": 4,
+      "happiness": 9,
       "social": 5,
-      "romance": 9,
-      "drama": 3
+      "romance": 10,
+      "drama": 2
     },
     "tags": [
       "Dreamy",
@@ -1792,11 +1792,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/89/2e/93892e3d-6471-64eb-ee80-c42b95b53d29/16UMGIM10770.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/untitled-06-l-06-30-2014/1440844834?i=1440844982&uo=4",
     "traits": {
-      "energy": 4,
+      "energy": 3,
       "happiness": 6,
-      "social": 4,
-      "romance": 4,
-      "drama": 4
+      "social": 3,
+      "romance": 3,
+      "drama": 3
     },
     "tags": [
       "Jazzy",
@@ -1814,9 +1814,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/all-the-stars/1440903005?i=1440903307&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 7,
+      "happiness": 8,
       "social": 6,
-      "romance": 7,
+      "romance": 8,
       "drama": 6
     },
     "tags": [
@@ -1835,9 +1835,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/now-or-never-feat-mary-j-blige/1440873524?i=1440873683&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 7,
+      "happiness": 8,
       "social": 5,
-      "romance": 3,
+      "romance": 2,
       "drama": 6
     },
     "tags": [
@@ -1855,11 +1855,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/86/c9/bb/86c9bb30-fe3d-442e-33c1-c106c4d23705/17UMGIM88776.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/love-feat-zacari/1440881047?i=1440881708&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 8,
-      "social": 4,
-      "romance": 9,
-      "drama": 2
+      "energy": 3,
+      "happiness": 9,
+      "social": 3,
+      "romance": 10,
+      "drama": 0
     },
     "tags": [
       "Loyal love",
@@ -1876,8 +1876,8 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/3a/3f/313a3fbc-bb8f-80c7-b5a2-e226869a38cd/24UMGIM51924.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/not-like-us/1781353928?i=1781353929&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 7,
+      "energy": 10,
+      "happiness": 8,
       "social": 10,
       "romance": 0,
       "drama": 10
@@ -1897,11 +1897,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/94/28/36/94283609-93bb-db1c-e997-44e82c157e90/00602567261216.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/humble/1440907513?i=1440907873&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
       "social": 6,
       "romance": 0,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Confident",
@@ -1919,10 +1919,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/king-kunta/1440871877?i=1440871882&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
-      "social": 7,
-      "romance": 1,
-      "drama": 7
+      "happiness": 8,
+      "social": 8,
+      "romance": 0,
+      "drama": 8
     },
     "tags": [
       "Swagger",
@@ -1940,9 +1940,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/alright/1440871877?i=1440871886&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 8,
-      "social": 9,
-      "romance": 1,
+      "happiness": 9,
+      "social": 10,
+      "romance": 0,
       "drama": 6
     },
     "tags": [
@@ -1981,11 +1981,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/28/14/54281424-eece-0935-299d-fdd2ab403f92/24UM1IM28978.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/tv-off-feat-lefty-gunplay/1781316864?i=1781316952&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 7,
-      "social": 8,
+      "energy": 10,
+      "happiness": 8,
+      "social": 9,
       "romance": 0,
-      "drama": 8
+      "drama": 9
     },
     "tags": [
       "Hype",
@@ -2002,10 +2002,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/94/28/36/94283609-93bb-db1c-e997-44e82c157e90/00602567261216.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/pride/1440907513?i=1440907875&uo=4",
     "traits": {
-      "energy": 2,
-      "happiness": 4,
-      "social": 2,
-      "romance": 3,
+      "energy": 0,
+      "happiness": 3,
+      "social": 0,
+      "romance": 2,
       "drama": 5
     },
     "tags": [
@@ -2026,7 +2026,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 6,
-      "romance": 3,
+      "romance": 2,
       "drama": 6
     },
     "tags": [
@@ -2045,9 +2045,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/yosemite/1421241217?i=1421243212&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 7,
+      "happiness": 8,
       "social": 6,
-      "romance": 3,
+      "romance": 2,
       "drama": 5
     },
     "tags": [
@@ -2068,7 +2068,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 7,
+      "romance": 8,
       "drama": 6
     },
     "tags": [
@@ -2086,10 +2086,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/09/7d/b0/097db06f-8403-3cf7-7510-139e570ca66b/196871341882.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/parasail-feat-yung-lean-dave-chappelle/1699712635?i=1699712657&uo=4",
     "traits": {
-      "energy": 3,
+      "energy": 1,
       "happiness": 5,
-      "social": 3,
-      "romance": 3,
+      "social": 2,
+      "romance": 2,
       "drama": 6
     },
     "tags": [
@@ -2109,9 +2109,9 @@
     "traits": {
       "energy": 7,
       "happiness": 5,
-      "social": 7,
+      "social": 8,
       "romance": 6,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Dark",
@@ -2128,11 +2128,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/c2/ac/d9c2ac88-d16b-e968-c3b0-d518c9d18e83/886448660330.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/franchise-feat-young-thug-m-i-a/1533186578?i=1533186580&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
-      "social": 7,
-      "romance": 1,
-      "drama": 7
+      "social": 8,
+      "romance": 0,
+      "drama": 8
     },
     "tags": [
       "Flex",
@@ -2153,7 +2153,7 @@
       "happiness": 6,
       "social": 10,
       "romance": 0,
-      "drama": 9
+      "drama": 10
     },
     "tags": [
       "Mosh pit",
@@ -2170,11 +2170,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7d/4f/94/7d4f9468-56e1-3a2d-7186-c8088170ef58/196871341899.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/my-eyes/1708274558?i=1708274776&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 5,
       "social": 5,
       "romance": 5,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Two halves",
@@ -2191,11 +2191,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/3b/a9/bd3ba9fb-9609-144f-bcfe-ead67b5f6ab3/196589564931.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/kill-bill/1657869377?i=1657869393&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 4,
-      "social": 4,
+      "energy": 4,
+      "happiness": 3,
+      "social": 3,
       "romance": 6,
-      "drama": 9
+      "drama": 10
     },
     "tags": [
       "Petty",
@@ -2212,10 +2212,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/3b/a9/bd3ba9fb-9609-144f-bcfe-ead67b5f6ab3/196589564931.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/open-arms-feat-travis-scott/1657869377?i=1657869546&uo=4",
     "traits": {
-      "energy": 3,
+      "energy": 1,
       "happiness": 5,
-      "social": 3,
-      "romance": 9,
+      "social": 2,
+      "romance": 10,
       "drama": 5
     },
     "tags": [
@@ -2233,10 +2233,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0f/90/a8/0f90a856-0447-d846-fa7b-b9c937e72310/196871881180.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/saturn/1732348411?i=1732348414&uo=4",
     "traits": {
-      "energy": 4,
+      "energy": 3,
       "happiness": 5,
-      "social": 3,
-      "romance": 4,
+      "social": 2,
+      "romance": 3,
       "drama": 5
     },
     "tags": [
@@ -2254,11 +2254,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0e/5c/6e/0e5c6e76-928a-bb8c-ec7d-b323f6079f67/886449007394.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/good-days/1546390012?i=1546390013&uo=4",
     "traits": {
-      "energy": 3,
+      "energy": 1,
       "happiness": 6,
-      "social": 3,
+      "social": 2,
       "romance": 5,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "Hopeful",
@@ -2275,11 +2275,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/16/27/bc162730-4772-2240-3cba-d62e2e471f9a/886448251521.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/the-other-side/1497230135?i=1497230376&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 9,
-      "social": 8,
+      "energy": 9,
+      "happiness": 10,
+      "social": 9,
       "romance": 6,
-      "drama": 2
+      "drama": 0
     },
     "tags": [
       "Disco",
@@ -2296,9 +2296,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/3b/a9/bd3ba9fb-9609-144f-bcfe-ead67b5f6ab3/196589564931.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/used-feat-don-toliver/1657869377?i=1657869488&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 4,
-      "social": 4,
+      "energy": 3,
+      "happiness": 3,
+      "social": 3,
       "romance": 6,
       "drama": 6
     },
@@ -2317,10 +2317,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/86/70/d8867099-c280-065b-8617-53096e63fd55/859712300362_cover.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/childs-play-feat-chance-the-rapper/852343474?i=852343743&uo=4",
     "traits": {
-      "energy": 4,
+      "energy": 3,
       "happiness": 5,
-      "social": 4,
-      "romance": 7,
+      "social": 3,
+      "romance": 8,
       "drama": 5
     },
     "tags": [
@@ -2341,8 +2341,8 @@
       "energy": 6,
       "happiness": 5,
       "social": 5,
-      "romance": 2,
-      "drama": 8
+      "romance": 0,
+      "drama": 9
     },
     "tags": [
       "Epic",
@@ -2362,8 +2362,8 @@
       "energy": 7,
       "happiness": 5,
       "social": 6,
-      "romance": 7,
-      "drama": 7
+      "romance": 8,
+      "drama": 8
     },
     "tags": [
       "Upbeat",
@@ -2380,11 +2380,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/62/93/13/6293132e-20ff-67ab-3d1f-96bb6797a6ba/196589564955.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/snooze/1658650093?i=1658650499&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 7,
-      "social": 4,
+      "energy": 3,
+      "happiness": 8,
+      "social": 3,
       "romance": 10,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "Devoted",
@@ -2401,10 +2401,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/bd/88/97bd8804-7d3e-e6c8-0532-ff22877b931c/196871766890.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/my-turn/1786643044?i=1786643055&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 6,
       "social": 5,
-      "romance": 4,
+      "romance": 3,
       "drama": 6
     },
     "tags": [
@@ -2422,9 +2422,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/86/70/d8867099-c280-065b-8617-53096e63fd55/859712300362_cover.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/julia/852343474?i=852343797&uo=4",
     "traits": {
-      "energy": 3,
+      "energy": 1,
       "happiness": 5,
-      "social": 3,
+      "social": 2,
       "romance": 6,
       "drama": 5
     },
@@ -2443,11 +2443,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2a/aa/b4/2aaab42a-a4cb-a600-4a25-d78961495960/18UMGIM17204.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/call-out-my-name/1363309866?i=1363310482&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 2,
-      "social": 3,
-      "romance": 8,
-      "drama": 8
+      "energy": 1,
+      "happiness": 0,
+      "social": 2,
+      "romance": 9,
+      "drama": 9
     },
     "tags": [
       "Heartbreak",
@@ -2465,10 +2465,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/i-feel-it-coming-feat-daft-punk/1440871397?i=1440872309&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 8,
+      "happiness": 9,
       "social": 6,
-      "romance": 9,
-      "drama": 2
+      "romance": 10,
+      "drama": 0
     },
     "tags": [
       "Smooth",
@@ -2485,11 +2485,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/28/e7/db28e7c3-f53a-76c8-eaa4-d92a22e4f160/23UMGIM72115.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/one-of-the-girls/1693891133?i=1693891139&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 5,
       "social": 5,
-      "romance": 7,
-      "drama": 7
+      "romance": 8,
+      "drama": 8
     },
     "tags": [
       "Dark",
@@ -2506,9 +2506,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/30/05/1e/30051e57-a63a-3acc-4b30-42568293f5f7/15UMGIM36514.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/cant-feel-my-face/1440858094?i=1440858500&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 8,
-      "social": 8,
+      "energy": 10,
+      "happiness": 9,
+      "social": 9,
       "romance": 6,
       "drama": 6
     },
@@ -2527,11 +2527,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2a/aa/b4/2aaab42a-a4cb-a600-4a25-d78961495960/18UMGIM17204.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/i-was-never-there/1363309866?i=1363310498&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 2,
-      "social": 3,
+      "energy": 3,
+      "happiness": 0,
+      "social": 2,
       "romance": 5,
-      "drama": 8
+      "drama": 9
     },
     "tags": [
       "Dark",
@@ -2548,10 +2548,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/7a/13/fd7a1394-5ce1-6da6-93ad-977533762a1f/15UMGIM00463.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/earned-it/1440845197?i=1440845641&uo=4",
     "traits": {
-      "energy": 3,
+      "energy": 1,
       "happiness": 6,
-      "social": 3,
-      "romance": 9,
+      "social": 2,
+      "romance": 10,
       "drama": 6
     },
     "tags": [
@@ -2569,9 +2569,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/61/f8/e261f8c1-73db-9a7a-c89e-1068f19970e0/16UMGIM67863.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/die-for-you/1440871397?i=1440872304&uo=4",
     "traits": {
-      "energy": 4,
+      "energy": 3,
       "happiness": 5,
-      "social": 4,
+      "social": 3,
       "romance": 10,
       "drama": 6
     },
@@ -2590,9 +2590,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6f/bc/e6/6fbce6c4-c38c-72d8-4fd0-66cfff32f679/20UMGIM12176.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/blinding-lights/1499378108?i=1499378607&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
-      "social": 7,
+      "social": 8,
       "romance": 6,
       "drama": 6
     },
@@ -2611,10 +2611,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b1/1b/10/b11b1074-5109-7bfc-32f0-8b49eaaeb9ac/21UMGIM75290.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/take-my-breath/1579408007?i=1579408008&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 7,
-      "social": 8,
-      "romance": 7,
+      "energy": 10,
+      "happiness": 8,
+      "social": 9,
+      "romance": 8,
       "drama": 6
     },
     "tags": [
@@ -2632,10 +2632,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2a/aa/b4/2aaab42a-a4cb-a600-4a25-d78961495960/18UMGIM17204.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/try-me/1363309866?i=1363310493&uo=4",
     "traits": {
-      "energy": 4,
+      "energy": 3,
       "happiness": 5,
-      "social": 4,
-      "romance": 8,
+      "social": 3,
+      "romance": 9,
       "drama": 5
     },
     "tags": [
@@ -2653,11 +2653,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2b/b9/fe/2bb9fef5-d7f3-8345-25a9-db0e79fde4e4/20UMGIM11048.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/after-hours/1499385848?i=1499386375&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 3,
-      "social": 3,
-      "romance": 7,
-      "drama": 7
+      "energy": 4,
+      "happiness": 2,
+      "social": 2,
+      "romance": 8,
+      "drama": 8
     },
     "tags": [
       "Long night",
@@ -2674,11 +2674,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/61/f8/e261f8c1-73db-9a7a-c89e-1068f19970e0/16UMGIM67863.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/stargirl-interlude-feat-lana-del-rey/1440871397?i=1440871932&uo=4",
     "traits": {
-      "energy": 2,
+      "energy": 0,
       "happiness": 5,
-      "social": 2,
-      "romance": 7,
-      "drama": 4
+      "social": 0,
+      "romance": 8,
+      "drama": 3
     },
     "tags": [
       "Dreamy",
@@ -2695,10 +2695,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c6/b1/6c/c6b16cd1-5580-a214-8745-c4f6faa490d6/16UMGIM59220.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/only-girl-in-the-world/1440895867?i=1440896009&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 8,
-      "social": 8,
-      "romance": 8,
+      "energy": 9,
+      "happiness": 9,
+      "social": 9,
+      "romance": 9,
       "drama": 5
     },
     "tags": [
@@ -2716,9 +2716,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/c0/81/2bc081c8-25f0-ba43-d451-587a54613778/16UMGIM59202.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/dont-stop-the-music/1441154435?i=1441154439&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 8,
-      "social": 9,
+      "energy": 10,
+      "happiness": 9,
+      "social": 10,
       "romance": 5,
       "drama": 5
     },
@@ -2737,11 +2737,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ae/46/51/ae465169-b0a4-3c10-42a0-63e4448d1508/16UMGIM59230.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/we-found-love-feat-calvin-harris/1443061797?i=1443062143&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 7,
-      "social": 9,
-      "romance": 8,
-      "drama": 7
+      "energy": 10,
+      "happiness": 8,
+      "social": 10,
+      "romance": 9,
+      "drama": 8
     },
     "tags": [
       "Rave",
@@ -2759,10 +2759,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/umbrella-feat-ja%C3%BF-z/1441154435?i=1441154437&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 7,
-      "social": 7,
-      "romance": 7,
-      "drama": 4
+      "happiness": 8,
+      "social": 8,
+      "romance": 8,
+      "drama": 3
     },
     "tags": [
       "Loyal",
@@ -2779,10 +2779,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ae/46/51/ae465169-b0a4-3c10-42a0-63e4448d1508/16UMGIM59230.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/where-have-you-been/1443061797?i=1443061990&uo=4",
     "traits": {
-      "energy": 9,
+      "energy": 10,
       "happiness": 6,
-      "social": 8,
-      "romance": 7,
+      "social": 9,
+      "romance": 8,
       "drama": 6
     },
     "tags": [
@@ -2800,11 +2800,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d3/72/50/d3725004-0117-e76d-47f3-00b185e9dd82/12UMGIM59888.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/stay-feat-mikky-ekko/1417177082?i=1417177313&uo=4",
     "traits": {
-      "energy": 1,
-      "happiness": 2,
-      "social": 1,
-      "romance": 8,
-      "drama": 7
+      "energy": 0,
+      "happiness": 0,
+      "social": 0,
+      "romance": 9,
+      "drama": 8
     },
     "tags": [
       "Piano",
@@ -2821,11 +2821,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d3/72/50/d3725004-0117-e76d-47f3-00b185e9dd82/12UMGIM59888.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/diamonds/1417177082?i=1417177301&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 8,
+      "energy": 4,
+      "happiness": 9,
       "social": 5,
-      "romance": 7,
-      "drama": 4
+      "romance": 8,
+      "drama": 3
     },
     "tags": [
       "Shining",
@@ -2842,10 +2842,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/46/17/80/461780d4-8620-3e89-7cc4-7f1f08152924/22UM1IM24755.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/lift-me-up-from-black-panther-wakanda-forever-music/1651763191?i=1651763192&uo=4",
     "traits": {
-      "energy": 2,
-      "happiness": 3,
-      "social": 2,
-      "romance": 4,
+      "energy": 0,
+      "happiness": 2,
+      "social": 0,
+      "romance": 3,
       "drama": 6
     },
     "tags": [
@@ -2863,11 +2863,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b1/f2/24/b1f224ad-40fb-ae22-b632-de330c70b540/00602547235398.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/fourfiveseconds/1445170915?i=1445170918&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 4,
+      "energy": 4,
+      "happiness": 3,
       "social": 5,
-      "romance": 3,
-      "drama": 7
+      "romance": 2,
+      "drama": 8
     },
     "tags": [
       "Fed up",
@@ -2884,11 +2884,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2f/89/a4/2f89a4e5-83c4-7cc8-93d6-99b0d8283a1f/16UMGIM58839.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/pon-de-replay/1440867092?i=1440867324&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 9,
-      "social": 9,
-      "romance": 4,
-      "drama": 3
+      "energy": 9,
+      "happiness": 10,
+      "social": 10,
+      "romance": 3,
+      "drama": 2
     },
     "tags": [
       "Party starter",
@@ -2905,11 +2905,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/c0/81/2bc081c8-25f0-ba43-d451-587a54613778/16UMGIM59202.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/disturbia/1441154435?i=1441154571&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 4,
-      "social": 7,
-      "romance": 2,
-      "drama": 9
+      "energy": 9,
+      "happiness": 3,
+      "social": 8,
+      "romance": 0,
+      "drama": 10
     },
     "tags": [
       "Dark pop",
@@ -2927,7 +2927,7 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/breakin-dishes/1441154435?i=1441154440&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 4,
+      "happiness": 3,
       "social": 5,
       "romance": 5,
       "drama": 10
@@ -2947,11 +2947,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/43/a2/e7/43a2e738-d879-19ca-8590-d3553087cb00/00602498753842.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/mr-brightside/1440717563?i=1440717826&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 4,
+      "energy": 10,
+      "happiness": 3,
       "social": 10,
       "romance": 6,
-      "drama": 9
+      "drama": 10
     },
     "tags": [
       "High energy",
@@ -2968,11 +2968,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/1a/5a/071a5aee-6e42-060c-35b9-6a6e45b9ea59/06UMGIM10441.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/somebody-told-me/1526194184?i=1526194195&uo=4",
     "traits": {
-      "energy": 9,
+      "energy": 10,
       "happiness": 6,
-      "social": 9,
+      "social": 10,
       "romance": 5,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Indie disco",
@@ -2991,8 +2991,8 @@
     "traits": {
       "energy": 7,
       "happiness": 5,
-      "social": 7,
-      "romance": 4,
+      "social": 8,
+      "romance": 3,
       "drama": 6
     },
     "tags": [
@@ -3010,11 +3010,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/d8/d7/0dd8d755-2147-9954-8b2e-991b25e49f51/17UM1IM06934.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/when-you-were-young/1440891236?i=1440891558&uo=4",
     "traits": {
-      "energy": 9,
+      "energy": 10,
       "happiness": 5,
-      "social": 8,
+      "social": 9,
       "romance": 6,
-      "drama": 8
+      "drama": 9
     },
     "tags": [
       "Rock anthem",
@@ -3031,11 +3031,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/43/a2/e7/43a2e738-d879-19ca-8590-d3553087cb00/00602498753842.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/all-these-things-that-ive-done/1440717563?i=1440717840&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 7,
+      "energy": 9,
+      "happiness": 8,
       "social": 10,
-      "romance": 2,
-      "drama": 7
+      "romance": 0,
+      "drama": 8
     },
     "tags": [
       "Crowd chant",
@@ -3052,11 +3052,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/33/7e/49/337e4934-bb90-a6ea-13e6-a9d7f61228e9/12UMGIM47497.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/runaways/1440852306?i=1440852786&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
-      "social": 7,
-      "romance": 7,
-      "drama": 7
+      "social": 8,
+      "romance": 8,
+      "drama": 8
     },
     "tags": [
       "Run away",
@@ -3074,10 +3074,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/miss-atomic-bomb/1440852306?i=1440853098&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 4,
+      "happiness": 3,
       "social": 6,
-      "romance": 7,
-      "drama": 8
+      "romance": 8,
+      "drama": 9
     },
     "tags": [
       "Nostalgic",
@@ -3096,7 +3096,7 @@
     "traits": {
       "energy": 6,
       "happiness": 6,
-      "social": 7,
+      "social": 8,
       "romance": 6,
       "drama": 5
     },
@@ -3115,11 +3115,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c7/6d/d2/c76dd248-4387-109c-4d87-511abbb9b002/17UM1IM16584.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/run-for-cover/1440900336?i=1440900418&uo=4",
     "traits": {
-      "energy": 9,
+      "energy": 10,
       "happiness": 5,
-      "social": 7,
-      "romance": 3,
-      "drama": 7
+      "social": 8,
+      "romance": 2,
+      "drama": 8
     },
     "tags": [
       "Fast",
@@ -3136,10 +3136,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/33/7e/49/337e4934-bb90-a6ea-13e6-a9d7f61228e9/12UMGIM47497.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/here-with-me/1440852306?i=1440852929&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 3,
-      "social": 3,
-      "romance": 9,
+      "energy": 1,
+      "happiness": 2,
+      "social": 2,
+      "romance": 10,
       "drama": 5
     },
     "tags": [
@@ -3157,11 +3157,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3c/92/f4/3c92f4ee-056a-1263-da82-59e2cef01ffe/17UM1IM06936.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/spaceman/1440863940?i=1440864356&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
-      "social": 7,
-      "romance": 3,
-      "drama": 7
+      "social": 8,
+      "romance": 2,
+      "drama": 8
     },
     "tags": [
       "Weird",
@@ -3179,10 +3179,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/jenny-was-a-friend-of-mine/1440717563?i=1440717575&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 4,
+      "happiness": 3,
       "social": 5,
-      "romance": 3,
-      "drama": 8
+      "romance": 2,
+      "drama": 9
     },
     "tags": [
       "Mysterious",
@@ -3199,11 +3199,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/do-i-wanna-know/663097964?i=663097965&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 3,
-      "social": 4,
-      "romance": 8,
-      "drama": 7
+      "energy": 4,
+      "happiness": 2,
+      "social": 3,
+      "romance": 9,
+      "drama": 8
     },
     "tags": [
       "Slow burn",
@@ -3221,10 +3221,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/505/251126923?i=251127052&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 4,
-      "social": 4,
-      "romance": 9,
-      "drama": 8
+      "happiness": 3,
+      "social": 3,
+      "romance": 10,
+      "drama": 9
     },
     "tags": [
       "Slow build",
@@ -3241,11 +3241,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/r-u-mine/663097964?i=663097966&uo=4",
     "traits": {
-      "energy": 9,
+      "energy": 10,
       "happiness": 5,
-      "social": 7,
-      "romance": 7,
-      "drama": 7
+      "social": 8,
+      "romance": 8,
+      "drama": 8
     },
     "tags": [
       "Heavy riff",
@@ -3262,11 +3262,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/i-wanna-be-yours/663097964?i=663098065&uo=4",
     "traits": {
-      "energy": 3,
+      "energy": 1,
       "happiness": 5,
-      "social": 3,
+      "social": 2,
       "romance": 10,
-      "drama": 4
+      "drama": 3
     },
     "tags": [
       "Devoted",
@@ -3283,11 +3283,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/whyd-you-only-call-me-when-youre-high/663097964?i=663098056&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 4,
+      "energy": 4,
+      "happiness": 3,
       "social": 5,
       "romance": 6,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Late night calls",
@@ -3307,7 +3307,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 7,
+      "romance": 8,
       "drama": 5
     },
     "tags": [
@@ -3326,10 +3326,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/i-bet-you-look-good-on-the-dancefloor/111153953?i=111153391&uo=4",
     "traits": {
       "energy": 10,
-      "happiness": 7,
-      "social": 9,
+      "happiness": 8,
+      "social": 10,
       "romance": 5,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Fast",
@@ -3346,10 +3346,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/knee-socks/663097964?i=663098064&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 5,
-      "social": 4,
-      "romance": 7,
+      "social": 3,
+      "romance": 8,
       "drama": 5
     },
     "tags": [
@@ -3369,9 +3369,9 @@
     "traits": {
       "energy": 10,
       "happiness": 5,
-      "social": 7,
-      "romance": 1,
-      "drama": 8
+      "social": 8,
+      "romance": 0,
+      "drama": 9
     },
     "tags": [
       "Chaotic",
@@ -3391,7 +3391,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 8,
+      "romance": 9,
       "drama": 5
     },
     "tags": [
@@ -3412,7 +3412,7 @@
       "energy": 7,
       "happiness": 6,
       "social": 5,
-      "romance": 7,
+      "romance": 8,
       "drama": 6
     },
     "tags": [
@@ -3430,11 +3430,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/no-1-party-anthem/663097964?i=663098051&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 4,
-      "social": 4,
+      "energy": 1,
+      "happiness": 3,
+      "social": 3,
       "romance": 6,
-      "drama": 4
+      "drama": 3
     },
     "tags": [
       "Slow",
@@ -3451,11 +3451,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/08/e0/6708e014-c1be-76b1-c520-a6567bf946a2/886446867755.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/beggin/1320780883?i=1320781379&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
-      "social": 8,
+      "social": 9,
       "romance": 6,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Desperate",
@@ -3472,11 +3472,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/02/9e/06/029e0667-367e-f60c-fee3-05588ae95834/196589461865.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/the-loneliest/1647221208?i=1647221210&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 2,
-      "social": 2,
-      "romance": 8,
-      "drama": 8
+      "energy": 1,
+      "happiness": 0,
+      "social": 0,
+      "romance": 9,
+      "drama": 9
     },
     "tags": [
       "Power ballad",
@@ -3493,11 +3493,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bb/58/53/bb5853b1-529a-7a30-e0d8-91b57ee47cff/196589138170.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/supermodel/1621311481?i=1621311709&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
-      "social": 7,
-      "romance": 4,
-      "drama": 8
+      "social": 8,
+      "romance": 3,
+      "drama": 9
     },
     "tags": [
       "Glam rock",
@@ -3514,11 +3514,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4b/1a/72/4b1a7220-bee2-8664-7153-adffa8d3df1e/886449063819.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/coraline/1556035498?i=1556035500&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 3,
-      "social": 3,
+      "energy": 3,
+      "happiness": 2,
+      "social": 2,
       "romance": 5,
-      "drama": 8
+      "drama": 9
     },
     "tags": [
       "Haunting",
@@ -3535,11 +3535,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/54/58/fc/5458fcb2-df7c-40d4-580b-305b9baad56a/196589243300.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/baby-said/1659658389?i=1659658724&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
-      "social": 7,
+      "social": 8,
       "romance": 6,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Rock",
@@ -3556,11 +3556,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/56/3f/23/563f230d-4672-ce4a-7722-1d20425cefe5/886447116159.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/laltra-dimensione/1437899532?i=1437899537&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 7,
-      "social": 7,
-      "romance": 3,
-      "drama": 7
+      "energy": 10,
+      "happiness": 8,
+      "social": 8,
+      "romance": 2,
+      "drama": 8
     },
     "tags": [
       "Italian",
@@ -3577,11 +3577,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/56/3f/23/563f230d-4672-ce4a-7722-1d20425cefe5/886447116159.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/sh-t-blvd/1437899532?i=1437899539&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
-      "social": 8,
-      "romance": 2,
-      "drama": 7
+      "social": 9,
+      "romance": 0,
+      "drama": 8
     },
     "tags": [
       "Messy",
@@ -3598,10 +3598,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/56/3f/23/563f230d-4672-ce4a-7722-1d20425cefe5/886447116159.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/torna-a-casa/1437899532?i=1437899536&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 4,
-      "social": 3,
-      "romance": 8,
+      "energy": 3,
+      "happiness": 3,
+      "social": 2,
+      "romance": 9,
       "drama": 6
     },
     "tags": [
@@ -3619,11 +3619,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5e/76/14/5e761416-1c55-1b56-e8c3-177fb475bef2/886449160334.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/zitti-e-buoni-eurovision-version/1558504054?i=1558504599&uo=4",
     "traits": {
-      "energy": 9,
+      "energy": 10,
       "happiness": 6,
-      "social": 8,
-      "romance": 1,
-      "drama": 9
+      "social": 9,
+      "romance": 0,
+      "drama": 10
     },
     "tags": [
       "Rebellious",
@@ -3643,7 +3643,7 @@
       "energy": 7,
       "happiness": 6,
       "social": 6,
-      "romance": 8,
+      "romance": 9,
       "drama": 6
     },
     "tags": [
@@ -3661,11 +3661,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/08/e0/6708e014-c1be-76b1-c520-a6567bf946a2/886446867755.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/somebody-told-me/1320780883?i=1320781381&uo=4",
     "traits": {
-      "energy": 9,
+      "energy": 10,
       "happiness": 6,
-      "social": 8,
+      "social": 9,
       "romance": 5,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Rock cover",
@@ -3682,10 +3682,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4b/1a/72/4b1a7220-bee2-8664-7153-adffa8d3df1e/886449063819.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/ventanni/1556035498?i=1556035866&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 4,
-      "social": 3,
-      "romance": 4,
+      "energy": 1,
+      "happiness": 3,
+      "social": 2,
+      "romance": 3,
       "drama": 6
     },
     "tags": [
@@ -3703,11 +3703,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f6/86/f7/f686f726-a8d6-ed60-b012-02684566e901/dj.vifysolm.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/feel-so-close-radio-edit/563923351?i=563923509&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 8,
-      "social": 8,
-      "romance": 7,
-      "drama": 4
+      "energy": 9,
+      "happiness": 9,
+      "social": 9,
+      "romance": 8,
+      "drama": 3
     },
     "tags": [
       "Euphoric",
@@ -3727,7 +3727,7 @@
       "energy": 7,
       "happiness": 6,
       "social": 6,
-      "romance": 8,
+      "romance": 9,
       "drama": 5
     },
     "tags": [
@@ -3746,10 +3746,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/blessings/1811333156?i=1811333176&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 8,
-      "social": 7,
+      "happiness": 9,
+      "social": 8,
       "romance": 5,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "Grateful",
@@ -3766,11 +3766,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/59/57/a6/5957a66e-fb10-4065-5739-7c54236339e4/886445857290.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/this-is-what-you-came-for/1108212521?i=1108212668&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 7,
-      "social": 8,
-      "romance": 7,
-      "drama": 4
+      "energy": 9,
+      "happiness": 8,
+      "social": 9,
+      "romance": 8,
+      "drama": 3
     },
     "tags": [
       "Dance floor",
@@ -3787,11 +3787,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/2a/7b/912a7bdb-c2f6-b887-9392-49728fece0df/886447044360.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/one-kiss/1364709432?i=1364709436&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 8,
-      "social": 8,
-      "romance": 8,
-      "drama": 4
+      "energy": 9,
+      "happiness": 9,
+      "social": 9,
+      "romance": 9,
+      "drama": 3
     },
     "tags": [
       "Summer house",
@@ -3808,10 +3808,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/50/cc/da50cc80-3515-a38d-369b-0d700ffd249d/886444820448.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/outside-feat-ellie-goulding/922876176?i=922876187&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 7,
-      "social": 7,
-      "romance": 4,
+      "energy": 9,
+      "happiness": 8,
+      "social": 8,
+      "romance": 3,
       "drama": 6
     },
     "tags": [
@@ -3829,10 +3829,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/44/4b/4e/444b4e2f-8a7c-d93c-4726-78a661b67584/886447640302.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/im-not-alone-2019-edit/1458339353?i=1458339355&uo=4",
     "traits": {
-      "energy": 9,
+      "energy": 10,
       "happiness": 6,
-      "social": 8,
-      "romance": 2,
+      "social": 9,
+      "romance": 0,
       "drama": 6
     },
     "tags": [
@@ -3850,11 +3850,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f6/86/f7/f686f726-a8d6-ed60-b012-02684566e901/dj.vifysolm.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/thinking-about-you-feat-ayah-marar/563923351?i=563923521&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 7,
-      "social": 7,
-      "romance": 8,
-      "drama": 4
+      "energy": 9,
+      "happiness": 8,
+      "social": 8,
+      "romance": 9,
+      "drama": 3
     },
     "tags": [
       "Dance",
@@ -3872,10 +3872,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/my-way/1153704473?i=1153704956&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
+      "happiness": 8,
       "social": 6,
       "romance": 6,
-      "drama": 4
+      "drama": 3
     },
     "tags": [
       "Chill house",
@@ -3892,11 +3892,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/50/cc/da50cc80-3515-a38d-369b-0d700ffd249d/886444820448.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/summer/922876176?i=922876189&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 9,
-      "social": 9,
+      "energy": 10,
+      "happiness": 10,
+      "social": 10,
       "romance": 6,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "Summer anthem",
@@ -3913,11 +3913,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f6/86/f7/f686f726-a8d6-ed60-b012-02684566e901/dj.vifysolm.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/sweet-nothing-feat-florence-welch/563923351?i=563923516&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 4,
+      "energy": 9,
+      "happiness": 3,
       "social": 6,
-      "romance": 7,
-      "drama": 8
+      "romance": 8,
+      "drama": 9
     },
     "tags": [
       "Euphoric",
@@ -3934,11 +3934,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/95/94/14/9594147f-63c4-92ba-bfd5-74e8199aba51/886447242926.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/promises/1424361878?i=1424362622&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 8,
-      "social": 8,
+      "energy": 9,
+      "happiness": 9,
+      "social": 9,
       "romance": 5,
-      "drama": 4
+      "drama": 3
     },
     "tags": [
       "Disco house",
@@ -3955,9 +3955,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0f/b2/d5/0fb2d5e5-55f1-97e1-c6e7-1ab064e77cca/5054197600371.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/baby-again/1676442468?i=1676442470&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 7,
-      "social": 8,
+      "energy": 9,
+      "happiness": 8,
+      "social": 9,
       "romance": 5,
       "drama": 5
     },
@@ -3977,10 +3977,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/turn-on-the-lights-again-feat-future/1635570225?i=1635570436&uo=4",
     "traits": {
       "energy": 10,
-      "happiness": 7,
+      "happiness": 8,
       "social": 10,
-      "romance": 2,
-      "drama": 7
+      "romance": 0,
+      "drama": 8
     },
     "tags": [
       "Rave",
@@ -3997,10 +3997,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e7/09/da/e709da20-1748-1845-b304-422667d242e4/5054197812194.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/ten/1706861926?i=1706861929&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 7,
-      "social": 8,
-      "romance": 2,
+      "energy": 10,
+      "happiness": 8,
+      "social": 9,
+      "romance": 0,
       "drama": 6
     },
     "tags": [
@@ -4018,11 +4018,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7f/97/dd/7f97ddab-43e6-6e83-923a-e243d37d722c/5054197770555.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/adore-u/1700707216?i=1700707219&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 9,
-      "social": 8,
-      "romance": 8,
-      "drama": 4
+      "energy": 9,
+      "happiness": 10,
+      "social": 9,
+      "romance": 9,
+      "drama": 3
     },
     "tags": [
       "Euphoric",
@@ -4041,8 +4041,8 @@
     "traits": {
       "energy": 7,
       "happiness": 5,
-      "social": 7,
-      "romance": 4,
+      "social": 8,
+      "romance": 3,
       "drama": 6
     },
     "tags": [
@@ -4060,11 +4060,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b0/9c/b7/b09cb72c-cca9-5d66-bc9d-a9b5e5f86b22/5054197236389.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/clara-the-night-is-dark/1640463893?i=1640464474&uo=4",
     "traits": {
-      "energy": 9,
+      "energy": 10,
       "happiness": 5,
-      "social": 7,
-      "romance": 3,
-      "drama": 7
+      "social": 8,
+      "romance": 2,
+      "drama": 8
     },
     "tags": [
       "Dark",
@@ -4081,11 +4081,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b0/9c/b7/b09cb72c-cca9-5d66-bc9d-a9b5e5f86b22/5054197236389.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/delilah-pull-me-out-of-this/1640463893?i=1640463908&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 5,
       "social": 6,
       "romance": 5,
-      "drama": 8
+      "drama": 9
     },
     "tags": [
       "Emotional",
@@ -4103,7 +4103,7 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/jessie-i-miss-you/1533429291?i=1533429292&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 4,
+      "happiness": 3,
       "social": 5,
       "romance": 6,
       "drama": 6
@@ -4124,10 +4124,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/peace-u-need/1760178389?i=1760179415&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 7,
+      "happiness": 8,
       "social": 6,
-      "romance": 4,
-      "drama": 4
+      "romance": 3,
+      "drama": 3
     },
     "tags": [
       "Calm rave",
@@ -4145,10 +4145,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/hannah-the-sun/1588056607?i=1588056731&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 8,
-      "social": 7,
+      "happiness": 9,
+      "social": 8,
       "romance": 6,
-      "drama": 4
+      "drama": 3
     },
     "tags": [
       "Sunshine",
@@ -4165,10 +4165,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/c2/fc/c1c2fcbd-fda6-1f16-9fa0-c3d84594f534/190296275449.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/lights-out/1605184456?i=1605184461&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
-      "social": 8,
-      "romance": 4,
+      "social": 9,
+      "romance": 3,
       "drama": 5
     },
     "tags": [
@@ -4186,9 +4186,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b0/9c/b7/b09cb72c-cca9-5d66-bc9d-a9b5e5f86b22/5054197236389.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/kammy-like-i-do/1640463893?i=1640463909&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 7,
-      "social": 7,
+      "energy": 9,
+      "happiness": 8,
+      "social": 8,
       "romance": 5,
       "drama": 6
     },
@@ -4210,7 +4210,7 @@
       "energy": 7,
       "happiness": 6,
       "social": 6,
-      "romance": 8,
+      "romance": 9,
       "drama": 5
     },
     "tags": [
@@ -4232,7 +4232,7 @@
       "happiness": 6,
       "social": 10,
       "romance": 0,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Festival",
@@ -4250,10 +4250,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/repeat-it/1895713789?i=6764277864&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
-      "social": 7,
-      "romance": 7,
-      "drama": 3
+      "happiness": 8,
+      "social": 8,
+      "romance": 8,
+      "drama": 2
     },
     "tags": [
       "Catchy",
@@ -4271,10 +4271,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/scared-to-be-lonely/1196786247?i=1196786344&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 4,
+      "happiness": 3,
       "social": 5,
-      "romance": 8,
-      "drama": 7
+      "romance": 9,
+      "drama": 8
     },
     "tags": [
       "Bittersweet",
@@ -4291,11 +4291,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/58/a2/33/58a23353-b253-405c-b930-d5f3e6b87476/886447232422.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/high-on-life-feat-bonn/1416740613?i=1416740913&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 9,
-      "social": 8,
-      "romance": 4,
-      "drama": 3
+      "energy": 10,
+      "happiness": 10,
+      "social": 9,
+      "romance": 3,
+      "drama": 2
     },
     "tags": [
       "Euphoric",
@@ -4312,11 +4312,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/c1/6d/f9c16d36-4adb-69ff-56a6-d18d6ec1c046/886447569160.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/no-sleep-feat-bonn/1453438469?i=1453438470&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 8,
-      "social": 8,
+      "energy": 10,
+      "happiness": 9,
+      "social": 9,
       "romance": 5,
-      "drama": 4
+      "drama": 3
     },
     "tags": [
       "Party",
@@ -4336,7 +4336,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 6,
-      "romance": 8,
+      "romance": 9,
       "drama": 6
     },
     "tags": [
@@ -4355,7 +4355,7 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/used-to-love/1484631107?i=1484631112&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 4,
+      "happiness": 3,
       "social": 6,
       "romance": 6,
       "drama": 6
@@ -4377,7 +4377,7 @@
     "traits": {
       "energy": 7,
       "happiness": 6,
-      "social": 7,
+      "social": 8,
       "romance": 6,
       "drama": 5
     },
@@ -4397,10 +4397,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/drown-feat-clinton-kane/1495990375?i=1495990379&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 4,
+      "happiness": 3,
       "social": 5,
-      "romance": 7,
-      "drama": 7
+      "romance": 8,
+      "drama": 8
     },
     "tags": [
       "Emotional",
@@ -4418,9 +4418,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/so-far-away-feat-jamie-scott-romy-dya/1315767709?i=1315768443&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 4,
+      "happiness": 3,
       "social": 6,
-      "romance": 7,
+      "romance": 8,
       "drama": 6
     },
     "tags": [
@@ -4438,9 +4438,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b6/b2/c2/b6b2c2cb-f3ca-8832-7c55-1d4fffec7db5/886449015214.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/pressure-feat-tove-lo/1548278282?i=1548278285&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
-      "social": 7,
+      "social": 8,
       "romance": 5,
       "drama": 6
     },
@@ -4460,10 +4460,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/smoorverliefd/1842499183?i=1842499184&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 8,
+      "happiness": 9,
       "social": 6,
       "romance": 10,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "Head over heels",
@@ -4480,9 +4480,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/de/c7/70dec7a9-cfef-18a1-ff79-9508fdc85268/8718521057121.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/re%C3%BCnie/1842494188?i=1842494190&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 6,
-      "social": 7,
+      "social": 8,
       "romance": 5,
       "drama": 5
     },
@@ -4502,9 +4502,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/in-de-schuur/1841947614?i=1841947615&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
-      "social": 7,
-      "romance": 4,
+      "happiness": 8,
+      "social": 8,
+      "romance": 3,
       "drama": 5
     },
     "tags": [
@@ -4522,11 +4522,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/b8/52/98b85267-3f26-b4f9-25a8-8f7d900f55ad/8718521062293.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/blijven-slapen/1841967744?i=1841967748&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 7,
-      "social": 4,
-      "romance": 9,
-      "drama": 3
+      "energy": 3,
+      "happiness": 8,
+      "social": 3,
+      "romance": 10,
+      "drama": 2
     },
     "tags": [
       "Stay over",
@@ -4543,10 +4543,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/26/2e/1a262eba-0d3e-f420-42da-b3a426c109d2/8718521057565.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/ze-kent-mij/1842496250?i=1842496332&uo=4",
     "traits": {
-      "energy": 4,
+      "energy": 3,
       "happiness": 5,
-      "social": 4,
-      "romance": 8,
+      "social": 3,
+      "romance": 9,
       "drama": 5
     },
     "tags": [
@@ -4564,9 +4564,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/be/03/a3be03db-af79-14a6-af4d-314e0a898b6d/8718521055974.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/scars/1842430923?i=1842430924&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 3,
-      "social": 3,
+      "energy": 1,
+      "happiness": 2,
+      "social": 2,
       "romance": 6,
       "drama": 6
     },
@@ -4585,11 +4585,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/da/e2/96dae2a0-9715-7200-8f89-1e1b3efeea13/8718521059392.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/kleur/1842500095?i=1842500097&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 7,
+      "energy": 4,
+      "happiness": 8,
       "social": 5,
       "romance": 5,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "Colourful",
@@ -4606,10 +4606,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/67/2f/30672f38-12ee-90a1-d536-6c5de68e8db0/8718521056780.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/plankgas/1842492925?i=1842492926&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 7,
-      "social": 8,
-      "romance": 2,
+      "energy": 10,
+      "happiness": 8,
+      "social": 9,
+      "romance": 0,
       "drama": 6
     },
     "tags": [
@@ -4627,7 +4627,7 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/1e/5e/a41e5e50-37e1-b174-590a-192502f7d863/8718521053291.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/oost-indisch-doof/1842485756?i=1842486124&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 5,
       "social": 5,
       "romance": 6,
@@ -4651,7 +4651,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 6,
-      "romance": 4,
+      "romance": 3,
       "drama": 5
     },
     "tags": [
@@ -4670,10 +4670,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/eredivisie/1842488557?i=1842488561&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
-      "social": 8,
-      "romance": 2,
-      "drama": 4
+      "happiness": 8,
+      "social": 9,
+      "romance": 0,
+      "drama": 3
     },
     "tags": [
       "Big league",
@@ -4690,11 +4690,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/26/2e/1a262eba-0d3e-f420-42da-b3a426c109d2/8718521057565.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/voor-je-deur/1842496250?i=1842496334&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 4,
-      "social": 4,
-      "romance": 9,
-      "drama": 7
+      "energy": 3,
+      "happiness": 3,
+      "social": 3,
+      "romance": 10,
+      "drama": 8
     },
     "tags": [
       "At your door",
@@ -4711,10 +4711,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e1/77/b5/e177b573-9088-b8a7-2109-97d304389101/artwork.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/ik-wil-dansen/1512937673?i=1512937676&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
-      "social": 8,
-      "romance": 2,
+      "social": 9,
+      "romance": 0,
       "drama": 6
     },
     "tags": [
@@ -4732,10 +4732,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c6/b8/f6/c6b8f69f-f280-0bde-93f5-798ab1503d68/20UM1IM17611.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/licht-en-donker/1546251732?i=1546251742&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 5,
       "social": 5,
-      "romance": 4,
+      "romance": 3,
       "drama": 6
     },
     "tags": [
@@ -4753,11 +4753,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/9b/8b/379b8b32-a24e-961e-c957-a81fb2271040/24UMGIM86678.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/ik-haat-hem-voor-jou/1764892199?i=1764892201&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 3,
-      "social": 4,
-      "romance": 7,
-      "drama": 7
+      "energy": 3,
+      "happiness": 2,
+      "social": 3,
+      "romance": 8,
+      "drama": 8
     },
     "tags": [
       "Loyal friend",
@@ -4777,8 +4777,8 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 8,
-      "drama": 4
+      "romance": 9,
+      "drama": 3
     },
     "tags": [
       "Close",
@@ -4796,9 +4796,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/onbezonnen/1546251732?i=1546252407&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
-      "social": 7,
-      "romance": 4,
+      "happiness": 8,
+      "social": 8,
+      "romance": 3,
       "drama": 6
     },
     "tags": [
@@ -4816,7 +4816,7 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c6/b8/f6/c6b8f69f-f280-0bde-93f5-798ab1503d68/20UM1IM17611.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/heb-ik-dat-gezegd/1546251732?i=1546251752&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 5,
       "social": 5,
       "romance": 5,
@@ -4837,9 +4837,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d7/8d/b1/d78db184-3296-329b-c642-e269fce5f78f/8721056068395.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/kwijt/1724977002?i=1724977005&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 3,
-      "social": 3,
+      "energy": 1,
+      "happiness": 2,
+      "social": 2,
       "romance": 6,
       "drama": 6
     },
@@ -4858,10 +4858,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/39/96/01/399601f6-815c-936e-930b-0e472f5d4077/21UM1IM50986.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/zonder-gezicht-feat-s10/1612725593?i=1612725605&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 4,
-      "social": 4,
-      "romance": 4,
+      "energy": 3,
+      "happiness": 3,
+      "social": 3,
+      "romance": 3,
       "drama": 6
     },
     "tags": [
@@ -4879,11 +4879,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c6/b8/f6/c6b8f69f-f280-0bde-93f5-798ab1503d68/20UM1IM17611.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/goud/1546251732?i=1546252388&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 7,
+      "energy": 4,
+      "happiness": 8,
       "social": 5,
       "romance": 6,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "Precious",
@@ -4900,10 +4900,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ac/f3/37/acf33771-60da-21b0-3c31-83fcd780e92c/8720923395978.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/als-ik-god-was/1671190803?i=1671190805&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 4,
-      "social": 3,
-      "romance": 2,
+      "energy": 1,
+      "happiness": 3,
+      "social": 2,
+      "romance": 0,
       "drama": 6
     },
     "tags": [
@@ -4921,9 +4921,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/39/96/01/399601f6-815c-936e-930b-0e472f5d4077/21UM1IM50986.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/een-teken/1612725593?i=1612726034&uo=4",
     "traits": {
-      "energy": 4,
+      "energy": 3,
       "happiness": 5,
-      "social": 4,
+      "social": 3,
       "romance": 6,
       "drama": 5
     },
@@ -4942,10 +4942,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/39/96/01/399601f6-815c-936e-930b-0e472f5d4077/21UM1IM50986.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/uitzinnig/1612725593?i=1612725603&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 7,
-      "social": 8,
-      "romance": 4,
+      "energy": 9,
+      "happiness": 8,
+      "social": 9,
+      "romance": 3,
       "drama": 6
     },
     "tags": [
@@ -4963,11 +4963,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/ac/a4/a7aca424-fe51-f851-8048-e5ec61a4eaaf/886447411049.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/als-het-avond-is/1440301780?i=1440301993&uo=4",
     "traits": {
-      "energy": 3,
+      "energy": 1,
       "happiness": 6,
-      "social": 4,
-      "romance": 9,
-      "drama": 3
+      "social": 3,
+      "romance": 10,
+      "drama": 2
     },
     "tags": [
       "Evening",
@@ -4984,11 +4984,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3f/91/df/3f91dfe5-20eb-e823-c3ce-120af8c59004/886449285495.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/lichtje-branden/1586787680?i=1586787996&uo=4",
     "traits": {
-      "energy": 3,
+      "energy": 1,
       "happiness": 5,
-      "social": 4,
-      "romance": 7,
-      "drama": 4
+      "social": 3,
+      "romance": 8,
+      "drama": 3
     },
     "tags": [
       "Keep a light on",
@@ -5005,10 +5005,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/77/be/3a77be6c-7583-1de5-e6ac-5dc7425c925d/196873707266.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/niemand/1845874654?i=1845874656&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 4,
-      "social": 4,
-      "romance": 7,
+      "energy": 3,
+      "happiness": 3,
+      "social": 3,
+      "romance": 8,
       "drama": 5
     },
     "tags": [
@@ -5026,10 +5026,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/e8/95/c0e8953d-4f81-70f5-decf-50f4a22a80b1/196874706398.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/pijnstiller/6813491233?i=6813491235&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 4,
-      "social": 4,
-      "romance": 7,
+      "energy": 3,
+      "happiness": 3,
+      "social": 3,
+      "romance": 8,
       "drama": 6
     },
     "tags": [
@@ -5047,11 +5047,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/28/ef/97/28ef9759-41dc-dee6-772d-567fb63a7179/886447811955.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/blauwe-dag/1468914170?i=1468914247&uo=4",
     "traits": {
-      "energy": 4,
+      "energy": 3,
       "happiness": 6,
       "social": 5,
       "romance": 6,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "Blue sky",
@@ -5068,11 +5068,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/53/55/c3/5355c337-64c3-25fc-4b57-82817961c3ff/886449108695.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/goud/1554334108?i=1554334112&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 7,
+      "energy": 3,
+      "happiness": 8,
       "social": 5,
-      "romance": 9,
-      "drama": 3
+      "romance": 10,
+      "drama": 2
     },
     "tags": [
       "Golden",
@@ -5089,9 +5089,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f1/26/4a/f1264a51-54ca-f55a-88dc-33f5e0708709/886448674320.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/de-overkant/1525342809?i=1525342810&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 4,
-      "social": 4,
+      "energy": 3,
+      "happiness": 3,
+      "social": 3,
       "romance": 6,
       "drama": 5
     },
@@ -5110,11 +5110,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3f/91/df/3f91dfe5-20eb-e823-c3ce-120af8c59004/886449285495.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/tussen-jou-mij/1586787680?i=1586787694&uo=4",
     "traits": {
-      "energy": 3,
+      "energy": 1,
       "happiness": 6,
-      "social": 3,
-      "romance": 9,
-      "drama": 4
+      "social": 2,
+      "romance": 10,
+      "drama": 3
     },
     "tags": [
       "Just the two of you",
@@ -5131,10 +5131,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5b/60/80/5b6080d8-e2e7-a74a-5c05-22eb61d82e67/196589414496.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/kwijt/1641071587?i=1641071588&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 3,
-      "social": 3,
-      "romance": 7,
+      "energy": 1,
+      "happiness": 2,
+      "social": 2,
+      "romance": 8,
       "drama": 6
     },
     "tags": [
@@ -5152,10 +5152,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/42/e8/07/42e80729-8349-bdd3-db6a-d68a07996df7/196589760302.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/slapeloosheid/1659415210?i=1659415213&uo=4",
     "traits": {
-      "energy": 3,
-      "happiness": 3,
-      "social": 2,
-      "romance": 7,
+      "energy": 1,
+      "happiness": 2,
+      "social": 0,
+      "romance": 8,
       "drama": 6
     },
     "tags": [
@@ -5173,11 +5173,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e8/e4/8d/e8e48da1-19c3-466b-86af-c97a9dcfd8d9/886447855102.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/mag-ik-daar-even-stil-bij-staan/1476535242?i=1476535255&uo=4",
     "traits": {
-      "energy": 2,
+      "energy": 0,
       "happiness": 5,
-      "social": 3,
+      "social": 2,
       "romance": 6,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "Stillness",
@@ -5194,11 +5194,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4c/d0/4f/4cd04f0c-c140-ad37-c920-70cbc8f7b68b/886449407712.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/onderweg-naar-later/1573775940?i=1573775941&uo=4",
     "traits": {
-      "energy": 4,
+      "energy": 3,
       "happiness": 6,
-      "social": 4,
+      "social": 3,
       "romance": 6,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "On the road",
@@ -5216,10 +5216,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/you-me/1769736263?i=1769736267&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 8,
-      "social": 7,
-      "romance": 8,
-      "drama": 3
+      "happiness": 9,
+      "social": 8,
+      "romance": 9,
+      "drama": 2
     },
     "tags": [
       "You and me",
@@ -5257,10 +5257,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/9b/0a/f89b0ad7-410b-2c10-bceb-44fcf01f2ebe/8718857628118.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/ja-ja-nee-nee/1769317433?i=1769317434&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 7,
-      "social": 7,
-      "romance": 4,
+      "energy": 9,
+      "happiness": 8,
+      "social": 8,
+      "romance": 3,
       "drama": 6
     },
     "tags": [
@@ -5278,11 +5278,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/83/20/6083209b-a699-f4de-404d-1564c4a32117/8720205395511.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/kinderwens/1769284795?i=1769284800&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 6,
       "social": 5,
-      "romance": 8,
-      "drama": 4
+      "romance": 9,
+      "drama": 3
     },
     "tags": [
       "Future plans",
@@ -5300,10 +5300,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/ik-haat-je/1769284795?i=1769284798&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 4,
+      "happiness": 3,
       "social": 6,
       "romance": 5,
-      "drama": 8
+      "drama": 9
     },
     "tags": [
       "Love-hate",
@@ -5321,10 +5321,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/dit-is-voor-jou/1769284795?i=1769284805&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 7,
+      "happiness": 8,
       "social": 6,
-      "romance": 8,
-      "drama": 4
+      "romance": 9,
+      "drama": 3
     },
     "tags": [
       "Dedication",
@@ -5341,11 +5341,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/22/40/032240c0-4f1b-abb8-9374-dd9e64c038f6/8718857628125.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/alles-kapot/1769317934?i=1769318090&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 4,
-      "social": 7,
-      "romance": 3,
-      "drama": 9
+      "energy": 9,
+      "happiness": 3,
+      "social": 8,
+      "romance": 2,
+      "drama": 10
     },
     "tags": [
       "Everything broke",
@@ -5364,9 +5364,9 @@
     "traits": {
       "energy": 7,
       "happiness": 6,
-      "social": 7,
-      "romance": 3,
-      "drama": 7
+      "social": 8,
+      "romance": 2,
+      "drama": 8
     },
     "tags": [
       "Mess",
@@ -5383,11 +5383,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/83/20/6083209b-a699-f4de-404d-1564c4a32117/8720205395511.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/ik-zie-je/1769284795?i=1769284796&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 6,
       "social": 5,
-      "romance": 7,
-      "drama": 4
+      "romance": 8,
+      "drama": 3
     },
     "tags": [
       "I see you",
@@ -5407,7 +5407,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 6,
-      "romance": 4,
+      "romance": 3,
       "drama": 5
     },
     "tags": [
@@ -5425,11 +5425,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/83/20/6083209b-a699-f4de-404d-1564c4a32117/8720205395511.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/dansen-op-de-regenboog/1769284795?i=1769284804&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 8,
-      "social": 8,
+      "energy": 9,
+      "happiness": 9,
+      "social": 9,
       "romance": 5,
-      "drama": 4
+      "drama": 3
     },
     "tags": [
       "Rainbow",
@@ -5446,11 +5446,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/7e/e7/a37ee789-90b5-4f3e-5fb6-20a08953a954/8720693683305.png/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/psycho/1769550106?i=1769550107&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 5,
-      "social": 7,
-      "romance": 4,
-      "drama": 9
+      "social": 8,
+      "romance": 3,
+      "drama": 10
     },
     "tags": [
       "Unhinged",
@@ -5467,11 +5467,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/c9/5c/43c95c47-fe72-f3be-79d0-fc3bbaf5cb30/8718521059804.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/hyperventilatie/1841539863?i=1841540232&uo=4",
     "traits": {
-      "energy": 8,
+      "energy": 9,
       "happiness": 6,
-      "social": 7,
-      "romance": 7,
-      "drama": 7
+      "social": 8,
+      "romance": 8,
+      "drama": 8
     },
     "tags": [
       "Racing heart",
@@ -5489,10 +5489,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/beetje-van-mij/1790959109?i=1790959110&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 7,
+      "happiness": 8,
       "social": 6,
-      "romance": 8,
-      "drama": 4
+      "romance": 9,
+      "drama": 3
     },
     "tags": [
       "A bit of me",
@@ -5510,9 +5510,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/hotelschool/1842004261?i=1842004272&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
-      "social": 7,
-      "romance": 4,
+      "happiness": 8,
+      "social": 8,
+      "romance": 3,
       "drama": 5
     },
     "tags": [
@@ -5530,11 +5530,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/73/5c/0b735cb3-4aa8-8354-7a64-7a4a5d5cefc7/827568025944.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/de-enige/6768957939?i=6768958432&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 6,
       "social": 5,
-      "romance": 9,
-      "drama": 4
+      "romance": 10,
+      "drama": 3
     },
     "tags": [
       "The one",
@@ -5552,10 +5552,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/hallo/1842004261?i=1842004262&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 7,
+      "happiness": 8,
       "social": 6,
       "romance": 6,
-      "drama": 4
+      "drama": 3
     },
     "tags": [
       "Hello",
@@ -5575,7 +5575,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 6,
-      "romance": 7,
+      "romance": 8,
       "drama": 5
     },
     "tags": [
@@ -5594,10 +5594,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/leuk/1841539889?i=1841540135&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 8,
-      "social": 8,
-      "romance": 3,
-      "drama": 4
+      "happiness": 9,
+      "social": 9,
+      "romance": 2,
+      "drama": 3
     },
     "tags": [
       "Fun",
@@ -5617,7 +5617,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 8,
+      "romance": 9,
       "drama": 6
     },
     "tags": [
@@ -5635,10 +5635,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/32/c1/05/32c105e4-2a68-082a-a8df-bfa89950ce23/5054197955976.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/blindelings/1724840608?i=1724840610&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 6,
       "social": 5,
-      "romance": 9,
+      "romance": 10,
       "drama": 5
     },
     "tags": [
@@ -5677,10 +5677,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/c9/5c/43c95c47-fe72-f3be-79d0-fc3bbaf5cb30/8718521059804.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/discotheek/1841539863?i=1841540238&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 8,
-      "social": 9,
-      "romance": 4,
+      "energy": 10,
+      "happiness": 9,
+      "social": 10,
+      "romance": 3,
       "drama": 5
     },
     "tags": [
@@ -5699,10 +5699,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/bootje/1841540435?i=1841540436&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 9,
-      "social": 9,
-      "romance": 3,
-      "drama": 2
+      "happiness": 10,
+      "social": 10,
+      "romance": 2,
+      "drama": 0
     },
     "tags": [
       "Boat day",
@@ -5719,10 +5719,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/69/a0/6669a054-9751-7989-e552-029199f80489/25UMGIM47555.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/zaazaa-feat-shallipopi/1807336156?i=1807336496&uo=4",
     "traits": {
-      "energy": 9,
-      "happiness": 8,
-      "social": 9,
-      "romance": 3,
+      "energy": 10,
+      "happiness": 9,
+      "social": 10,
+      "romance": 2,
       "drama": 5
     },
     "tags": [
@@ -5741,10 +5741,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/pretty-girls/1735304217?i=1735304218&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 8,
-      "social": 8,
+      "happiness": 9,
+      "social": 9,
       "romance": 6,
-      "drama": 4
+      "drama": 3
     },
     "tags": [
       "Flirty",
@@ -5764,8 +5764,8 @@
       "energy": 7,
       "happiness": 6,
       "social": 6,
-      "romance": 7,
-      "drama": 7
+      "romance": 8,
+      "drama": 8
     },
     "tags": [
       "Rollercoaster",
@@ -5783,9 +5783,9 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/paparazzi/1746520154?i=1746520593&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
-      "social": 7,
-      "romance": 4,
+      "happiness": 8,
+      "social": 8,
+      "romance": 3,
       "drama": 6
     },
     "tags": [
@@ -5803,9 +5803,9 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1e/d9/94/1ed994c9-a0aa-73d2-12fa-2975627be2a9/18UMGIM79193.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/regen-feat-bl%C3%B8f/1443499826?i=1443500141&uo=4",
     "traits": {
-      "energy": 4,
-      "happiness": 3,
-      "social": 4,
+      "energy": 3,
+      "happiness": 2,
+      "social": 3,
       "romance": 6,
       "drama": 6
     },
@@ -5824,11 +5824,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/03/93/1d/03931dda-e30c-e761-68ac-b13c8a81a731/22UMGIM32008.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/waistline/1615549039?i=1615549319&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 8,
-      "social": 8,
+      "energy": 9,
+      "happiness": 9,
+      "social": 9,
       "romance": 6,
-      "drama": 3
+      "drama": 2
     },
     "tags": [
       "Dance",
@@ -5845,11 +5845,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/98/bd/f6/98bdf680-5ba3-7598-1ea5-8cc1821036cc/19UMGIM81091.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/only-you-feat-philly-mor%C3%A9/1479015211?i=1479015223&uo=4",
     "traits": {
-      "energy": 5,
-      "happiness": 7,
+      "energy": 4,
+      "happiness": 8,
       "social": 5,
-      "romance": 9,
-      "drama": 3
+      "romance": 10,
+      "drama": 2
     },
     "tags": [
       "Only you",
@@ -5867,8 +5867,8 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/bottega-mami/1591423370?i=1591423775&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
-      "social": 7,
+      "happiness": 8,
+      "social": 8,
       "romance": 5,
       "drama": 5
     },
@@ -5888,10 +5888,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/venus-feat-ronnie-flex-snelle/1500580505?i=1500580693&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 7,
-      "social": 7,
-      "romance": 7,
-      "drama": 4
+      "happiness": 8,
+      "social": 8,
+      "romance": 8,
+      "drama": 3
     },
     "tags": [
       "Crew",
@@ -5909,10 +5909,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/d%C3%ADmelo-feat-jayh/1443499826?i=1443500161&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 7,
-      "social": 7,
-      "romance": 7,
-      "drama": 4
+      "happiness": 8,
+      "social": 8,
+      "romance": 8,
+      "drama": 3
     },
     "tags": [
       "Latin",
@@ -5929,10 +5929,10 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1e/d9/94/1ed994c9-a0aa-73d2-12fa-2975627be2a9/18UMGIM79193.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/timer-tot-tien/1443499826?i=1443499981&uo=4",
     "traits": {
-      "energy": 5,
+      "energy": 4,
       "happiness": 6,
       "social": 5,
-      "romance": 4,
+      "romance": 3,
       "drama": 5
     },
     "tags": [
@@ -5972,10 +5972,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/sorry/1440868361?i=1440868375&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 4,
-      "social": 7,
+      "happiness": 3,
+      "social": 8,
       "romance": 5,
-      "drama": 7
+      "drama": 8
     },
     "tags": [
       "Apology",
@@ -5994,8 +5994,8 @@
     "traits": {
       "energy": 7,
       "happiness": 6,
-      "social": 7,
-      "romance": 3,
+      "social": 8,
+      "romance": 2,
       "drama": 6
     },
     "tags": [
@@ -6013,11 +6013,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/47/63/1447634f-dc47-e3e5-304b-60ad839f6dc8/00602537896516.rgb.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/war/1440812988?i=1440813247&uo=4",
     "traits": {
-      "energy": 8,
-      "happiness": 4,
-      "social": 8,
-      "romance": 2,
-      "drama": 8
+      "energy": 9,
+      "happiness": 3,
+      "social": 9,
+      "romance": 0,
+      "drama": 9
     },
     "tags": [
       "Battle",
@@ -6037,7 +6037,7 @@
       "energy": 7,
       "happiness": 5,
       "social": 6,
-      "romance": 4,
+      "romance": 3,
       "drama": 6
     },
     "tags": [
@@ -6057,8 +6057,8 @@
     "traits": {
       "energy": 7,
       "happiness": 5,
-      "social": 7,
-      "romance": 3,
+      "social": 8,
+      "romance": 2,
       "drama": 6
     },
     "tags": [
@@ -6077,7 +6077,7 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/do-i-ever/1440868361?i=1440868363&uo=4",
     "traits": {
       "energy": 6,
-      "happiness": 4,
+      "happiness": 3,
       "social": 5,
       "romance": 6,
       "drama": 6
@@ -6119,10 +6119,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/all-for-nothing/1440812988?i=1440813222&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 4,
+      "happiness": 3,
       "social": 6,
-      "romance": 4,
-      "drama": 7
+      "romance": 3,
+      "drama": 8
     },
     "tags": [
       "For nothing",
@@ -6140,10 +6140,10 @@
     "appleMusicUrl": "https://music.apple.com/nl/album/done-with-it/1440812988?i=1440813231&uo=4",
     "traits": {
       "energy": 7,
-      "happiness": 4,
+      "happiness": 3,
       "social": 6,
-      "romance": 4,
-      "drama": 7
+      "romance": 3,
+      "drama": 8
     },
     "tags": [
       "Done",
@@ -6183,8 +6183,8 @@
     "traits": {
       "energy": 6,
       "happiness": 6,
-      "social": 7,
-      "romance": 3,
+      "social": 8,
+      "romance": 2,
       "drama": 5
     },
     "tags": [
@@ -6204,9 +6204,9 @@
     "traits": {
       "energy": 7,
       "happiness": 5,
-      "social": 7,
-      "romance": 3,
-      "drama": 7
+      "social": 8,
+      "romance": 2,
+      "drama": 8
     },
     "tags": [
       "Control",
