@@ -13,6 +13,8 @@
  * - Every title from the song list is matched against that answer.
  *   If a title isn't there (big artists have more than 200 songs), we ask once more
  *   for that one title. Titles that still can't be found are reported at the end.
+ * - An artist in artists.json can list other names it released music under, e.g.
+ *   { "name": "George Michael", "genre": "pop", "also": ["Wham!"] }
  * - For every song we save the iTunes genre (primaryGenreName) and the release year.
  * - Songs already in songs.json are never removed or changed. The script only adds
  *   new songs, and fills in genre / releaseYear / group on old songs that don't have them yet.
@@ -78,8 +80,9 @@ function titleKey(title) {
  * "Queen", "Queen & David Bowie", "London Symphony Orchestra & John Williams" all count for their artist.
  */
 function artistMatches(itunesName, wanted) {
-  const a = normalize(itunesName).replace(/\.+$/, '');
-  const w = normalize(wanted).replace(/\.+$/, '');
+  // dots don't matter: "Fred again.." = "Fred again", "R.E.M." = "REM"
+  const a = normalize(itunesName).replace(/\./g, '');
+  const w = normalize(wanted).replace(/\./g, '');
   if (a === w) return true;
   if ([' & ', ', ', ' feat', ' ft.', ' x ', ' and ', ' with ', ' / '].some((sep) => a.startsWith(w + sep))) return true;
   const parts = a.split(/\s*(?:,|&|\/|\bfeat\.?|\bft\.|\bwith\b|\band\b|\bx\b)\s*/).map((p) => p.trim());
@@ -142,11 +145,18 @@ const searchTitle = (name, title, fresh) => itunes(
   'title-' + name + '-' + title, fresh);
 
 /** Pick the best iTunes track for one title: exact title, original album, earliest release. */
+/** Our artist is the credited artist, one of its other names ("also" in artists.json), or "feat." in the title. */
+function byArtist(track, artist) {
+  const names = [artist.name, ...(artist.also || [])];
+  const feat = (track.trackName.match(/[([]\s*(?:feat\.?|ft\.|with)\s+([^)\]]+)[)\]]/i) || [])[1] || '';
+  return names.some((n) => artistMatches(track.artistName, n) || (feat && artistMatches(feat, n)));
+}
+
 function findTrack(results, artist, title) {
   const key = titleKey(title);
   const candidates = results.filter((t) =>
     t.wrapperType === 'track' && t.kind === 'song' &&
-    artistMatches(t.artistName, artist) &&
+    byArtist(t, artist) &&
     titleKey(t.trackName) === key &&
     !isUnwanted(t, title));
   if (!candidates.length) return null;
@@ -228,8 +238,11 @@ async function main() {
     let found = 0, missed = 0;
     for (const entry of wanted) {
       if (haveTitles.has(titleKey(entry.title))) { found++; continue; }
-      let track = findTrack(results, artist.name, entry.title);
-      if (!track) track = findTrack(await searchTitle(artist.name, entry.title, fresh), artist.name, entry.title);
+      let track = findTrack(results, artist, entry.title);
+      if (!track) track = findTrack(await searchTitle(artist.name, entry.title, fresh), artist, entry.title);
+      for (const other of artist.also || []) {
+        if (!track) track = findTrack(await searchTitle(other, entry.title, fresh), artist, entry.title);
+      }
       if (!track) { missed++; notFound.push(`${artist.name} - ${entry.title}`); continue; }
       if (ids.has(String(track.trackId))) { found++; continue; }
       ids.add(String(track.trackId));

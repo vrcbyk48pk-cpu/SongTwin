@@ -407,8 +407,7 @@
       {"title":"Ik Meen 't","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":10,"drama":7},"tags":["Sincere","Accordion","Warm"],"why":"You mean every word today. Sincere and a little sentimental."},
       {"title":"Wij Houden van Oranje","traits":{"energy":9,"happiness":10,"social":10,"nostalgia":10,"drama":4},"tags":["Oranje","Football","Party"],"why":"Head to toe in orange, singing at full volume. Hup Holland Hup."},
       {"title":"De Vlieger","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":10,"drama":7},"tags":["Childhood","Kite","Wistful"],"why":"A kite on a windy day, memories of being little. Sweet and wistful."},
-      {"title":"Geef Mij Je Angst","traits":{"energy":3,"happiness":4,"social":3,"nostalgia":10,"drama":9},"tags":["Comforting","Ballad","Big"],"why":"You're everyone's comfort blanket today. Big, warm voice."},
-      {"title":"Wat Is Dan Een Leven","traits":{"energy":3,"happiness":4,"social":3,"nostalgia":10,"drama":8},"tags":["Life questions","Ballad","Café"],"why":"Big life questions over a café ballad."}
+      {"title":"Geef Mij Je Angst","traits":{"energy":3,"happiness":4,"social":3,"nostalgia":10,"drama":9},"tags":["Comforting","Ballad","Big"],"why":"You're everyone's comfort blanket today. Big, warm voice."}
     ],
     "Doe Maar": [
       {"title":"Is Dit Alles","traits":{"energy":5,"happiness":5,"social":4,"nostalgia":10,"drama":6},"tags":["Ska","Wondering","Dutch classic"],"why":"Is this all there is? You're asking with a ska beat and a shrug."},
@@ -426,10 +425,7 @@
       {"title":"De Waarheid","traits":{"energy":4,"happiness":4,"social":3,"nostalgia":10,"drama":8},"tags":["Honest","Ballad","Serious"],"why":"You want to hear the truth today. Serious face, big chorus."},
       {"title":"Binnen","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":9,"drama":7},"tags":["Ballad","Close","Warm"],"why":"Warm and close. You're staying in with your thoughts."},
       {"title":"Wat Zou Je Doen","traits":{"energy":4,"happiness":6,"social":5,"nostalgia":10,"drama":7},"tags":["Big question","Ballad","Hopeful"],"why":"What would you do with one more day? You're thinking it over."},
-      {"title":"Vrij Zijn","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":9,"drama":6},"tags":["Freedom","Upbeat","Big"],"why":"You're feeling free today. Windows open, singing loudly."},
-      {"title":"Mooi","traits":{"energy":4,"happiness":7,"social":4,"nostalgia":9,"drama":5},"tags":["Gentle","Warm","Sweet"],"why":"Gentle and warm. You're noticing beautiful little things."},
-      {"title":"Lippenstift","traits":{"energy":6,"happiness":7,"social":5,"nostalgia":9,"drama":5},"tags":["Upbeat","Cheeky","Pop"],"why":"Upbeat Dutch pop with a cheeky grin."},
-      {"title":"Everytime I Think of You","traits":{"energy":6,"happiness":7,"social":5,"nostalgia":9,"drama":6},"tags":["Dance pop","Bright","Throwback"],"why":"Bright late-90s dance pop. Instant throwback."}
+      {"title":"Vrij Zijn","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":9,"drama":6},"tags":["Freedom","Upbeat","Big"],"why":"You're feeling free today. Windows open, singing loudly."}
     ],
     "BLØF": [
       {"title":"Zoutelande","traits":{"energy":4,"happiness":6,"social":5,"nostalgia":8,"drama":6},"tags":["Seaside","Zeeland","Calm"],"why":"A quiet beach in Zeeland, wind in your hair. Peaceful and a little wistful."},
@@ -438,13 +434,9 @@
       {"title":"Omarm","traits":{"energy":5,"happiness":7,"social":5,"nostalgia":9,"drama":6},"tags":["Hug","Warm","Big chorus"],"why":"A big warm hug of a song. You want to wrap everyone up."},
       {"title":"Liefs Uit Londen","traits":{"energy":5,"happiness":5,"social":4,"nostalgia":9,"drama":6},"tags":["Travel","Postcard","Wistful"],"why":"Sending a postcard from somewhere far away. A bit homesick, a bit happy."},
       {"title":"Harder Dan Ik Hebben Kan","traits":{"energy":6,"happiness":4,"social":4,"nostalgia":9,"drama":8},"tags":["Intense","Big","Rock"],"why":"Too much at once. You're feeling everything a bit harder today."},
-      {"title":"Alles Is Liefde","traits":{"energy":5,"happiness":7,"social":5,"nostalgia":9,"drama":5},"tags":["Warm","Optimist","Easy"],"why":"Everything is going to be fine. Warm and easy."},
-      {"title":"Wat Zou Je Doen?","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":9,"drama":6},"tags":["Wondering","Calm","Ballad"],"why":"Wondering what you'd do differently. Calm and thoughtful."},
-      {"title":"Dansen Aan Zee","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":8,"drama":4},"tags":["Seaside","Dance","Summer"],"why":"Dancing at the beach with sand in your shoes."},
-      {"title":"Mens","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":8,"drama":6},"tags":["Thoughtful","Calm","Gentle"],"why":"Thoughtful and calm. You're thinking about people in general."}
+      {"title":"Dansen Aan Zee","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":8,"drama":4},"tags":["Seaside","Dance","Summer"],"why":"Dancing at the beach with sand in your shoes."}
     ],
     "Suzan & Freek": [
-      {"title":"Gold","traits":{"energy":5,"happiness":6,"social":5,"nostalgia":4,"drama":6},"tags":["Duet","Warm","Big chorus"],"why":"A warm duet with a big chorus. You're feeling golden."},
       {"title":"Als Het Avond Is","traits":{"energy":4,"happiness":6,"social":5,"nostalgia":5,"drama":6},"tags":["Evening","Calm","Duet"],"why":"Evening light, quiet street. Calm and content."}
     ],
     "Joni Mitchell": [
@@ -866,6 +858,916 @@
       {"title":"Savior Complex","traits":{"energy":2,"happiness":4,"social":1,"nostalgia":3,"drama":5},"tags":["Soft","Gentle","Strings"],"why":"Soft and gentle strings."},
       {"title":"Scott Street","traits":{"energy":3,"happiness":3,"social":2,"nostalgia":4,"drama":7},"tags":["Walking","Wistful","Quiet"],"why":"Walking past old places, feeling wistful."},
       {"title":"Moon Song","traits":{"energy":2,"happiness":3,"social":1,"nostalgia":3,"drama":7},"tags":["Quiet","Honest","Moon"],"why":"Quiet and honest under the moon."}
+    ],
+    "The Beatles": [
+      {"title":"Here Comes the Sun","traits":{"energy":5,"happiness":9,"social":5,"nostalgia":10,"drama":2},"tags":["Sunshine","Fresh start","Gentle"],"why":"The first sunny morning after a long grey week. Everything feels lighter."},
+      {"title":"Hey Jude","traits":{"energy":5,"happiness":7,"social":9,"nostalgia":10,"drama":8},"tags":["Na na na","Sing-along","Big finish"],"why":"Starts gentle and ends with everyone singing \"na na na\" for five minutes."},
+      {"title":"Let It Be","traits":{"energy":3,"happiness":5,"social":5,"nostalgia":10,"drama":7},"tags":["Calm","Piano","Wise"],"why":"Something isn't going to plan and you're calmly letting it be."},
+      {"title":"Yesterday","traits":{"energy":2,"happiness":3,"social":2,"nostalgia":10,"drama":7},"tags":["Acoustic","Wistful","Short"],"why":"Two minutes of quiet looking back. Gentle and wistful."},
+      {"title":"Come Together","traits":{"energy":6,"happiness":6,"social":6,"nostalgia":10,"drama":5},"tags":["Bass groove","Cool","Strange"],"why":"Cool, strange and groovy. You're in an odd but good mood."},
+      {"title":"Twist and Shout","traits":{"energy":9,"happiness":10,"social":10,"nostalgia":10,"drama":4},"tags":["Shout","Dance","Party"],"why":"Everybody shouting and twisting. Pure party."},
+      {"title":"A Hard Day's Night","traits":{"energy":8,"happiness":8,"social":7,"nostalgia":10,"drama":3},"tags":["Busy day","Jangly","Fun"],"why":"You've worked like a dog today and you're still upbeat."},
+      {"title":"Help!","traits":{"energy":9,"happiness":6,"social":6,"nostalgia":10,"drama":6},"tags":["Fast","Overwhelmed","Catchy"],"why":"Overwhelmed, but in a catchy, upbeat way."},
+      {"title":"Yellow Submarine","traits":{"energy":5,"happiness":10,"social":9,"nostalgia":10,"drama":2},"tags":["Silly","Childhood","Sing-along"],"why":"Silly, singalong and childish in the best way."},
+      {"title":"Ob-La-Di, Ob-La-Da","traits":{"energy":7,"happiness":10,"social":8,"nostalgia":10,"drama":1},"tags":["Bouncy","Life goes on","Silly"],"why":"Life goes on, bra. Bouncy and silly."},
+      {"title":"Penny Lane","traits":{"energy":6,"happiness":9,"social":6,"nostalgia":10,"drama":2},"tags":["Neighbourhood","Trumpet","Sunny"],"why":"A walk through your neighbourhood, waving at everyone."},
+      {"title":"Strawberry Fields Forever","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":10,"drama":6},"tags":["Dreamy","Strange","Childhood"],"why":"Dreamy, strange and a bit childlike."},
+      {"title":"Eleanor Rigby","traits":{"energy":4,"happiness":3,"social":3,"nostalgia":10,"drama":7},"tags":["Strings","Story","People watching"],"why":"People watching on a grey day. Strings and stories."},
+      {"title":"Blackbird","traits":{"energy":2,"happiness":6,"social":1,"nostalgia":10,"drama":5},"tags":["Acoustic","Gentle","Early morning"],"why":"Gentle guitar in the early morning. Quiet and hopeful."},
+      {"title":"While My Guitar Gently Weeps","traits":{"energy":5,"happiness":4,"social":4,"nostalgia":10,"drama":7},"tags":["Guitar solo","Moody","Classic"],"why":"Moody guitar for a thoughtful day."},
+      {"title":"Something","traits":{"energy":3,"happiness":6,"social":3,"nostalgia":10,"drama":5},"tags":["Gentle","Warm","Classic"],"why":"Gentle and warm. Something about today feels nice."},
+      {"title":"I Want to Hold Your Hand","traits":{"energy":8,"happiness":10,"social":8,"nostalgia":10,"drama":2},"tags":["Early Beatles","Giddy","Bouncy"],"why":"Giddy and bouncy. 1963 in two minutes."},
+      {"title":"Can't Buy Me Love","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":10,"drama":2},"tags":["Fast","Fun","Jangly"],"why":"Fast, fun and jangly."},
+      {"title":"Got to Get You into My Life","traits":{"energy":8,"happiness":9,"social":7,"nostalgia":10,"drama":3},"tags":["Horns","Upbeat","Excited"],"why":"Big horns and excitement. Something good is happening."},
+      {"title":"In My Life","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":10,"drama":7},"tags":["Memories","Gentle","Places"],"why":"Thinking about all the places you remember. Gentle and fond."},
+      {"title":"Lucy in the Sky with Diamonds","traits":{"energy":4,"happiness":7,"social":4,"nostalgia":10,"drama":5},"tags":["Dreamy","Colourful","Strange"],"why":"Dreamy and colourful. You're in a strange, imaginative mood."},
+      {"title":"Golden Slumbers","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":10,"drama":8},"tags":["Lullaby","Big","Medley"],"why":"A lullaby that turns huge. Sleepy and dramatic."},
+      {"title":"I Saw Her Standing There","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":10,"drama":2},"tags":["Rock'n'roll","Count-in","Fun"],"why":"One, two, three, four! Pure rock'n'roll fun."},
+      {"title":"Drive My Car","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":10,"drama":3},"tags":["Cheeky","Groove","Beep beep"],"why":"Cheeky groove with a beep beep."}
+    ],
+    "The Rolling Stones": [
+      {"title":"(I Can't Get No) Satisfaction","traits":{"energy":8,"happiness":5,"social":7,"nostalgia":10,"drama":6},"tags":["Riff","Restless","Iconic"],"why":"That riff. You're restless and nothing quite satisfies today."},
+      {"title":"Paint It Black","traits":{"energy":8,"happiness":3,"social":5,"nostalgia":10,"drama":9},"tags":["Dark","Sitar","Intense"],"why":"Dark and intense. You want everything painted black today."},
+      {"title":"Sympathy for the Devil","traits":{"energy":7,"happiness":5,"social":6,"nostalgia":10,"drama":8},"tags":["Woo-woo","Samba","Theatrical"],"why":"Theatrical and groovy. You're playing the villain for fun."},
+      {"title":"Gimme Shelter","traits":{"energy":7,"happiness":3,"social":5,"nostalgia":10,"drama":10},"tags":["Storm","Intense","Big voice"],"why":"A storm is coming and the backing vocal is enormous."},
+      {"title":"Start Me Up","traits":{"energy":9,"happiness":8,"social":8,"nostalgia":10,"drama":4},"tags":["Riff","Kick-off","Energy"],"why":"Start me up. You're ready to go."},
+      {"title":"Angie","traits":{"energy":2,"happiness":4,"social":2,"nostalgia":10,"drama":7},"tags":["Acoustic","Gentle","Ballad"],"why":"Gentle acoustic ballad. Slow and wistful."},
+      {"title":"Wild Horses","traits":{"energy":2,"happiness":4,"social":2,"nostalgia":10,"drama":7},"tags":["Acoustic","Gentle","Slow"],"why":"Slow, gentle and wistful."},
+      {"title":"Brown Sugar","traits":{"energy":9,"happiness":8,"social":8,"nostalgia":10,"drama":5},"tags":["Riff","Party","Loud"],"why":"Loud riff and party energy."},
+      {"title":"Jumpin' Jack Flash","traits":{"energy":9,"happiness":7,"social":7,"nostalgia":10,"drama":5},"tags":["Riff","Wild","Fun"],"why":"Wild riff, wild energy."},
+      {"title":"You Can't Always Get What You Want","traits":{"energy":5,"happiness":5,"social":7,"nostalgia":10,"drama":8},"tags":["Choir","Wise","Long"],"why":"You can't always get what you want, but you get what you need. Big choir."},
+      {"title":"Honky Tonk Women","traits":{"energy":7,"happiness":8,"social":8,"nostalgia":10,"drama":4},"tags":["Cowbell","Bar","Rock"],"why":"Cowbell and a bar-room swagger."},
+      {"title":"Miss You","traits":{"energy":7,"happiness":6,"social":6,"nostalgia":10,"drama":5},"tags":["Disco","Groove","Night"],"why":"Disco-rock groove for a late night."},
+      {"title":"Ruby Tuesday","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":10,"drama":6},"tags":["Gentle","Free spirit","Classic"],"why":"A gentle song about a free spirit."},
+      {"title":"Beast of Burden","traits":{"energy":5,"happiness":6,"social":5,"nostalgia":10,"drama":5},"tags":["Easy","Groove","Cool"],"why":"Easy groove. Cool and laid-back."}
+    ],
+    "Led Zeppelin": [
+      {"title":"Stairway to Heaven","traits":{"energy":5,"happiness":5,"social":4,"nostalgia":10,"drama":10},"tags":["Epic","Slow build","Guitar solo"],"why":"Starts with a flute, ends with a legendary solo. Eight minutes of drama."},
+      {"title":"Whole Lotta Love","traits":{"energy":9,"happiness":6,"social":7,"nostalgia":10,"drama":8},"tags":["Riff","Wild","Loud"],"why":"A huge riff and a wild middle part. Loud and proud."},
+      {"title":"Immigrant Song","traits":{"energy":10,"happiness":6,"social":6,"nostalgia":10,"drama":9},"tags":["Vikings","Scream","Fast"],"why":"You're a Viking today. Scream included."},
+      {"title":"Kashmir","traits":{"energy":7,"happiness":5,"social":4,"nostalgia":10,"drama":10},"tags":["Epic","Strings","Desert"],"why":"Epic, sweeping and slow. Crossing a desert in your mind."},
+      {"title":"Black Dog","traits":{"energy":9,"happiness":5,"social":6,"nostalgia":10,"drama":7},"tags":["Riff","Call and response","Loud"],"why":"Riff, shout, riff, shout. Loud fun."},
+      {"title":"Rock and Roll","traits":{"energy":10,"happiness":8,"social":8,"nostalgia":10,"drama":5},"tags":["Fast","Rock'n'roll","Wild"],"why":"Fast and wild. Pure rock and roll."},
+      {"title":"Ramble On","traits":{"energy":6,"happiness":6,"social":5,"nostalgia":10,"drama":7},"tags":["Journey","Fantasy","Folk rock"],"why":"Rambling off on a fantasy journey."},
+      {"title":"Going to California","traits":{"energy":2,"happiness":5,"social":2,"nostalgia":10,"drama":6},"tags":["Acoustic","Travel","Gentle"],"why":"Gentle acoustic travel dream."},
+      {"title":"Good Times Bad Times","traits":{"energy":9,"happiness":6,"social":6,"nostalgia":10,"drama":6},"tags":["Drums","Fast","Riff"],"why":"Huge drums and a fast riff."},
+      {"title":"When the Levee Breaks","traits":{"energy":7,"happiness":4,"social":4,"nostalgia":10,"drama":9},"tags":["Heavy drums","Storm","Blues"],"why":"Heavy, stormy drums. Very dramatic."}
+    ],
+    "Pink Floyd": [
+      {"title":"Wish You Were Here","traits":{"energy":3,"happiness":4,"social":3,"nostalgia":10,"drama":7},"tags":["Acoustic","Wistful","Classic"],"why":"Acoustic and wistful. Thinking about someone far away."},
+      {"title":"Comfortably Numb","traits":{"energy":4,"happiness":3,"social":2,"nostalgia":10,"drama":10},"tags":["Guitar solo","Floating","Epic"],"why":"Floating far away with one of the greatest guitar solos ever."},
+      {"title":"Another Brick in the Wall, Pt. 2","traits":{"energy":6,"happiness":5,"social":7,"nostalgia":10,"drama":6},"tags":["Rebel","Choir","Disco beat"],"why":"Kids' choir, disco beat, rebellious grin."},
+      {"title":"Money","traits":{"energy":7,"happiness":5,"social":5,"nostalgia":10,"drama":6},"tags":["Cash register","7/4","Groovy"],"why":"Cash registers and a weird rhythm. Groovy and cynical."},
+      {"title":"Time","traits":{"energy":6,"happiness":4,"social":3,"nostalgia":10,"drama":9},"tags":["Clocks","Big","Wake-up call"],"why":"All the clocks ring at once. You're thinking about how fast time goes."},
+      {"title":"Breathe (In the Air)","traits":{"energy":3,"happiness":5,"social":2,"nostalgia":10,"drama":6},"tags":["Calm","Floating","Breathe"],"why":"Breathe in, breathe out. Calm and floating."},
+      {"title":"Shine On You Crazy Diamond (Pts. 1-5)","traits":{"energy":3,"happiness":4,"social":2,"nostalgia":10,"drama":9},"tags":["Long","Epic","Slow"],"why":"Very long, very slow, very epic."},
+      {"title":"Us and Them","traits":{"energy":2,"happiness":4,"social":2,"nostalgia":10,"drama":8},"tags":["Slow","Sax","Thoughtful"],"why":"Slow sax and big thoughts."},
+      {"title":"Hey You","traits":{"energy":4,"happiness":3,"social":2,"nostalgia":10,"drama":8},"tags":["Moody","Calling","Dark"],"why":"Moody and dark. Calling out into the void."},
+      {"title":"Learning to Fly","traits":{"energy":6,"happiness":6,"social":4,"nostalgia":9,"drama":6},"tags":["Flying","Hopeful","80s"],"why":"Learning something new and feeling hopeful."},
+      {"title":"The Great Gig in the Sky","traits":{"energy":3,"happiness":4,"social":2,"nostalgia":10,"drama":10},"tags":["Wordless","Voice","Epic"],"why":"No words, just an incredible voice. Pure emotion."}
+    ],
+    "Eagles": [
+      {"title":"Hotel California","traits":{"energy":5,"happiness":4,"social":4,"nostalgia":10,"drama":9},"tags":["Guitar solo","Mysterious","Iconic"],"why":"A strange hotel you can never leave. Mysterious and grand."},
+      {"title":"Take It Easy","traits":{"energy":6,"happiness":8,"social":6,"nostalgia":10,"drama":2},"tags":["Road","Easy","Relax"],"why":"Take it easy. Windows down, no rush."},
+      {"title":"Desperado","traits":{"energy":2,"happiness":4,"social":2,"nostalgia":10,"drama":8},"tags":["Piano","Cowboy","Ballad"],"why":"A slow piano ballad for a lone cowboy."},
+      {"title":"Life in the Fast Lane","traits":{"energy":8,"happiness":6,"social":6,"nostalgia":10,"drama":6},"tags":["Fast","Riff","Busy"],"why":"Life in the fast lane today. Busy and loud."},
+      {"title":"Lyin' Eyes","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":10,"drama":6},"tags":["Story","Country","Easy"],"why":"A long country story. Easygoing."},
+      {"title":"Peaceful Easy Feeling","traits":{"energy":4,"happiness":8,"social":4,"nostalgia":10,"drama":2},"tags":["Peaceful","Country","Easy"],"why":"A peaceful, easy feeling. Exactly that."},
+      {"title":"One of These Nights","traits":{"energy":6,"happiness":5,"social":5,"nostalgia":10,"drama":6},"tags":["Night","Groove","Moody"],"why":"Moody night-time groove."},
+      {"title":"Witchy Woman","traits":{"energy":6,"happiness":5,"social":5,"nostalgia":10,"drama":6},"tags":["Witchy","Mysterious","Rock"],"why":"Witchy and mysterious."},
+      {"title":"Tequila Sunrise","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":10,"drama":5},"tags":["Slow","Morning","Country"],"why":"Slow early morning. Mellow."},
+      {"title":"Heartache Tonight","traits":{"energy":8,"happiness":7,"social":8,"nostalgia":10,"drama":5},"tags":["Party","Rock","Claps"],"why":"Hand claps and a party."},
+      {"title":"New Kid in Town","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":10,"drama":6},"tags":["New","Smooth","Wistful"],"why":"The new kid in town. Smooth and wistful."}
+    ],
+    "Bruce Springsteen": [
+      {"title":"Born to Run","traits":{"energy":9,"happiness":7,"social":7,"nostalgia":10,"drama":9},"tags":["Escape","Saxophone","Epic"],"why":"Engines revving, sax blasting, you're ready to run off into the night."},
+      {"title":"Dancing in the Dark","traits":{"energy":8,"happiness":7,"social":7,"nostalgia":10,"drama":6},"tags":["Synth","Restless","Dance"],"why":"Restless but dancing. You need a little spark today."},
+      {"title":"Born in the U.S.A.","traits":{"energy":9,"happiness":6,"social":8,"nostalgia":10,"drama":8},"tags":["Stadium","Drums","Big"],"why":"Huge drums and a big shout. Stadium mode."},
+      {"title":"Thunder Road","traits":{"energy":7,"happiness":7,"social":6,"nostalgia":10,"drama":8},"tags":["Road trip","Piano","Big"],"why":"A big piano road trip. Let's go."},
+      {"title":"Glory Days","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":10,"drama":5},"tags":["Old times","Bar","Fun"],"why":"Talking about the good old days in a bar."},
+      {"title":"Streets of Philadelphia","traits":{"energy":2,"happiness":3,"social":2,"nostalgia":10,"drama":8},"tags":["Quiet","City","Somber"],"why":"A quiet walk through a grey city."},
+      {"title":"I'm on Fire","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":10,"drama":5},"tags":["Quiet","Slow burn","Night"],"why":"Quiet and slow. A warm night."},
+      {"title":"Hungry Heart","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":10,"drama":4},"tags":["Bouncy","Sing-along","Wanderer"],"why":"Bouncy and catchy. Everyone sings the first verse."},
+      {"title":"The River","traits":{"energy":3,"happiness":3,"social":2,"nostalgia":10,"drama":8},"tags":["Memories","Harmonica","Story"],"why":"A memory by the river. Slow and wistful."},
+      {"title":"Badlands","traits":{"energy":8,"happiness":6,"social":6,"nostalgia":10,"drama":7},"tags":["Determined","Loud","Big"],"why":"Determined and loud. You're pushing through."},
+      {"title":"Tenth Avenue Freeze-Out","traits":{"energy":8,"happiness":8,"social":7,"nostalgia":10,"drama":4},"tags":["Horns","Band","Fun"],"why":"Horns and a band story. Fun."}
+    ],
+    "Guns N' Roses": [
+      {"title":"Sweet Child O' Mine","traits":{"energy":8,"happiness":7,"social":8,"nostalgia":10,"drama":7},"tags":["Riff","Sing-along","Iconic"],"why":"That opening riff and everyone in the room turns their head."},
+      {"title":"Welcome to the Jungle","traits":{"energy":10,"happiness":5,"social":7,"nostalgia":10,"drama":8},"tags":["Wild","Scream","Loud"],"why":"Welcome to the jungle. Wild and loud."},
+      {"title":"Paradise City","traits":{"energy":9,"happiness":7,"social":9,"nostalgia":10,"drama":7},"tags":["Anthem","Fast ending","Stadium"],"why":"Take me down to the paradise city. Big sing-along, faster ending."},
+      {"title":"November Rain","traits":{"energy":4,"happiness":4,"social":4,"nostalgia":10,"drama":10},"tags":["Epic","Piano","Orchestra"],"why":"Piano, orchestra, guitar solo in a field. Maximum drama."},
+      {"title":"Don't Cry","traits":{"energy":4,"happiness":4,"social":4,"nostalgia":10,"drama":8},"tags":["Ballad","Big","Emotional"],"why":"A big, emotional rock ballad."},
+      {"title":"Patience","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":10,"drama":6},"tags":["Whistle","Acoustic","Calm"],"why":"Whistling, acoustic and calm. You're practising patience."},
+      {"title":"Knockin' on Heaven's Door","traits":{"energy":4,"happiness":4,"social":6,"nostalgia":10,"drama":8},"tags":["Cover","Sing-along","Big"],"why":"A big sing-along cover."},
+      {"title":"Live and Let Die","traits":{"energy":8,"happiness":5,"social":6,"nostalgia":10,"drama":9},"tags":["Explosive","Cover","Dramatic"],"why":"Soft then explosive. Very dramatic."}
+    ],
+    "U2": [
+      {"title":"With or Without You","traits":{"energy":4,"happiness":4,"social":4,"nostalgia":10,"drama":9},"tags":["Slow build","Big","Classic"],"why":"Slow build to a huge moment. Very dramatic."},
+      {"title":"One","traits":{"energy":4,"happiness":4,"social":5,"nostalgia":10,"drama":9},"tags":["Unity","Big","Ballad"],"why":"One big feeling, shared with everyone."},
+      {"title":"Where the Streets Have No Name","traits":{"energy":8,"happiness":7,"social":7,"nostalgia":10,"drama":9},"tags":["Build","Epic","Stadium"],"why":"Long intro, huge build. You're ready to run."},
+      {"title":"I Still Haven't Found What I'm Looking For","traits":{"energy":5,"happiness":6,"social":6,"nostalgia":10,"drama":7},"tags":["Searching","Gospel","Big"],"why":"Still searching, and that's ok."},
+      {"title":"Beautiful Day","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":9,"drama":7},"tags":["Bright","Big","Optimist"],"why":"It's a beautiful day. Don't let it get away."},
+      {"title":"Sunday Bloody Sunday","traits":{"energy":8,"happiness":4,"social":6,"nostalgia":10,"drama":9},"tags":["Drums","Serious","Loud"],"why":"Marching drums and a serious message."},
+      {"title":"Pride (In the Name of Love)","traits":{"energy":8,"happiness":7,"social":7,"nostalgia":10,"drama":8},"tags":["Anthem","Big","Proud"],"why":"A proud, big anthem."},
+      {"title":"Elevation","traits":{"energy":9,"happiness":7,"social":8,"nostalgia":9,"drama":5},"tags":["Loud","Jump","Rock"],"why":"Loud and jumpy. You're going up."},
+      {"title":"Vertigo","traits":{"energy":9,"happiness":7,"social":8,"nostalgia":8,"drama":6},"tags":["Fast","Loud","Uno dos tres"],"why":"Uno, dos, tres, catorce! Loud and fast."},
+      {"title":"Mysterious Ways","traits":{"energy":7,"happiness":7,"social":7,"nostalgia":10,"drama":5},"tags":["Groove","Funky","Mystery"],"why":"Funky and mysterious."},
+      {"title":"Desire","traits":{"energy":9,"happiness":6,"social":7,"nostalgia":10,"drama":5},"tags":["Fast","Bo Diddley","Rock"],"why":"Fast Bo Diddley beat. Rocking."}
+    ],
+    "Muse": [
+      {"title":"Uprising","traits":{"energy":8,"happiness":5,"social":8,"nostalgia":7,"drama":8},"tags":["Stomping","Rebel","Big"],"why":"Stomping beat, rebellious mood. You're not taking it anymore."},
+      {"title":"Supermassive Black Hole","traits":{"energy":8,"happiness":6,"social":7,"nostalgia":7,"drama":6},"tags":["Falsetto","Groove","Weird"],"why":"Weird falsetto and a heavy groove."},
+      {"title":"Starlight","traits":{"energy":7,"happiness":7,"social":7,"nostalgia":7,"drama":7},"tags":["Clapping","Stadium","Starry"],"why":"Clapping along under the stars."},
+      {"title":"Hysteria","traits":{"energy":9,"happiness":4,"social":6,"nostalgia":7,"drama":8},"tags":["Bass","Fast","Intense"],"why":"Insane bass and pure intensity."},
+      {"title":"Plug In Baby","traits":{"energy":9,"happiness":5,"social":6,"nostalgia":7,"drama":7},"tags":["Riff","Fast","Loud"],"why":"Fast riff, loud fun."},
+      {"title":"Time Is Running Out","traits":{"energy":8,"happiness":4,"social":6,"nostalgia":7,"drama":8},"tags":["Urgent","Bass","Dramatic"],"why":"Urgent and dramatic. Time is ticking."},
+      {"title":"Knights of Cydonia","traits":{"energy":10,"happiness":6,"social":7,"nostalgia":7,"drama":10},"tags":["Space western","Epic","Gallop"],"why":"A space western gallop. Maximum epic."},
+      {"title":"Madness","traits":{"energy":6,"happiness":5,"social":5,"nostalgia":6,"drama":8},"tags":["Build","Electronic","Big"],"why":"Builds from a quiet hum to a massive moment."},
+      {"title":"Feeling Good","traits":{"energy":6,"happiness":7,"social":5,"nostalgia":8,"drama":7},"tags":["Cover","Dramatic","Big"],"why":"A huge dramatic cover. You're feeling good."}
+    ],
+    "Aretha Franklin": [
+      {"title":"Respect","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":10,"drama":6},"tags":["R-E-S-P-E-C-T","Powerful","Iconic"],"why":"You're spelling it out today. Everyone in the room knows what you mean."},
+      {"title":"(You Make Me Feel Like) A Natural Woman","traits":{"energy":4,"happiness":7,"social":4,"nostalgia":10,"drama":8},"tags":["Big voice","Soul","Warm"],"why":"A big, warm soul voice. You feel completely yourself."},
+      {"title":"Think","traits":{"energy":9,"happiness":8,"social":8,"nostalgia":10,"drama":6},"tags":["Freedom","Fast","Powerful"],"why":"Think about it. Fast, powerful and fun."},
+      {"title":"Chain of Fools","traits":{"energy":6,"happiness":5,"social":6,"nostalgia":10,"drama":6},"tags":["Groove","Soul","Cool"],"why":"Cool soul groove with a bit of attitude."},
+      {"title":"I Say a Little Prayer","traits":{"energy":5,"happiness":7,"social":5,"nostalgia":10,"drama":5},"tags":["Morning","Gentle","Soul"],"why":"Getting ready in the morning, humming to yourself."},
+      {"title":"Rock Steady","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":10,"drama":3},"tags":["Funky","Dance","Groove"],"why":"Funky and steady. Let's dance."},
+      {"title":"Until You Come Back to Me (That's What I'm Gonna Do)","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":10,"drama":6},"tags":["Waiting","Smooth","Soul"],"why":"Waiting patiently with a smooth soul groove."},
+      {"title":"Day Dreaming","traits":{"energy":3,"happiness":7,"social":3,"nostalgia":10,"drama":4},"tags":["Daydream","Soft","Jazzy"],"why":"Soft and jazzy. Daydreaming all afternoon."},
+      {"title":"Spanish Harlem","traits":{"energy":4,"happiness":7,"social":4,"nostalgia":10,"drama":3},"tags":["Gentle","Soul","City"],"why":"Gentle soul about a flower in the city."}
+    ],
+    "Marvin Gaye": [
+      {"title":"What's Going On","traits":{"energy":4,"happiness":5,"social":5,"nostalgia":10,"drama":7},"tags":["Smooth","Thoughtful","Classic"],"why":"Smooth and thoughtful. You're asking what's going on in the world."},
+      {"title":"I Heard It Through the Grapevine","traits":{"energy":5,"happiness":4,"social":5,"nostalgia":10,"drama":7},"tags":["Gossip","Moody","Classic"],"why":"You heard some gossip and you're brooding about it."},
+      {"title":"Ain't No Mountain High Enough","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":10,"drama":6},"tags":["Duet","Big","Joyful"],"why":"Nothing can stop you from showing up for your people."},
+      {"title":"Mercy Mercy Me (The Ecology)","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":10,"drama":6},"tags":["Nature","Smooth","Thoughtful"],"why":"Thinking about the planet with a smooth groove."},
+      {"title":"Inner City Blues (Make Me Wanna Holler)","traits":{"energy":4,"happiness":4,"social":3,"nostalgia":10,"drama":6},"tags":["Moody","Groove","City"],"why":"Moody city groove."},
+      {"title":"How Sweet It Is (To Be Loved by You)","traits":{"energy":7,"happiness":9,"social":7,"nostalgia":10,"drama":3},"tags":["Sweet","Motown","Bright"],"why":"Bright Motown fun. Life is sweet."},
+      {"title":"Got to Give It Up","traits":{"energy":8,"happiness":9,"social":9,"nostalgia":10,"drama":2},"tags":["Party","Falsetto","Groove"],"why":"A party in the background and a falsetto groove."}
+    ],
+    "Otis Redding": [
+      {"title":"(Sittin' On) The Dock of the Bay","traits":{"energy":3,"happiness":5,"social":2,"nostalgia":10,"drama":5},"tags":["Watching ships","Whistling","Calm"],"why":"Sitting by the water, watching the boats, wasting time beautifully."},
+      {"title":"Try a Little Tenderness","traits":{"energy":5,"happiness":6,"social":5,"nostalgia":10,"drama":9},"tags":["Slow build","Big ending","Soul"],"why":"Starts gentle, ends in a wild, sweaty finale."},
+      {"title":"These Arms of Mine","traits":{"energy":2,"happiness":4,"social":2,"nostalgia":10,"drama":7},"tags":["Slow","Soul","Tender"],"why":"Slow, tender and soulful."},
+      {"title":"I've Been Loving You Too Long","traits":{"energy":3,"happiness":3,"social":3,"nostalgia":10,"drama":9},"tags":["Slow","Big voice","Soul"],"why":"Slow soul with a huge voice."},
+      {"title":"Hard to Handle","traits":{"energy":8,"happiness":8,"social":7,"nostalgia":10,"drama":4},"tags":["Cheeky","Funky","Upbeat"],"why":"Cheeky and upbeat. You're a handful today."},
+      {"title":"Respect","traits":{"energy":8,"happiness":7,"social":7,"nostalgia":10,"drama":5},"tags":["Original","Soul","Fast"],"why":"The original version. Fast and soulful."},
+      {"title":"Mr. Pitiful","traits":{"energy":7,"happiness":7,"social":6,"nostalgia":10,"drama":4},"tags":["Funny","Soul","Upbeat"],"why":"Funny and upbeat soul."}
+    ],
+    "Al Green": [
+      {"title":"Let's Stay Together","traits":{"energy":4,"happiness":8,"social":5,"nostalgia":10,"drama":4},"tags":["Smooth","Falsetto","Classic"],"why":"Smooth falsetto and warm vibes. Everything is easy."},
+      {"title":"Tired of Being Alone","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":10,"drama":5},"tags":["Smooth","Soul","Warm"],"why":"Smooth soul for a quiet evening."},
+      {"title":"Take Me to the River","traits":{"energy":6,"happiness":6,"social":5,"nostalgia":10,"drama":5},"tags":["Groove","Soul","River"],"why":"Groovy soul by the river."},
+      {"title":"Love and Happiness","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":10,"drama":5},"tags":["Groove","Soul","Build"],"why":"A slow groove that builds and builds."},
+      {"title":"I'm Still in Love with You","traits":{"energy":3,"happiness":6,"social":3,"nostalgia":10,"drama":4},"tags":["Smooth","Slow","Falsetto"],"why":"Slow and smooth."},
+      {"title":"Here I Am (Come and Take Me)","traits":{"energy":5,"happiness":7,"social":5,"nostalgia":10,"drama":3},"tags":["Groove","Smooth","Warm"],"why":"Warm groove."},
+      {"title":"Simply Beautiful","traits":{"energy":2,"happiness":6,"social":2,"nostalgia":10,"drama":3},"tags":["Quiet","Gentle","Soft"],"why":"Very quiet and gentle."}
+    ],
+    "Janet Jackson": [
+      {"title":"Rhythm Nation","traits":{"energy":9,"happiness":6,"social":8,"nostalgia":10,"drama":7},"tags":["Dance routine","Marching","Bold"],"why":"Military-precise dance moves. You're in formation today."},
+      {"title":"All for You","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":9,"drama":3},"tags":["Sunny","Dance","Bright"],"why":"Bright and sunny dance pop."},
+      {"title":"That's the Way Love Goes","traits":{"energy":4,"happiness":7,"social":4,"nostalgia":9,"drama":3},"tags":["Smooth","Laid-back","90s"],"why":"Laid-back 90s groove."},
+      {"title":"Nasty","traits":{"energy":9,"happiness":7,"social":8,"nostalgia":10,"drama":6},"tags":["Bold","Attitude","80s"],"why":"Bold and full of attitude."},
+      {"title":"Together Again","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":9,"drama":5},"tags":["Uplifting","Dance","Memories"],"why":"Uplifting dance pop about memories."},
+      {"title":"When I Think of You","traits":{"energy":8,"happiness":9,"social":7,"nostalgia":10,"drama":3},"tags":["Bouncy","Happy","80s"],"why":"Bouncy and happy."},
+      {"title":"Escapade","traits":{"energy":7,"happiness":9,"social":7,"nostalgia":10,"drama":2},"tags":["Weekend","Fun","Escape"],"why":"Weekend escape. Fun and light."},
+      {"title":"Miss You Much","traits":{"energy":9,"happiness":7,"social":8,"nostalgia":10,"drama":5},"tags":["Dance","Fast","80s"],"why":"Fast eighties dance."},
+      {"title":"Doesn't Really Matter","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":9,"drama":3},"tags":["Easygoing","Pop","Bright"],"why":"Doesn't really matter. Easygoing."},
+      {"title":"Again","traits":{"energy":2,"happiness":4,"social":2,"nostalgia":9,"drama":7},"tags":["Ballad","Soft","Wistful"],"why":"Soft, wistful ballad."}
+    ],
+    "Alicia Keys": [
+      {"title":"Fallin'","traits":{"energy":4,"happiness":4,"social":4,"nostalgia":9,"drama":8},"tags":["Piano","Big voice","Classic"],"why":"Piano and a big voice. Feeling it all."},
+      {"title":"No One","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":8,"drama":7},"tags":["Big chorus","Sure","Anthem"],"why":"Nothing can get in your way today."},
+      {"title":"If I Ain't Got You","traits":{"energy":3,"happiness":6,"social":3,"nostalgia":9,"drama":7},"tags":["Piano","Simple things","Ballad"],"why":"Simple things matter most. Piano ballad."},
+      {"title":"Empire State of Mind (Part II) Broken Down","traits":{"energy":4,"happiness":6,"social":5,"nostalgia":8,"drama":8},"tags":["New York","Piano","Big"],"why":"Piano version of a big city anthem."},
+      {"title":"Girl on Fire","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":7,"drama":7},"tags":["Powerful","Anthem","Bold"],"why":"You're on fire today. Bold and powerful."},
+      {"title":"Karma","traits":{"energy":6,"happiness":5,"social":5,"nostalgia":9,"drama":6},"tags":["Karma","Groove","Moody"],"why":"Moody groove. Karma will sort it out."},
+      {"title":"Superwoman","traits":{"energy":5,"happiness":7,"social":5,"nostalgia":8,"drama":7},"tags":["Strong","Anthem","Uplifting"],"why":"You're doing it all today."},
+      {"title":"Un-thinkable (I'm Ready)","traits":{"energy":4,"happiness":6,"social":4,"nostalgia":7,"drama":5},"tags":["Smooth","Slow","Ready"],"why":"Smooth and slow."},
+      {"title":"You Don't Know My Name","traits":{"energy":4,"happiness":6,"social":4,"nostalgia":9,"drama":5},"tags":["Retro soul","Cute","Story"],"why":"A sweet retro story."}
+    ],
+    "Frank Ocean": [
+      {"title":"Thinkin Bout You","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":6,"drama":7},"tags":["Falsetto","Night","Classic"],"why":"Late night, falsetto, lots of thinking."},
+      {"title":"Pink + White","traits":{"energy":5,"happiness":7,"social":3,"nostalgia":5,"drama":4},"tags":["Sunny","Smooth","Warm"],"why":"Sunny and smooth. A golden afternoon."},
+      {"title":"Nights","traits":{"energy":6,"happiness":4,"social":3,"nostalgia":5,"drama":7},"tags":["Two halves","Night","Shift"],"why":"Your night changed halfway through. Two moods."},
+      {"title":"Ivy","traits":{"energy":4,"happiness":4,"social":2,"nostalgia":6,"drama":8},"tags":["Guitar","Memories","Raw"],"why":"Raw guitar and memories."},
+      {"title":"Nikes","traits":{"energy":4,"happiness":4,"social":2,"nostalgia":5,"drama":6},"tags":["Woozy","Pitched","Strange"],"why":"Woozy and strange."},
+      {"title":"Self Control","traits":{"energy":3,"happiness":4,"social":2,"nostalgia":6,"drama":8},"tags":["Guitar","Slow","Big"],"why":"Slow guitar and a big ending."},
+      {"title":"Pyramids","traits":{"energy":6,"happiness":5,"social":5,"nostalgia":6,"drama":6},"tags":["Long","Shifting","Epic"],"why":"A long, shifting epic."},
+      {"title":"Super Rich Kids","traits":{"energy":5,"happiness":5,"social":4,"nostalgia":6,"drama":5},"tags":["Piano","Lazy","Satire"],"why":"Lazy afternoon satire."},
+      {"title":"Lost","traits":{"energy":6,"happiness":6,"social":5,"nostalgia":6,"drama":5},"tags":["Travel","Groove","Drift"],"why":"Travelling and drifting."},
+      {"title":"Solo","traits":{"energy":3,"happiness":4,"social":1,"nostalgia":5,"drama":6},"tags":["Organ","Alone","Calm"],"why":"Alone and calm."},
+      {"title":"White Ferrari","traits":{"energy":2,"happiness":4,"social":2,"nostalgia":5,"drama":7},"tags":["Gentle","Drive","Soft"],"why":"A gentle, slow drive."}
+    ],
+    "Kraftwerk": [
+      {"title":"The Model","traits":{"energy":5,"happiness":6,"social":4,"nostalgia":10,"drama":3},"tags":["Robotic","Cool","Synth"],"why":"Cool, robotic and very stylish."},
+      {"title":"Autobahn","traits":{"energy":4,"happiness":7,"social":2,"nostalgia":10,"drama":2},"tags":["Road trip","Motorway","Long"],"why":"A long, calm motorway drive. Wir fahren fahren fahren."},
+      {"title":"Computer Love","traits":{"energy":5,"happiness":6,"social":2,"nostalgia":10,"drama":4},"tags":["Synth","Lonely computer","Retro"],"why":"Synth melody for a quiet evening at the computer."},
+      {"title":"Trans-Europe Express","traits":{"energy":5,"happiness":6,"social":3,"nostalgia":10,"drama":3},"tags":["Train","Hypnotic","Travel"],"why":"Riding a train across Europe. Hypnotic."},
+      {"title":"Tour de France","traits":{"energy":6,"happiness":7,"social":3,"nostalgia":10,"drama":3},"tags":["Cycling","Breathing","Synth"],"why":"Breathing in rhythm on a long bike ride."},
+      {"title":"The Robots","traits":{"energy":5,"happiness":5,"social":3,"nostalgia":10,"drama":3},"tags":["Robots","Synth","Strange"],"why":"We are the robots. Strange and fun."},
+      {"title":"Radioactivity","traits":{"energy":3,"happiness":4,"social":2,"nostalgia":10,"drama":6},"tags":["Dark","Synth","Slow"],"why":"Slow and dark synth."},
+      {"title":"Numbers","traits":{"energy":7,"happiness":5,"social":4,"nostalgia":9,"drama":3},"tags":["Counting","Beat","Electro"],"why":"Counting in different languages. Electro beat."}
+    ],
+    "Depeche Mode": [
+      {"title":"Enjoy the Silence","traits":{"energy":6,"happiness":4,"social":4,"nostalgia":10,"drama":7},"tags":["Silence","Synth","Classic"],"why":"Words are unnecessary today. You just want quiet."},
+      {"title":"Personal Jesus","traits":{"energy":7,"happiness":5,"social":5,"nostalgia":10,"drama":7},"tags":["Riff","Dark","Stomping"],"why":"Dark riff and stomping beat."},
+      {"title":"Just Can't Get Enough","traits":{"energy":9,"happiness":10,"social":9,"nostalgia":10,"drama":2},"tags":["Bouncy","Synth pop","Fun"],"why":"Bouncy early synth pop. Can't get enough."},
+      {"title":"Never Let Me Down Again","traits":{"energy":6,"happiness":5,"social":5,"nostalgia":10,"drama":8},"tags":["Arms up","Dark","Big"],"why":"Arms waving in the air. Dark and big."},
+      {"title":"Policy of Truth","traits":{"energy":6,"happiness":5,"social":4,"nostalgia":10,"drama":6},"tags":["Moody","Synth","Truth"],"why":"Moody synth pop."},
+      {"title":"People Are People","traits":{"energy":8,"happiness":6,"social":7,"nostalgia":10,"drama":6},"tags":["Industrial","Unity","80s"],"why":"Clanging beats and a call for unity."},
+      {"title":"Strangelove","traits":{"energy":7,"happiness":5,"social":5,"nostalgia":10,"drama":6},"tags":["Synth","Dark","Dance"],"why":"Dark synth dance."},
+      {"title":"Precious","traits":{"energy":5,"happiness":4,"social":3,"nostalgia":7,"drama":7},"tags":["Gentle","Synth","Care"],"why":"Gentle synth about looking after something precious."},
+      {"title":"Everything Counts","traits":{"energy":7,"happiness":5,"social":5,"nostalgia":10,"drama":6},"tags":["Synth","Cynical","Catchy"],"why":"Catchy synth with a cynical grin."}
+    ],
+    "New Order": [
+      {"title":"Blue Monday","traits":{"energy":8,"happiness":5,"social":7,"nostalgia":10,"drama":5},"tags":["Drum machine","Club","Iconic"],"why":"That drum machine and that synth. Mondays feel better already."},
+      {"title":"Bizarre Love Triangle","traits":{"energy":8,"happiness":7,"social":7,"nostalgia":10,"drama":6},"tags":["Synth","Euphoric","Bittersweet"],"why":"Euphoric synth with a bittersweet edge."},
+      {"title":"Ceremony","traits":{"energy":7,"happiness":6,"social":5,"nostalgia":10,"drama":6},"tags":["Jangly","Post-punk","Early"],"why":"Jangly and early. A bit raw."},
+      {"title":"True Faith","traits":{"energy":7,"happiness":6,"social":6,"nostalgia":10,"drama":6},"tags":["Synth","Morning","Classic"],"why":"Classic synth pop for a bright morning."},
+      {"title":"Regret","traits":{"energy":7,"happiness":7,"social":6,"nostalgia":9,"drama":5},"tags":["Guitar","Summer","Bright"],"why":"Bright and summery."},
+      {"title":"Temptation","traits":{"energy":8,"happiness":8,"social":6,"nostalgia":10,"drama":5},"tags":["Ecstatic","Long","Synth"],"why":"Ecstatic and long. You're feeling free."},
+      {"title":"World in Motion","traits":{"energy":9,"happiness":9,"social":10,"nostalgia":10,"drama":3},"tags":["Football","Party","Chant"],"why":"Football chant and synth pop. Everyone joining in."}
+    ],
+    "Fatboy Slim": [
+      {"title":"Praise You","traits":{"energy":7,"happiness":9,"social":8,"nostalgia":9,"drama":4},"tags":["Dance in public","Piano loop","Joyful"],"why":"You're dancing badly in public and nobody can stop you."},
+      {"title":"Right Here, Right Now","traits":{"energy":8,"happiness":6,"social":7,"nostalgia":9,"drama":7},"tags":["Build","Big beat","Now"],"why":"Right here, right now. Huge build."},
+      {"title":"The Rockafeller Skank","traits":{"energy":10,"happiness":9,"social":9,"nostalgia":9,"drama":3},"tags":["Funk soul brother","Big beat","Party"],"why":"Check it out now. Pure party chaos."},
+      {"title":"Weapon of Choice","traits":{"energy":7,"happiness":8,"social":6,"nostalgia":9,"drama":4},"tags":["Flying","Dance","Weird"],"why":"You're dancing through an empty hotel lobby. Flying, even."},
+      {"title":"Wonderful Night","traits":{"energy":9,"happiness":8,"social":9,"nostalgia":9,"drama":3},"tags":["Night","Party","Fun"],"why":"A wonderful night out."},
+      {"title":"Gangster Trippin","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":9,"drama":4},"tags":["Big beat","Funky","Fun"],"why":"Big beat fun."},
+      {"title":"Eat Sleep Rave Repeat","traits":{"energy":9,"happiness":7,"social":9,"nostalgia":4,"drama":4},"tags":["Rave","Loop","Club"],"why":"Eat, sleep, rave, repeat."}
+    ],
+    "The Chemical Brothers": [
+      {"title":"Hey Boy Hey Girl","traits":{"energy":10,"happiness":7,"social":9,"nostalgia":9,"drama":5},"tags":["Rave","Big beat","Iconic"],"why":"Hey boy, hey girl. Superstar DJs, here we go."},
+      {"title":"Block Rockin' Beats","traits":{"energy":10,"happiness":7,"social":8,"nostalgia":9,"drama":6},"tags":["Big beat","Loud","Party"],"why":"Big, loud beats. Party time."},
+      {"title":"Galvanize","traits":{"energy":9,"happiness":8,"social":9,"nostalgia":7,"drama":6},"tags":["Don't hold back","Strings","Big"],"why":"Don't hold back. Push the button."},
+      {"title":"Star Guitar","traits":{"energy":7,"happiness":8,"social":5,"nostalgia":8,"drama":3},"tags":["Train window","Hypnotic","Smooth"],"why":"Watching the world go by from a train window. Hypnotic."},
+      {"title":"Setting Sun","traits":{"energy":9,"happiness":4,"social":5,"nostalgia":9,"drama":8},"tags":["Psychedelic","Loud","Intense"],"why":"Psychedelic and intense."},
+      {"title":"Go","traits":{"energy":9,"happiness":8,"social":8,"nostalgia":4,"drama":4},"tags":["Go","Upbeat","Fun"],"why":"Go go go. Upbeat fun."},
+      {"title":"Swoon","traits":{"energy":8,"happiness":7,"social":7,"nostalgia":6,"drama":5},"tags":["Euphoric","Build","Dreamy"],"why":"Euphoric build."},
+      {"title":"Wide Open","traits":{"energy":6,"happiness":6,"social":4,"nostalgia":5,"drama":6},"tags":["Dreamy","Gentle","Open"],"why":"Dreamy and open."}
+    ],
+    "Robyn": [
+      {"title":"Dancing On My Own","traits":{"energy":8,"happiness":6,"social":7,"nostalgia":7,"drama":8},"tags":["Dance alone","Bittersweet","Anthem"],"why":"Dancing alone in the corner of the party and feeling everything."},
+      {"title":"Call Your Girlfriend","traits":{"energy":8,"happiness":7,"social":7,"nostalgia":6,"drama":6},"tags":["Dance","Bittersweet","Fun"],"why":"Bittersweet dance pop."},
+      {"title":"With Every Heartbeat","traits":{"energy":6,"happiness":5,"social":5,"nostalgia":8,"drama":7},"tags":["Strings","Slow build","Dance"],"why":"Slow build, strings, every heartbeat."},
+      {"title":"Be Mine!","traits":{"energy":7,"happiness":5,"social":5,"nostalgia":8,"drama":6},"tags":["Strings","Pop","Bittersweet"],"why":"Bittersweet strings."},
+      {"title":"Hang with Me","traits":{"energy":8,"happiness":8,"social":7,"nostalgia":6,"drama":5},"tags":["Friends","Dance","Bright"],"why":"Bright dance pop."},
+      {"title":"Indestructible","traits":{"energy":8,"happiness":7,"social":7,"nostalgia":6,"drama":6},"tags":["Brave","Dance","Bold"],"why":"Brave and bold."},
+      {"title":"Missing U","traits":{"energy":7,"happiness":5,"social":6,"nostalgia":4,"drama":6},"tags":["Bittersweet","Synth","Dance"],"why":"Bittersweet synth dance."},
+      {"title":"Show Me Love","traits":{"energy":7,"happiness":6,"social":6,"nostalgia":9,"drama":4},"tags":["90s","Pop","Upbeat"],"why":"Upbeat late-90s pop."},
+      {"title":"Konichiwa Bitches","traits":{"energy":8,"happiness":7,"social":6,"nostalgia":6,"drama":5},"tags":["Cheeky","Electro","Funny"],"why":"Cheeky, funny electro."}
+    ],
+    "Disclosure": [
+      {"title":"Latch","traits":{"energy":7,"happiness":7,"social":7,"nostalgia":6,"drama":6},"tags":["House","Garage","Vocal"],"why":"Smooth house and a big vocal."},
+      {"title":"White Noise","traits":{"energy":8,"happiness":7,"social":8,"nostalgia":6,"drama":5},"tags":["House","Fast","Club"],"why":"Fast club house."},
+      {"title":"You & Me","traits":{"energy":7,"happiness":7,"social":7,"nostalgia":6,"drama":5},"tags":["House","Smooth","Night"],"why":"Smooth night house."},
+      {"title":"Omen","traits":{"energy":7,"happiness":6,"social":6,"nostalgia":5,"drama":5},"tags":["House","Smooth","Groove"],"why":"Smooth groove."},
+      {"title":"When a Fire Starts to Burn","traits":{"energy":9,"happiness":7,"social":8,"nostalgia":6,"drama":5},"tags":["Preacher","House","Hypnotic"],"why":"A preacher over a house beat. Hypnotic."},
+      {"title":"F for You","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":6,"drama":4},"tags":["Garage","Bouncy","Fun"],"why":"Bouncy garage fun."},
+      {"title":"Magnets","traits":{"energy":6,"happiness":6,"social":6,"nostalgia":5,"drama":5},"tags":["Smooth","House","Moody"],"why":"Smooth moody house."}
+    ],
+    "Boudewijn de Groot": [
+      {"title":"Welterusten Meneer de President","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":10,"drama":6},"tags":["Protest","60s","Classic"],"why":"A polite 60s protest song. Gentle but sharp."},
+      {"title":"Het Land van Maas en Waal","traits":{"energy":5,"happiness":8,"social":5,"nostalgia":10,"drama":3},"tags":["Fairytale","Journey","Dutch classic"],"why":"A strange, colourful fairytale journey. Very Dutch, very 60s."},
+      {"title":"Testament","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":10,"drama":6},"tags":["Reflective","Gentle","Classic"],"why":"Gentle and reflective. Looking back on your life so far."},
+      {"title":"Verdronken Vlinder","traits":{"energy":3,"happiness":4,"social":2,"nostalgia":10,"drama":6},"tags":["Butterfly","Gentle","Wistful"],"why":"A quiet, wistful little song."},
+      {"title":"Jimmy","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":10,"drama":5},"tags":["Gentle","Child","Soft"],"why":"Gentle and soft."},
+      {"title":"Avond","traits":{"energy":3,"happiness":6,"social":3,"nostalgia":10,"drama":5},"tags":["Evening","Calm","Classic"],"why":"Evening light, calm thoughts."},
+      {"title":"Annabel","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":10,"drama":5},"tags":["Gentle","60s","Wistful"],"why":"Gentle and wistful 60s pop."}
+    ],
+    "Ramses Shaffy": [
+      {"title":"Laat Me","traits":{"energy":5,"happiness":6,"social":5,"nostalgia":10,"drama":8},"tags":["Stubborn","Grand","Classic"],"why":"Let me be. Grand, theatrical and stubborn."},
+      {"title":"Zing, Vecht, Huil, Bid, Lach, Werk en Bewonder","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":10,"drama":8},"tags":["Life","Grand","Anthem"],"why":"Sing, fight, cry, laugh, work. A whole life in one song."},
+      {"title":"Pastorale","traits":{"energy":4,"happiness":7,"social":4,"nostalgia":10,"drama":5},"tags":["Duet","Pastoral","Gentle"],"why":"Gentle pastoral duet."},
+      {"title":"We Zullen Doorgaan","traits":{"energy":6,"happiness":7,"social":7,"nostalgia":10,"drama":7},"tags":["Keep going","Big","Anthem"],"why":"We'll keep going. Big and determined."},
+      {"title":"Sammy","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":10,"drama":7},"tags":["Story","Gentle","Theatrical"],"why":"A gentle theatrical story."}
+    ],
+    "Herman van Veen": [
+      {"title":"Opzij","traits":{"energy":7,"happiness":6,"social":5,"nostalgia":10,"drama":6},"tags":["Out of my way","Fast","Funny"],"why":"Get out of the way, I'm in a hurry. Very relatable."},
+      {"title":"Anne","traits":{"energy":3,"happiness":6,"social":3,"nostalgia":10,"drama":5},"tags":["Gentle","Soft","Classic"],"why":"Gentle and soft."},
+      {"title":"Alfred J. Kwak","traits":{"energy":5,"happiness":8,"social":6,"nostalgia":10,"drama":3},"tags":["Childhood","Cartoon","Duck"],"why":"Instantly back to Saturday morning cartoons."}
+    ],
+    "De Dijk": [
+      {"title":"Als Ze Er Niet Is","traits":{"energy":5,"happiness":4,"social":4,"nostalgia":10,"drama":7},"tags":["Missing","Rock","Classic"],"why":"Things just aren't the same without her. Big Dutch rock ballad."},
+      {"title":"Mag Het Licht Uit","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":9,"drama":6},"tags":["Light off","Calm","Gentle"],"why":"Lights off, calm night."},
+      {"title":"Nergens Goed Voor","traits":{"energy":7,"happiness":6,"social":6,"nostalgia":10,"drama":5},"tags":["Rock","Cheeky","Upbeat"],"why":"Cheeky and upbeat."},
+      {"title":"Ik Kan Het Niet Alleen","traits":{"energy":5,"happiness":5,"social":5,"nostalgia":9,"drama":7},"tags":["Need help","Rock","Honest"],"why":"You can't do it all alone. Honest."}
+    ],
+    "Normaal": [
+      {"title":"Oerend Hard","traits":{"energy":10,"happiness":9,"social":9,"nostalgia":10,"drama":4},"tags":["Motorbike","Loud","Achterhoek"],"why":"Full speed on a moped through the Achterhoek. Loud and proud."},
+      {"title":"Ik Bin Normaal","traits":{"energy":8,"happiness":8,"social":9,"nostalgia":10,"drama":3},"tags":["Proud","Dialect","Party"],"why":"Proud of where you're from. Loud dialect party."},
+      {"title":"Deurdonderen","traits":{"energy":9,"happiness":8,"social":9,"nostalgia":10,"drama":4},"tags":["Keep going","Party","Loud"],"why":"Just keep going. Loud party rock."},
+      {"title":"Kearl van Stoahl","traits":{"energy":7,"happiness":7,"social":7,"nostalgia":10,"drama":5},"tags":["Tough","Rock","Story"],"why":"A tough guy story."}
+    ],
+    "Acda en De Munnik": [
+      {"title":"Het Regent Zonnestralen","traits":{"energy":4,"happiness":7,"social":4,"nostalgia":9,"drama":5},"tags":["Rain and sun","Gentle","Classic"],"why":"It's raining sunshine. Gentle and hopeful."},
+      {"title":"Niemand Weet Hoe Laat Het Is","traits":{"energy":4,"happiness":6,"social":5,"nostalgia":9,"drama":5},"tags":["Night","Time","Gentle"],"why":"Nobody knows what time it is. A long, gentle night."},
+      {"title":"Laat Me Slapen","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":9,"drama":5},"tags":["Sleepy","Gentle","Soft"],"why":"Let me sleep. Sleepy and soft."}
+    ],
+    "Guus Meeuwis": [
+      {"title":"Brabant","traits":{"energy":4,"happiness":6,"social":8,"nostalgia":9,"drama":7},"tags":["Home","Sing-along","Stadium"],"why":"Thinking of home while an entire stadium sings along."},
+      {"title":"Het Is Een Nacht... (Levensecht)","traits":{"energy":5,"happiness":8,"social":8,"nostalgia":9,"drama":5},"tags":["Night out","Sing-along","Dutch classic"],"why":"A night you'll remember forever. Everybody singing."},
+      {"title":"Per Spoor (Kedeng Kedeng)","traits":{"energy":6,"happiness":8,"social":6,"nostalgia":9,"drama":3},"tags":["Train","Travel","Bouncy"],"why":"Kedeng kedeng. Riding the train with a grin."},
+      {"title":"Tranen Gelachen","traits":{"energy":5,"happiness":7,"social":6,"nostalgia":9,"drama":5},"tags":["Laughed till tears","Warm","Friends"],"why":"Laughing till you cry. Warm and happy."}
+    ],
+    "S10": [
+      {"title":"De Diepte","traits":{"energy":4,"happiness":4,"social":4,"nostalgia":3,"drama":9},"tags":["Eurovision","Deep","Dramatic"],"why":"The deep end. Dramatic and moving."}
+    ],
+    "Bob Dylan": [
+      {"title":"Like a Rolling Stone","traits":{"energy":7,"happiness":5,"social":6,"nostalgia":10,"drama":8},"tags":["How does it feel","Organ","Classic"],"why":"Six minutes of sneering and a giant organ. How does it feel?"},
+      {"title":"Blowin' in the Wind","traits":{"energy":3,"happiness":5,"social":4,"nostalgia":10,"drama":6},"tags":["Questions","Acoustic","Classic"],"why":"Big questions, simple guitar. The answer is somewhere in the wind."},
+      {"title":"The Times They Are a-Changin'","traits":{"energy":4,"happiness":5,"social":5,"nostalgia":10,"drama":7},"tags":["Change","Folk","Anthem"],"why":"Something is changing and you can feel it."},
+      {"title":"Mr. Tambourine Man","traits":{"energy":4,"happiness":7,"social":3,"nostalgia":10,"drama":5},"tags":["Dreamy","Folk","Wandering"],"why":"Wandering around in the early morning. Dreamy and free."},
+      {"title":"Knockin' on Heaven's Door","traits":{"energy":3,"happiness":4,"social":4,"nostalgia":10,"drama":7},"tags":["Slow","Sing-along","Simple"],"why":"Slow and simple. Everyone joins in."},
+      {"title":"Subterranean Homesick Blues","traits":{"energy":8,"happiness":6,"social":5,"nostalgia":10,"drama":5},"tags":["Fast talk","Cue cards","Cheeky"],"why":"Fast talking and holding up cue cards. Cheeky and chaotic."},
+      {"title":"Don't Think Twice, It's All Right","traits":{"energy":4,"happiness":6,"social":3,"nostalgia":10,"drama":5},"tags":["Shrug","Folk","Easy"],"why":"It's all right. Don't overthink it."},
+      {"title":"Tangled Up in Blue","traits":{"energy":6,"happiness":6,"social":4,"nostalgia":10,"drama":6},"tags":["Road story","Folk rock","Memories"],"why":"A long road story full of memories."},
+      {"title":"Hurricane","traits":{"energy":7,"happiness":4,"social":5,"nostalgia":10,"drama":8},"tags":["Story","Violin","Intense"],"why":"An intense story with a wild violin."},
+      {"title":"Lay Lady Lay","traits":{"energy":3,"happiness":6,"social":3,"nostalgia":10,"drama":4},"tags":["Slow","Country","Gentle"],"why":"Slow and gentle country."},
+      {"title":"Make You Feel My Love","traits":{"energy":2,"happiness":5,"social":2,"nostalgia":10,"drama":7},"tags":["Ballad","Gentle","Piano"],"why":"A gentle ballad. Warm and kind."},
+      {"title":"Shelter from the Storm","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":10,"drama":6},"tags":["Shelter","Folk","Calm"],"why":"Finding shelter from a storm. Calm."}
+    ],
+    "Simon & Garfunkel": [
+      {"title":"The Sound of Silence","traits":{"energy":3,"happiness":3,"social":2,"nostalgia":10,"drama":8},"tags":["Silence","Night walk","Iconic"],"why":"Walking alone at night, enjoying the silence."},
+      {"title":"Mrs. Robinson","traits":{"energy":7,"happiness":8,"social":6,"nostalgia":10,"drama":4},"tags":["Bouncy","Cheeky","Classic"],"why":"Bouncy and cheeky. Coo-coo-ca-choo."},
+      {"title":"Bridge over Troubled Water","traits":{"energy":3,"happiness":5,"social":4,"nostalgia":10,"drama":10},"tags":["Huge","Comfort","Piano"],"why":"You're the bridge for someone today. Huge piano ballad."},
+      {"title":"The Boxer","traits":{"energy":5,"happiness":5,"social":4,"nostalgia":10,"drama":7},"tags":["Lie-la-lie","Story","Folk"],"why":"Lie-la-lie. A long story with a big chorus."},
+      {"title":"Cecilia","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":10,"drama":3},"tags":["Percussion","Bouncy","Fun"],"why":"Hand claps and bouncy fun."},
+      {"title":"Scarborough Fair / Canticle","traits":{"energy":2,"happiness":4,"social":2,"nostalgia":10,"drama":6},"tags":["Old ballad","Herbs","Gentle"],"why":"An old folk ballad. Parsley, sage, rosemary and thyme."},
+      {"title":"America","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":10,"drama":6},"tags":["Road trip","Bus","Wistful"],"why":"A long bus ride looking for something."},
+      {"title":"Homeward Bound","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":10,"drama":6},"tags":["Going home","Train station","Wistful"],"why":"Sitting at a train station, wishing you were home."},
+      {"title":"The 59th Street Bridge Song (Feelin' Groovy)","traits":{"energy":5,"happiness":9,"social":5,"nostalgia":10,"drama":1},"tags":["Slow down","Groovy","Happy"],"why":"Slow down, you move too fast. Feelin' groovy."},
+      {"title":"I Am a Rock","traits":{"energy":5,"happiness":4,"social":2,"nostalgia":10,"drama":6},"tags":["Alone","Folk rock","Proud"],"why":"You're a rock, an island. Very independent today."}
+    ],
+    "Leonard Cohen": [
+      {"title":"Hallelujah","traits":{"energy":2,"happiness":4,"social":3,"nostalgia":10,"drama":9},"tags":["Slow","Big feeling","Iconic"],"why":"Slow and huge. Everyone knows the chorus."},
+      {"title":"Suzanne","traits":{"energy":2,"happiness":5,"social":2,"nostalgia":10,"drama":6},"tags":["River","Gentle","Poetic"],"why":"Sitting by a river, thinking poetic thoughts."},
+      {"title":"So Long, Marianne","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":10,"drama":6},"tags":["Goodbye","Folk","Warm"],"why":"Saying goodbye with a warm chorus."},
+      {"title":"Bird on the Wire","traits":{"energy":2,"happiness":5,"social":2,"nostalgia":10,"drama":6},"tags":["Free","Gentle","Folk"],"why":"Free as a bird. Gentle and honest."},
+      {"title":"Everybody Knows","traits":{"energy":4,"happiness":3,"social":3,"nostalgia":10,"drama":6},"tags":["Cynical","Deep voice","Moody"],"why":"Everybody knows. Cynical and moody."},
+      {"title":"Dance Me to the End of Love","traits":{"energy":4,"happiness":6,"social":4,"nostalgia":10,"drama":6},"tags":["Waltz","Gentle","Classic"],"why":"A gentle waltz."},
+      {"title":"I'm Your Man","traits":{"energy":3,"happiness":6,"social":3,"nostalgia":10,"drama":5},"tags":["Deep voice","Slow","Charm"],"why":"Deep voice and slow charm."},
+      {"title":"You Want It Darker","traits":{"energy":2,"happiness":2,"social":2,"nostalgia":4,"drama":8},"tags":["Dark","Choir","Deep"],"why":"Dark, deep and dramatic."},
+      {"title":"Famous Blue Raincoat","traits":{"energy":2,"happiness":4,"social":2,"nostalgia":10,"drama":7},"tags":["Letter","Quiet","Wistful"],"why":"A quiet letter to an old friend."}
+    ],
+    "Carole King": [
+      {"title":"It's Too Late","traits":{"energy":4,"happiness":4,"social":3,"nostalgia":10,"drama":6},"tags":["Piano","Grown-up","Mellow"],"why":"Mellow piano. Some things just run their course."},
+      {"title":"I Feel the Earth Move","traits":{"energy":8,"happiness":8,"social":6,"nostalgia":10,"drama":4},"tags":["Piano","Bouncy","Upbeat"],"why":"Bouncy piano. The ground is moving."},
+      {"title":"You've Got a Friend","traits":{"energy":3,"happiness":7,"social":4,"nostalgia":10,"drama":6},"tags":["Friendship","Warm","Gentle"],"why":"You've got a friend. Warm and gentle."},
+      {"title":"So Far Away","traits":{"energy":3,"happiness":4,"social":2,"nostalgia":10,"drama":6},"tags":["Distance","Gentle","Piano"],"why":"Thinking of someone far away."},
+      {"title":"(You Make Me Feel Like) A Natural Woman","traits":{"energy":3,"happiness":6,"social":3,"nostalgia":10,"drama":7},"tags":["Piano","Warm","Original"],"why":"Warm piano original."},
+      {"title":"Beautiful","traits":{"energy":5,"happiness":8,"social":5,"nostalgia":10,"drama":3},"tags":["Smile","Morning","Bright"],"why":"Wake up and smile. Bright and kind."},
+      {"title":"Will You Love Me Tomorrow?","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":10,"drama":5},"tags":["Gentle","Question","Piano"],"why":"A gentle question at the piano."}
+    ],
+    "Jeff Buckley": [
+      {"title":"Hallelujah","traits":{"energy":2,"happiness":3,"social":2,"nostalgia":10,"drama":10},"tags":["Haunting","Guitar","Iconic"],"why":"Haunting guitar and a voice that gives everyone goosebumps."},
+      {"title":"Grace","traits":{"energy":6,"happiness":4,"social":3,"nostalgia":10,"drama":9},"tags":["Soaring","Intense","Big"],"why":"Soaring voice, intense guitar. Very dramatic."},
+      {"title":"Last Goodbye","traits":{"energy":5,"happiness":4,"social":3,"nostalgia":10,"drama":8},"tags":["Strings","Big","Goodbye"],"why":"A big goodbye with strings."},
+      {"title":"Lover, You Should've Come Over","traits":{"energy":4,"happiness":3,"social":2,"nostalgia":10,"drama":8},"tags":["Organ","Slow","Emotional"],"why":"Slow and emotional, with a church organ."},
+      {"title":"Everybody Here Wants You","traits":{"energy":4,"happiness":6,"social":3,"nostalgia":9,"drama":5},"tags":["Soul","Smooth","Warm"],"why":"Smooth and soulful."},
+      {"title":"Mojo Pin","traits":{"energy":5,"happiness":4,"social":3,"nostalgia":10,"drama":8},"tags":["Build","Intense","Wail"],"why":"Builds to an intense wail."},
+      {"title":"Lilac Wine","traits":{"energy":2,"happiness":4,"social":2,"nostalgia":10,"drama":6},"tags":["Quiet","Dreamy","Soft"],"why":"Quiet and dreamy."}
+    ],
+    "Bon Iver": [
+      {"title":"Skinny Love","traits":{"energy":3,"happiness":3,"social":2,"nostalgia":8,"drama":8},"tags":["Cabin","Acoustic","Raw"],"why":"Recorded in a snowy cabin. Raw and honest."},
+      {"title":"Holocene","traits":{"energy":3,"happiness":5,"social":2,"nostalgia":7,"drama":7},"tags":["Snowy","Small","Gentle"],"why":"Feeling small in a big landscape. Gentle and beautiful."},
+      {"title":"Flume","traits":{"energy":2,"happiness":4,"social":1,"nostalgia":8,"drama":6},"tags":["Quiet","Cabin","Strange"],"why":"Quiet and strange."},
+      {"title":"Re: Stacks","traits":{"energy":2,"happiness":4,"social":1,"nostalgia":8,"drama":7},"tags":["Long","Acoustic","Honest"],"why":"Long, acoustic and honest."},
+      {"title":"Towers","traits":{"energy":5,"happiness":6,"social":3,"nostalgia":7,"drama":5},"tags":["Building","Bright","Gentle"],"why":"Bright and gentle."},
+      {"title":"Perth","traits":{"energy":6,"happiness":5,"social":3,"nostalgia":7,"drama":7},"tags":["Marching drums","Build","Epic"],"why":"Marching drums and a slow build."},
+      {"title":"22 (OVER S∞∞N)","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":5,"drama":6},"tags":["Glitchy","Strange","Warm"],"why":"Glitchy, strange and warm."},
+      {"title":"Hey, Ma","traits":{"energy":4,"happiness":6,"social":3,"nostalgia":4,"drama":5},"tags":["Call home","Gentle","Warm"],"why":"Calling home. Warm."},
+      {"title":"Calgary","traits":{"energy":5,"happiness":5,"social":3,"nostalgia":7,"drama":6},"tags":["Synth","Build","Dreamy"],"why":"Dreamy build."},
+      {"title":"S P E Y S I D E","traits":{"energy":2,"happiness":5,"social":2,"nostalgia":2,"drama":6},"tags":["Brand new","Quiet","Fragile"],"why":"Quiet and fragile. A fresh but gentle mood."}
+    ],
+    "Noah Kahan": [
+      {"title":"Stick Season","traits":{"energy":6,"happiness":5,"social":5,"nostalgia":4,"drama":7},"tags":["Small town","Autumn","Sing-along"],"why":"Autumn in a small town and a very loud sing-along."},
+      {"title":"Northern Attitude","traits":{"energy":7,"happiness":5,"social":6,"nostalgia":3,"drama":7},"tags":["Cold","Folk","Big"],"why":"Cold weather, big chorus."},
+      {"title":"Dial Drunk","traits":{"energy":7,"happiness":6,"social":6,"nostalgia":3,"drama":6},"tags":["Late call","Chaos","Sing-along"],"why":"A chaotic late-night phone call story. Sing-along."},
+      {"title":"She Calls Me Back","traits":{"energy":5,"happiness":5,"social":4,"nostalgia":3,"drama":6},"tags":["Folk","Bittersweet","Warm"],"why":"Bittersweet folk."},
+      {"title":"Orange Juice","traits":{"energy":5,"happiness":5,"social":4,"nostalgia":3,"drama":7},"tags":["Change","Folk","Honest"],"why":"Things have changed. Honest folk."},
+      {"title":"Everywhere, Everything","traits":{"energy":5,"happiness":7,"social":5,"nostalgia":3,"drama":5},"tags":["Warm","Folk","Sweet"],"why":"Warm and sweet folk."},
+      {"title":"Homesick","traits":{"energy":6,"happiness":5,"social":5,"nostalgia":4,"drama":6},"tags":["Small town","Folk","Restless"],"why":"Stuck in a small town and grumbling about it."},
+      {"title":"Forever","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":3,"drama":6},"tags":["Gentle","Folk","Thoughtful"],"why":"Gentle and thoughtful."}
+    ],
+    "James Brown": [
+      {"title":"I Got You (I Feel Good)","traits":{"energy":10,"happiness":10,"social":9,"nostalgia":10,"drama":4},"tags":["Scream","Funk","Feel good"],"why":"You feel good, and you want everyone to know. Loudly."},
+      {"title":"Papa's Got a Brand New Bag","traits":{"energy":9,"happiness":9,"social":8,"nostalgia":10,"drama":3},"tags":["Funk","Horns","Fresh"],"why":"Horns blasting and a brand new groove."},
+      {"title":"It's a Man's Man's Man's World","traits":{"energy":3,"happiness":3,"social":3,"nostalgia":10,"drama":9},"tags":["Slow","Big voice","Dramatic"],"why":"Slow and dramatic, with a huge voice."},
+      {"title":"Get Up Offa That Thing","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":10,"drama":3},"tags":["Dance","Funk","Party"],"why":"Get off the couch and dance."},
+      {"title":"Super Bad","traits":{"energy":9,"happiness":8,"social":8,"nostalgia":10,"drama":4},"tags":["Funk","Scream","Bold"],"why":"Bold, screaming funk."},
+      {"title":"The Payback","traits":{"energy":7,"happiness":5,"social":6,"nostalgia":10,"drama":5},"tags":["Revenge","Groove","Funk"],"why":"A slow, cool revenge groove."},
+      {"title":"Living in America","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":9,"drama":4},"tags":["Horns","80s","Party"],"why":"Big horns and eighties party."}
+    ],
+    "Sly & The Family Stone": [
+      {"title":"Everyday People","traits":{"energy":6,"happiness":9,"social":8,"nostalgia":10,"drama":2},"tags":["Unity","Bouncy","Simple"],"why":"Different strokes for different folks. Everyone's welcome."},
+      {"title":"Dance to the Music","traits":{"energy":9,"happiness":10,"social":10,"nostalgia":10,"drama":2},"tags":["Dance","Party","Joyful"],"why":"Pure invitation to dance."},
+      {"title":"Family Affair","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":10,"drama":5},"tags":["Smooth","Moody","Family"],"why":"Smooth and moody."},
+      {"title":"If You Want Me to Stay","traits":{"energy":5,"happiness":6,"social":5,"nostalgia":10,"drama":4},"tags":["Bass","Smooth","Cool"],"why":"Smooth bass, cool mood."},
+      {"title":"Thank You (Falettinme Be Mice Elf Agin)","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":10,"drama":3},"tags":["Funk","Bass","Grateful"],"why":"Funky bass and gratitude."},
+      {"title":"I Want to Take You Higher","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":10,"drama":4},"tags":["Party","Higher","Funk"],"why":"Taking everyone higher."},
+      {"title":"Hot Fun in the Summertime","traits":{"energy":5,"happiness":9,"social":7,"nostalgia":10,"drama":2},"tags":["Summer","Easy","Warm"],"why":"Hot summer fun. Easy and warm."},
+      {"title":"Stand!","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":10,"drama":5},"tags":["Stand up","Proud","Funk"],"why":"Stand up for yourself."}
+    ],
+    "The Jackson 5": [
+      {"title":"ABC","traits":{"energy":9,"happiness":10,"social":9,"nostalgia":10,"drama":2},"tags":["Easy as 1-2-3","Bouncy","Childhood"],"why":"Easy as 1-2-3. Bouncy, happy and very young."},
+      {"title":"I Want You Back","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":10,"drama":4},"tags":["Bouncy","Motown","Iconic"],"why":"That piano intro and you're bouncing."},
+      {"title":"I'll Be There","traits":{"energy":3,"happiness":6,"social":4,"nostalgia":10,"drama":7},"tags":["Supportive","Ballad","Sweet"],"why":"You'll be there for someone. Sweet and kind."},
+      {"title":"Blame It on the Boogie","traits":{"energy":9,"happiness":10,"social":9,"nostalgia":10,"drama":2},"tags":["Disco","Dance","Fun"],"why":"Blame it on the boogie. Dancing all day."},
+      {"title":"Can You Feel It","traits":{"energy":8,"happiness":7,"social":8,"nostalgia":10,"drama":7},"tags":["Big","Unity","Dramatic"],"why":"Big and dramatic. Everyone together."},
+      {"title":"Shake Your Body (Down to the Ground)","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":10,"drama":3},"tags":["Disco","Dance","Party"],"why":"Shake your body. Disco party."},
+      {"title":"The Love You Save","traits":{"energy":9,"happiness":9,"social":8,"nostalgia":10,"drama":2},"tags":["Fast","Motown","Fun"],"why":"Fast Motown fun."},
+      {"title":"Rockin' Robin","traits":{"energy":8,"happiness":10,"social":8,"nostalgia":10,"drama":1},"tags":["Silly","Bird","Childhood"],"why":"Tweet tweet. Silly and fun."}
+    ],
+    "Chic": [
+      {"title":"Le Freak","traits":{"energy":9,"happiness":9,"social":10,"nostalgia":10,"drama":3},"tags":["Freak out","Disco","Party"],"why":"Freak out! The dance floor is full."},
+      {"title":"Good Times","traits":{"energy":8,"happiness":10,"social":9,"nostalgia":10,"drama":2},"tags":["Bassline","Easy","Classic"],"why":"Good times. That bassline and an easy groove."},
+      {"title":"I Want Your Love","traits":{"energy":7,"happiness":7,"social":7,"nostalgia":10,"drama":5},"tags":["Strings","Disco","Dreamy"],"why":"Dreamy disco strings."},
+      {"title":"Everybody Dance","traits":{"energy":9,"happiness":9,"social":10,"nostalgia":10,"drama":2},"tags":["Dance","Disco","Joy"],"why":"Everybody dance. Pure joy."},
+      {"title":"My Forbidden Lover","traits":{"energy":8,"happiness":7,"social":8,"nostalgia":10,"drama":4},"tags":["Disco","Groove","Night"],"why":"Night-time disco groove."}
+    ],
+    "Kool & The Gang": [
+      {"title":"Celebration","traits":{"energy":9,"happiness":10,"social":10,"nostalgia":10,"drama":2},"tags":["Party","Celebrate","Wedding"],"why":"Celebrate good times. You're having a party, come on."},
+      {"title":"Get Down On It","traits":{"energy":8,"happiness":9,"social":9,"nostalgia":10,"drama":2},"tags":["Dance","Funk","Party"],"why":"Get down on it. Funky party."},
+      {"title":"Jungle Boogie","traits":{"energy":9,"happiness":8,"social":8,"nostalgia":10,"drama":4},"tags":["Funk","Wild","Shout"],"why":"Wild, shouting funk."},
+      {"title":"Ladies' Night","traits":{"energy":8,"happiness":9,"social":9,"nostalgia":10,"drama":2},"tags":["Night out","Disco","Fun"],"why":"A fun night out."},
+      {"title":"Fresh","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":10,"drama":2},"tags":["Fresh","Funk","Bright"],"why":"Feeling fresh. Bright and funky."},
+      {"title":"Cherish","traits":{"energy":3,"happiness":6,"social":4,"nostalgia":10,"drama":5},"tags":["Slow","Beach","Gentle"],"why":"Slow beach ballad. Gentle."},
+      {"title":"Joanna","traits":{"energy":6,"happiness":8,"social":6,"nostalgia":10,"drama":2},"tags":["Bouncy","80s","Sweet"],"why":"Bouncy and sweet."},
+      {"title":"Summer Madness","traits":{"energy":3,"happiness":6,"social":2,"nostalgia":10,"drama":3},"tags":["Synth","Summer","Dreamy"],"why":"Dreamy summer synth."},
+      {"title":"Hollywood Swinging","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":10,"drama":3},"tags":["Funk","Swing","Groove"],"why":"Funky groove."}
+    ],
+    "Gloria Gaynor": [
+      {"title":"I Will Survive","traits":{"energy":8,"happiness":8,"social":10,"nostalgia":10,"drama":8},"tags":["Survivor","Disco","Scream-along"],"why":"Everyone on the dance floor screams the chorus. You will survive."},
+      {"title":"Never Can Say Goodbye","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":10,"drama":4},"tags":["Disco","Upbeat","Classic"],"why":"Upbeat disco classic."},
+      {"title":"I Am What I Am","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":10,"drama":7},"tags":["Proud","Anthem","Big"],"why":"Proud and fabulous. You are what you are."},
+      {"title":"Let Me Know (I Have a Right)","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":10,"drama":5},"tags":["Disco","Strong","Upbeat"],"why":"Strong upbeat disco."},
+      {"title":"Reach Out, I'll Be There","traits":{"energy":8,"happiness":8,"social":7,"nostalgia":10,"drama":4},"tags":["Disco cover","Supportive","Upbeat"],"why":"You're there for your people. Disco style."}
+    ],
+    "Boney M.": [
+      {"title":"Rasputin","traits":{"energy":9,"happiness":8,"social":9,"nostalgia":10,"drama":6},"tags":["Story","Disco","Cossack dance"],"why":"A wild story with a disco beat. Ra-ra-Rasputin."},
+      {"title":"Daddy Cool","traits":{"energy":9,"happiness":8,"social":9,"nostalgia":10,"drama":4},"tags":["Bass","Disco","Cool"],"why":"That bassline and a cool attitude."},
+      {"title":"Rivers of Babylon","traits":{"energy":5,"happiness":7,"social":7,"nostalgia":10,"drama":4},"tags":["Sing-along","Calm","Classic"],"why":"Calm sing-along classic."},
+      {"title":"Sunny","traits":{"energy":6,"happiness":8,"social":6,"nostalgia":10,"drama":3},"tags":["Sunny","Disco","Warm"],"why":"Sunny and warm disco."},
+      {"title":"Ma Baker","traits":{"energy":8,"happiness":7,"social":8,"nostalgia":10,"drama":6},"tags":["Story","Gangster","Disco"],"why":"A gangster story in disco form."},
+      {"title":"Hooray! Hooray! It's a Holi-Holiday","traits":{"energy":8,"happiness":10,"social":9,"nostalgia":10,"drama":1},"tags":["Holiday","Silly","Bouncy"],"why":"Holiday! Silly and bouncy."},
+      {"title":"Brown Girl in the Ring","traits":{"energy":6,"happiness":9,"social":8,"nostalgia":10,"drama":2},"tags":["Playground","Sing-along","Childhood"],"why":"A playground game song. Childish fun."},
+      {"title":"Mary's Boy Child / Oh My Lord","traits":{"energy":4,"happiness":7,"social":7,"nostalgia":10,"drama":4},"tags":["Christmas","Gentle","Classic"],"why":"Christmas classic."}
+    ],
+    "Tina Turner": [
+      {"title":"The Best","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":10,"drama":7},"tags":["Simply the best","Anthem","Big"],"why":"You're simply the best today. Better than all the rest."},
+      {"title":"What's Love Got to Do with It","traits":{"energy":5,"happiness":6,"social":5,"nostalgia":10,"drama":5},"tags":["Cool","80s","Shrug"],"why":"Cool and unbothered."},
+      {"title":"Proud Mary","traits":{"energy":9,"happiness":8,"social":8,"nostalgia":10,"drama":6},"tags":["Rolling","Slow then fast","River"],"why":"Starts nice and easy, then rolls into full speed."},
+      {"title":"Private Dancer","traits":{"energy":4,"happiness":4,"social":3,"nostalgia":10,"drama":6},"tags":["Slow","Moody","80s"],"why":"Slow and moody."},
+      {"title":"We Don't Need Another Hero","traits":{"energy":6,"happiness":5,"social":6,"nostalgia":10,"drama":8},"tags":["Movie","Choir","Big"],"why":"Big movie anthem with a kids' choir."},
+      {"title":"River Deep - Mountain High","traits":{"energy":8,"happiness":8,"social":7,"nostalgia":10,"drama":8},"tags":["Wall of sound","Huge","60s"],"why":"A huge wall of sound."},
+      {"title":"Nutbush City Limits","traits":{"energy":9,"happiness":8,"social":9,"nostalgia":10,"drama":3},"tags":["Line dance","Party","Wedding"],"why":"Everyone does the Nutbush. Wedding dance floor energy."},
+      {"title":"Better Be Good to Me","traits":{"energy":7,"happiness":5,"social":6,"nostalgia":10,"drama":7},"tags":["Fierce","80s","Rock"],"why":"Fierce eighties rock."},
+      {"title":"I Don't Wanna Lose You","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":10,"drama":6},"tags":["Ballad","Gentle","Soft"],"why":"Soft ballad."},
+      {"title":"Steamy Windows","traits":{"energy":7,"happiness":7,"social":6,"nostalgia":10,"drama":4},"tags":["Rock","Groove","Night"],"why":"Night-time rock groove."}
+    ],
+    "Santana": [
+      {"title":"Smooth","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":9,"drama":4},"tags":["Latin rock","Summer","Hot"],"why":"A hot summer street and a guitar that won't quit."},
+      {"title":"Black Magic Woman","traits":{"energy":6,"happiness":5,"social":5,"nostalgia":10,"drama":6},"tags":["Guitar","Mysterious","Latin rock"],"why":"Mysterious and smooth guitar."},
+      {"title":"Oye Como Va","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":10,"drama":3},"tags":["Latin groove","Organ","Easy"],"why":"Latin groove and an easy organ."},
+      {"title":"Maria Maria","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":9,"drama":5},"tags":["Latin","Story","Smooth"],"why":"Smooth Latin story."},
+      {"title":"Europa (Earth's Cry Heaven's Smile)","traits":{"energy":3,"happiness":4,"social":2,"nostalgia":10,"drama":8},"tags":["Guitar","Slow","Emotional"],"why":"Slow, crying guitar."},
+      {"title":"Samba Pa Ti","traits":{"energy":3,"happiness":6,"social":2,"nostalgia":10,"drama":6},"tags":["Guitar","Slow","Warm"],"why":"Slow, warm guitar."},
+      {"title":"Corazón Espinado","traits":{"energy":8,"happiness":7,"social":7,"nostalgia":9,"drama":5},"tags":["Latin rock","Fast","Fun"],"why":"Fast Latin rock."},
+      {"title":"Evil Ways","traits":{"energy":7,"happiness":6,"social":6,"nostalgia":10,"drama":5},"tags":["Organ","Latin rock","Groove"],"why":"Groovy organ and Latin rock."}
+    ],
+    "Fela Kuti": [
+      {"title":"Water No Get Enemy","traits":{"energy":7,"happiness":7,"social":6,"nostalgia":10,"drama":4},"tags":["Afrobeat","Horns","Long"],"why":"Long Afrobeat groove with big horns."},
+      {"title":"Zombie","traits":{"energy":9,"happiness":5,"social":7,"nostalgia":10,"drama":7},"tags":["Afrobeat","Marching","Protest"],"why":"Marching Afrobeat protest."},
+      {"title":"Lady","traits":{"energy":7,"happiness":7,"social":6,"nostalgia":10,"drama":4},"tags":["Groove","Afrobeat","Cheeky"],"why":"Cheeky Afrobeat groove."},
+      {"title":"Shakara","traits":{"energy":7,"happiness":7,"social":6,"nostalgia":10,"drama":4},"tags":["Afrobeat","Groove","Long"],"why":"Long and groovy."},
+      {"title":"Gentleman","traits":{"energy":7,"happiness":6,"social":6,"nostalgia":10,"drama":5},"tags":["Afrobeat","Sax","Groove"],"why":"Sax and groove."}
+    ],
+    "Gloria Estefan": [
+      {"title":"Conga","traits":{"energy":10,"happiness":10,"social":10,"nostalgia":10,"drama":2},"tags":["Conga line","Party","Latin"],"why":"Come on, join the conga line. Everyone's in."},
+      {"title":"Rhythm Is Gonna Get You","traits":{"energy":9,"happiness":8,"social":9,"nostalgia":10,"drama":4},"tags":["Latin","Dance","Fast"],"why":"The rhythm is gonna get you. Fast dance."},
+      {"title":"Get On Your Feet","traits":{"energy":9,"happiness":9,"social":8,"nostalgia":10,"drama":4},"tags":["Uplifting","Latin","Get up"],"why":"Get on your feet. Uplifting."},
+      {"title":"Anything for You","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":10,"drama":6},"tags":["Ballad","Soft","Gentle"],"why":"Soft ballad."},
+      {"title":"Turn the Beat Around","traits":{"energy":9,"happiness":8,"social":9,"nostalgia":9,"drama":3},"tags":["Disco","Dance","Fast"],"why":"Fast disco dance."},
+      {"title":"1-2-3","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":10,"drama":2},"tags":["Bouncy","Latin","Fun"],"why":"Bouncy Latin fun."},
+      {"title":"Mi Tierra","traits":{"energy":7,"happiness":7,"social":7,"nostalgia":9,"drama":5},"tags":["Homeland","Latin","Proud"],"why":"Proud Latin anthem."},
+      {"title":"Dr. Beat","traits":{"energy":9,"happiness":8,"social":8,"nostalgia":10,"drama":3},"tags":["Dance","80s","Fun"],"why":"Fun eighties dance."}
+    ],
+    "Buena Vista Social Club": [
+      {"title":"Chan Chan","traits":{"energy":4,"happiness":6,"social":4,"nostalgia":10,"drama":4},"tags":["Cuban","Calm","Classic"],"why":"A calm Cuban classic. Sunlight on old streets."},
+      {"title":"Dos Gardenias","traits":{"energy":2,"happiness":5,"social":3,"nostalgia":10,"drama":6},"tags":["Bolero","Slow","Gentle"],"why":"Slow bolero. Gentle and wistful."},
+      {"title":"El Cuarto de Tula","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":10,"drama":3},"tags":["Cuban","Party","Fun"],"why":"A Cuban party jam."},
+      {"title":"Candela","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":10,"drama":3},"tags":["Cuban","Fire","Groove"],"why":"Fiery Cuban groove."},
+      {"title":"Veinte Años","traits":{"energy":2,"happiness":5,"social":2,"nostalgia":10,"drama":6},"tags":["Bolero","Gentle","Wistful"],"why":"Gentle and wistful bolero."},
+      {"title":"De Camino a la Vereda","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":10,"drama":3},"tags":["Walking","Cuban","Easy"],"why":"A walk down a country road."}
+    ],
+    "Ricky Martin": [
+      {"title":"Livin' la Vida Loca","traits":{"energy":10,"happiness":9,"social":9,"nostalgia":10,"drama":4},"tags":["Crazy life","Party","Horns"],"why":"Living the crazy life. Horns and pure energy."},
+      {"title":"She Bangs","traits":{"energy":9,"happiness":8,"social":9,"nostalgia":9,"drama":4},"tags":["Party","Latin","Loud"],"why":"Loud Latin party."},
+      {"title":"María","traits":{"energy":9,"happiness":8,"social":9,"nostalgia":10,"drama":4},"tags":["Latin","Dance","Fast"],"why":"Fast Latin dance."},
+      {"title":"The Cup of Life","traits":{"energy":10,"happiness":9,"social":10,"nostalgia":10,"drama":4},"tags":["World Cup","Party","Go go go"],"why":"Go, go, go! Allez, allez, allez!"},
+      {"title":"Vente Pa' Ca","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":5,"drama":3},"tags":["Reggaeton","Party","Fun"],"why":"Party reggaeton."},
+      {"title":"Private Emotion","traits":{"energy":3,"happiness":4,"social":3,"nostalgia":9,"drama":6},"tags":["Ballad","Soft","Duet"],"why":"Soft ballad duet."}
+    ],
+    "J Balvin": [
+      {"title":"Mi Gente","traits":{"energy":9,"happiness":8,"social":10,"nostalgia":5,"drama":4},"tags":["Party","Reggaeton","Crowd"],"why":"The crowd is jumping. Everyone's dancing."},
+      {"title":"Ginza","traits":{"energy":7,"happiness":7,"social":7,"nostalgia":6,"drama":3},"tags":["Reggaeton","Smooth","Party"],"why":"Smooth reggaeton party."},
+      {"title":"X","traits":{"energy":7,"happiness":7,"social":7,"nostalgia":4,"drama":3},"tags":["Reggaeton","Fun","Duet"],"why":"Fun reggaeton duet."},
+      {"title":"Safari","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":6,"drama":3},"tags":["Party","Afro","Fun"],"why":"Party fun."},
+      {"title":"Rojo","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":4,"drama":5},"tags":["Slow","Moody","Red"],"why":"Slow and moody."},
+      {"title":"Amarillo","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":4,"drama":3},"tags":["Bright","Party","Yellow"],"why":"Bright and fun."},
+      {"title":"Azul","traits":{"energy":5,"happiness":6,"social":5,"nostalgia":4,"drama":4},"tags":["Chill","Smooth","Blue"],"why":"Chill and smooth."}
+    ],
+    "Karol G": [
+      {"title":"TQG","traits":{"energy":7,"happiness":6,"social":7,"nostalgia":2,"drama":6},"tags":["Moving on","Bold","Duet"],"why":"Bold and done. Moving on with style."},
+      {"title":"PROVENZA","traits":{"energy":5,"happiness":8,"social":6,"nostalgia":3,"drama":2},"tags":["Chill","Summer","Smooth"],"why":"Chill summer vibes."},
+      {"title":"Tusa","traits":{"energy":7,"happiness":6,"social":7,"nostalgia":4,"drama":6},"tags":["Bittersweet","Party","Duet"],"why":"Bittersweet but dancing."},
+      {"title":"BICHOTA","traits":{"energy":8,"happiness":7,"social":7,"nostalgia":3,"drama":4},"tags":["Boss","Bold","Party"],"why":"Boss mode."},
+      {"title":"MAÑANA SERÁ BONITO","traits":{"energy":4,"happiness":7,"social":4,"nostalgia":2,"drama":4},"tags":["Hopeful","Gentle","Tomorrow"],"why":"Tomorrow will be beautiful."},
+      {"title":"Si Antes Te Hubiera Conocido","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":1,"drama":2},"tags":["Summer","Merengue","Brand new"],"why":"Fresh summer merengue fun."}
+    ],
+    "Wizkid": [
+      {"title":"Essence","traits":{"energy":4,"happiness":7,"social":5,"nostalgia":4,"drama":3},"tags":["Smooth","Afrobeats","Classic"],"why":"Smooth, sunny and laid-back. The perfect afternoon groove."},
+      {"title":"Come Closer","traits":{"energy":6,"happiness":8,"social":6,"nostalgia":6,"drama":3},"tags":["Afrobeats","Smooth","Warm"],"why":"Warm Afrobeats."},
+      {"title":"Ojuelegba","traits":{"energy":6,"happiness":6,"social":6,"nostalgia":7,"drama":5},"tags":["Hustle","Afrobeats","Story"],"why":"A hustle story with a smooth beat."},
+      {"title":"Joro","traits":{"energy":5,"happiness":7,"social":5,"nostalgia":5,"drama":3},"tags":["Smooth","Dance","Easy"],"why":"Easy dance."},
+      {"title":"Ginger","traits":{"energy":6,"happiness":8,"social":6,"nostalgia":5,"drama":3},"tags":["Afrobeats","Warm","Fun"],"why":"Warm Afrobeats fun."},
+      {"title":"Bad To Me","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":3,"drama":4},"tags":["Afrobeats","Smooth","Fresh"],"why":"Fresh smooth Afrobeats."}
+    ],
+    "Louis Armstrong": [
+      {"title":"What a Wonderful World","traits":{"energy":2,"happiness":9,"social":3,"nostalgia":10,"drama":5},"tags":["Wonderful","Gentle","Grateful"],"why":"Noticing trees, skies and friendly faces. The world is quite wonderful today."},
+      {"title":"Hello, Dolly!","traits":{"energy":7,"happiness":9,"social":7,"nostalgia":10,"drama":3},"tags":["Trumpet","Broadway","Cheerful"],"why":"Cheerful Broadway trumpet. Hello, everyone!"},
+      {"title":"La Vie en Rose","traits":{"energy":3,"happiness":8,"social":3,"nostalgia":10,"drama":4},"tags":["Rosy","Trumpet","Gentle"],"why":"Everything looks a little rosy today."},
+      {"title":"When the Saints Go Marching In","traits":{"energy":8,"happiness":9,"social":9,"nostalgia":10,"drama":3},"tags":["Marching band","New Orleans","Party"],"why":"A New Orleans street parade. Everyone joining in."},
+      {"title":"Dream a Little Dream of Me","traits":{"energy":3,"happiness":7,"social":3,"nostalgia":10,"drama":3},"tags":["Dreamy","Duet","Sleepy"],"why":"Sleepy, dreamy and sweet."},
+      {"title":"Mack the Knife","traits":{"energy":7,"happiness":7,"social":6,"nostalgia":10,"drama":4},"tags":["Swing","Story","Cool"],"why":"A cool swinging story."},
+      {"title":"Cheek to Cheek","traits":{"energy":5,"happiness":8,"social":5,"nostalgia":10,"drama":3},"tags":["Duet","Dance","Swing"],"why":"A light swinging duet."},
+      {"title":"We Have All the Time in the World","traits":{"energy":3,"happiness":7,"social":3,"nostalgia":10,"drama":5},"tags":["Spy movie","Gentle","Time"],"why":"No rush today. You have all the time in the world."}
+    ],
+    "Ella Fitzgerald": [
+      {"title":"Summertime","traits":{"energy":2,"happiness":6,"social":2,"nostalgia":10,"drama":5},"tags":["Lazy summer","Jazz","Gentle"],"why":"A lazy summer afternoon. Fish jumping, cotton high."},
+      {"title":"Dream a Little Dream of Me","traits":{"energy":3,"happiness":7,"social":3,"nostalgia":10,"drama":3},"tags":["Dreamy","Duet","Sleepy"],"why":"Dreamy and sweet."},
+      {"title":"Cheek to Cheek","traits":{"energy":5,"happiness":8,"social":5,"nostalgia":10,"drama":3},"tags":["Swing","Duet","Light"],"why":"Light, swinging and sweet."},
+      {"title":"Mack the Knife (Live in Berlin)","traits":{"energy":7,"happiness":8,"social":6,"nostalgia":10,"drama":4},"tags":["Forgot the words","Live","Fun"],"why":"She forgot the words and made up new ones. Iconic."},
+      {"title":"Blue Skies","traits":{"energy":6,"happiness":9,"social":4,"nostalgia":10,"drama":2},"tags":["Sunny","Swing","Bright"],"why":"Nothing but blue skies."},
+      {"title":"Misty","traits":{"energy":2,"happiness":5,"social":2,"nostalgia":10,"drama":5},"tags":["Misty","Slow","Ballad"],"why":"Slow and misty."},
+      {"title":"A-Tisket, A-Tasket","traits":{"energy":6,"happiness":9,"social":5,"nostalgia":10,"drama":1},"tags":["Nursery rhyme","Swing","Playful"],"why":"A nursery rhyme turned swing song. Playful."},
+      {"title":"Every Time We Say Goodbye","traits":{"energy":2,"happiness":4,"social":2,"nostalgia":10,"drama":6},"tags":["Goodbye","Gentle","Slow"],"why":"Gentle goodbye."}
+    ],
+    "Frank Sinatra": [
+      {"title":"Fly Me to the Moon","traits":{"energy":6,"happiness":9,"social":6,"nostalgia":10,"drama":3},"tags":["Swing","Moon","Classic"],"why":"Swinging big band. You're in a classy, cheerful mood."},
+      {"title":"My Way","traits":{"energy":4,"happiness":6,"social":5,"nostalgia":10,"drama":9},"tags":["Did it my way","Grand","Classic"],"why":"You did it your way. Grand and proud."},
+      {"title":"New York, New York","traits":{"energy":7,"happiness":8,"social":8,"nostalgia":10,"drama":7},"tags":["Big city","Big band","Grand"],"why":"Start spreading the news. Big city dreams."},
+      {"title":"Strangers in the Night","traits":{"energy":4,"happiness":6,"social":4,"nostalgia":10,"drama":4},"tags":["Smooth","Night","Doo-be-doo"],"why":"Smooth night. Doo-be-doo-be-doo."},
+      {"title":"That's Life","traits":{"energy":6,"happiness":6,"social":5,"nostalgia":10,"drama":6},"tags":["Ups and downs","Big band","Shrug"],"why":"That's life. Up one day, down the next, shrug and carry on."},
+      {"title":"I've Got You Under My Skin","traits":{"energy":6,"happiness":7,"social":5,"nostalgia":10,"drama":5},"tags":["Swing","Big band","Classic"],"why":"Big band swing classic."},
+      {"title":"The Way You Look Tonight","traits":{"energy":3,"happiness":7,"social":3,"nostalgia":10,"drama":4},"tags":["Gentle","Classic","Warm"],"why":"Gentle and warm."},
+      {"title":"Come Fly with Me","traits":{"energy":7,"happiness":9,"social":6,"nostalgia":10,"drama":3},"tags":["Travel","Swing","Holiday"],"why":"Travel dreams with a swinging band."},
+      {"title":"Somethin' Stupid","traits":{"energy":4,"happiness":7,"social":4,"nostalgia":10,"drama":3},"tags":["Duet","Sweet","Gentle"],"why":"Sweet and gentle duet."},
+      {"title":"Let It Snow! Let It Snow! Let It Snow!","traits":{"energy":5,"happiness":8,"social":6,"nostalgia":10,"drama":2},"tags":["Snow","Winter","Cosy"],"why":"Cosy winter day inside."}
+    ],
+    "Nina Simone": [
+      {"title":"Feeling Good","traits":{"energy":5,"happiness":7,"social":4,"nostalgia":10,"drama":8},"tags":["New dawn","Big","Classic"],"why":"It's a new dawn, a new day. You're feeling good."},
+      {"title":"My Baby Just Cares for Me","traits":{"energy":6,"happiness":8,"social":5,"nostalgia":10,"drama":2},"tags":["Piano","Playful","Bouncy"],"why":"Playful piano. Simple and happy."},
+      {"title":"Sinnerman","traits":{"energy":9,"happiness":5,"social":5,"nostalgia":10,"drama":9},"tags":["Long","Wild","Piano"],"why":"Ten minutes of wild piano and clapping."},
+      {"title":"I Put a Spell on You","traits":{"energy":4,"happiness":4,"social":3,"nostalgia":10,"drama":8},"tags":["Spell","Dark","Dramatic"],"why":"Dark and dramatic."},
+      {"title":"Ain't Got No, I Got Life","traits":{"energy":7,"happiness":8,"social":6,"nostalgia":10,"drama":5},"tags":["Grateful","Upbeat","Life"],"why":"You've got your hair, your head, your life. Grateful."},
+      {"title":"Don't Let Me Be Misunderstood","traits":{"energy":4,"happiness":4,"social":3,"nostalgia":10,"drama":7},"tags":["Honest","Slow","Classic"],"why":"Honest and slow."},
+      {"title":"Here Comes the Sun","traits":{"energy":4,"happiness":8,"social":3,"nostalgia":10,"drama":3},"tags":["Cover","Sunny","Gentle"],"why":"A gentle, sunny cover."},
+      {"title":"I Wish I Knew How It Would Feel to Be Free","traits":{"energy":6,"happiness":7,"social":5,"nostalgia":10,"drama":6},"tags":["Freedom","Piano","Hopeful"],"why":"Hopeful piano about freedom."}
+    ],
+    "Miles Davis": [
+      {"title":"So What","traits":{"energy":3,"happiness":5,"social":2,"nostalgia":10,"drama":3},"tags":["Cool jazz","Calm","Iconic"],"why":"So what? Calm, cool and unbothered."},
+      {"title":"Blue in Green","traits":{"energy":1,"happiness":4,"social":1,"nostalgia":10,"drama":5},"tags":["Quiet","Late night","Jazz"],"why":"Very quiet late night jazz."},
+      {"title":"All Blues","traits":{"energy":3,"happiness":5,"social":2,"nostalgia":10,"drama":3},"tags":["Cool jazz","Easy","Waltz"],"why":"Cool, easy jazz waltz."},
+      {"title":"Freddie Freeloader","traits":{"energy":4,"happiness":6,"social":3,"nostalgia":10,"drama":2},"tags":["Cool jazz","Bluesy","Easy"],"why":"Bluesy and easy."},
+      {"title":"'Round Midnight","traits":{"energy":2,"happiness":4,"social":1,"nostalgia":10,"drama":5},"tags":["Midnight","Jazz","Moody"],"why":"Around midnight. Moody jazz."},
+      {"title":"It Never Entered My Mind","traits":{"energy":1,"happiness":4,"social":1,"nostalgia":10,"drama":5},"tags":["Ballad","Quiet","Trumpet"],"why":"Quiet trumpet ballad."}
+    ],
+    "Erykah Badu": [
+      {"title":"On & On","traits":{"energy":5,"happiness":6,"social":4,"nostalgia":9,"drama":4},"tags":["Neo-soul","Smooth","Wise"],"why":"Smooth neo-soul. On and on."},
+      {"title":"Tyrone","traits":{"energy":5,"happiness":7,"social":5,"nostalgia":9,"drama":5},"tags":["Live","Funny","Fed up"],"why":"Funny and fed up. Call somebody else."},
+      {"title":"Bag Lady","traits":{"energy":5,"happiness":6,"social":4,"nostalgia":9,"drama":5},"tags":["Let it go","Smooth","Wise"],"why":"Let go of your heavy bags today."},
+      {"title":"Window Seat","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":8,"drama":5},"tags":["Window seat","Travel","Quiet"],"why":"You just want a window seat and some quiet."},
+      {"title":"Next Lifetime","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":9,"drama":5},"tags":["Smooth","Slow","Dreamy"],"why":"Slow and dreamy."},
+      {"title":"Didn't Cha Know","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":9,"drama":5},"tags":["Smooth","Thoughtful","Neo-soul"],"why":"Smooth and thoughtful."},
+      {"title":"Appletree","traits":{"energy":4,"happiness":6,"social":4,"nostalgia":9,"drama":4},"tags":["Neo-soul","Easy","Jazzy"],"why":"Jazzy and easy."}
+    ],
+    "Jamiroquai": [
+      {"title":"Virtual Insanity","traits":{"energy":7,"happiness":7,"social":6,"nostalgia":10,"drama":5},"tags":["Moving floor","Funky","Iconic"],"why":"You're dancing on a moving floor. Funky and slightly paranoid."},
+      {"title":"Cosmic Girl","traits":{"energy":9,"happiness":8,"social":8,"nostalgia":10,"drama":3},"tags":["Space disco","Fast","Fun"],"why":"Fast space disco fun."},
+      {"title":"Canned Heat","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":10,"drama":2},"tags":["Dance","Funk","Party"],"why":"Dance party funk."},
+      {"title":"Space Cowboy","traits":{"energy":6,"happiness":7,"social":5,"nostalgia":10,"drama":3},"tags":["Groovy","Cool","Space"],"why":"Cool, groovy space jam."},
+      {"title":"Little L","traits":{"energy":8,"happiness":7,"social":7,"nostalgia":9,"drama":4},"tags":["Funky","Disco","Bass"],"why":"Funky disco bass."},
+      {"title":"Alright","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":10,"drama":2},"tags":["Easy","Funky","Good vibes"],"why":"Everything's alright. Funky good vibes."},
+      {"title":"Deeper Underground","traits":{"energy":8,"happiness":6,"social":6,"nostalgia":9,"drama":6},"tags":["Dark funk","Monster","Movie"],"why":"Dark funk with a movie monster."},
+      {"title":"Love Foolosophy","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":9,"drama":3},"tags":["Disco","Upbeat","Funky"],"why":"Upbeat disco funk."}
+    ],
+    "Michael Kiwanuka": [
+      {"title":"Cold Little Heart","traits":{"energy":4,"happiness":4,"social":3,"nostalgia":7,"drama":8},"tags":["Long intro","Soul","Big"],"why":"A long, slow build to soulful drama."},
+      {"title":"Love & Hate","traits":{"energy":5,"happiness":4,"social":4,"nostalgia":7,"drama":8},"tags":["Gospel","Big","Soul"],"why":"Big gospel soul."},
+      {"title":"Home Again","traits":{"energy":3,"happiness":6,"social":3,"nostalgia":8,"drama":5},"tags":["Home","Gentle","Soul"],"why":"Coming home. Gentle and warm."},
+      {"title":"You Ain't the Problem","traits":{"energy":7,"happiness":8,"social":6,"nostalgia":5,"drama":3},"tags":["Upbeat","Soul","Uplifting"],"why":"You're not the problem. Upbeat and uplifting."},
+      {"title":"Black Man in a White World","traits":{"energy":6,"happiness":5,"social":5,"nostalgia":6,"drama":6},"tags":["Hand claps","Soul","Powerful"],"why":"Hand claps and powerful soul."},
+      {"title":"Hero","traits":{"energy":6,"happiness":6,"social":4,"nostalgia":5,"drama":6},"tags":["Soul","Rock","Warm"],"why":"Warm soul rock."},
+      {"title":"One More Night","traits":{"energy":6,"happiness":6,"social":5,"nostalgia":6,"drama":5},"tags":["Groove","Soul","Night"],"why":"Groovy soul night."}
+    ],
+    "BIGBANG": [
+      {"title":"FANTASTIC BABY","traits":{"energy":10,"happiness":8,"social":9,"nostalgia":8,"drama":6},"tags":["Wow fantastic","Party","K-pop classic"],"why":"Boom shaka laka. You're jumping around the room like it's a festival."},
+      {"title":"BANG BANG BANG","traits":{"energy":9,"happiness":7,"social":8,"nostalgia":7,"drama":6},"tags":["Loud","Party","Explosive"],"why":"Loud, explosive party energy."},
+      {"title":"Haru Haru","traits":{"energy":6,"happiness":3,"social":4,"nostalgia":9,"drama":9},"tags":["Dramatic","Ballad-ish","Classic"],"why":"Dramatic and emotional. A grey K-drama kind of day."},
+      {"title":"LOSER","traits":{"energy":5,"happiness":3,"social":4,"nostalgia":7,"drama":8},"tags":["Self-aware","Moody","Honest"],"why":"Feeling a bit like a loser today, but honestly about it."},
+      {"title":"BAE BAE","traits":{"energy":6,"happiness":6,"social":5,"nostalgia":7,"drama":5},"tags":["Smooth","Cheeky","Groove"],"why":"Smooth and cheeky."},
+      {"title":"Lies","traits":{"energy":7,"happiness":4,"social":5,"nostalgia":9,"drama":7},"tags":["Dance","Bittersweet","Early"],"why":"Bittersweet early K-pop dance."}
+    ],
+    "PSY": [
+      {"title":"Gangnam Style","traits":{"energy":10,"happiness":10,"social":10,"nostalgia":9,"drama":3},"tags":["Horse dance","Silly","Party"],"why":"You're doing the horse dance. Everyone's doing the horse dance."},
+      {"title":"Gentleman","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":8,"drama":3},"tags":["Silly","Dance","Cheeky"],"why":"Silly, cheeky dance."},
+      {"title":"Daddy","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":7,"drama":3},"tags":["Silly","Party","Fun"],"why":"Party silliness."},
+      {"title":"That That","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":3,"drama":3},"tags":["Fun","Party","Cowboy"],"why":"Cowboy party fun."}
+    ],
+    "BTS": [
+      {"title":"Dynamite","traits":{"energy":9,"happiness":10,"social":9,"nostalgia":4,"drama":2},"tags":["Disco pop","Sunny","Bright"],"why":"Disco lights and pure sunshine. Your day is dyn-na-na-na."},
+      {"title":"Butter","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":3,"drama":2},"tags":["Smooth","Bright","Fun"],"why":"Smooth like butter. Everything's easy today."},
+      {"title":"Spring Day","traits":{"energy":4,"happiness":4,"social":4,"nostalgia":6,"drama":8},"tags":["Wistful","Spring","Waiting"],"why":"Waiting for spring. Wistful and hopeful."},
+      {"title":"DNA","traits":{"energy":9,"happiness":8,"social":8,"nostalgia":6,"drama":5},"tags":["Electro","Dance","Bright"],"why":"Bright electro dance."},
+      {"title":"Fake Love","traits":{"energy":7,"happiness":4,"social":5,"nostalgia":6,"drama":8},"tags":["Dark","Dance","Dramatic"],"why":"Dark and dramatic dance."},
+      {"title":"Boy With Luv","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":5,"drama":2},"tags":["Cute","Bright","Fun"],"why":"Cute and bright."},
+      {"title":"Life Goes On","traits":{"energy":3,"happiness":5,"social":4,"nostalgia":3,"drama":6},"tags":["Calm","Gentle","Life goes on"],"why":"Life goes on. Calm and gentle."},
+      {"title":"Permission to Dance","traits":{"energy":8,"happiness":10,"social":9,"nostalgia":3,"drama":2},"tags":["Dance","Joyful","Bright"],"why":"You don't need permission to dance."},
+      {"title":"IDOL","traits":{"energy":10,"happiness":8,"social":9,"nostalgia":5,"drama":6},"tags":["Traditional","Party","Bold"],"why":"Bold and loud, mixing old and new."},
+      {"title":"Blood Sweat & Tears","traits":{"energy":7,"happiness":5,"social":6,"nostalgia":6,"drama":7},"tags":["Dark","Dance","Dramatic"],"why":"Dark and dramatic."}
+    ],
+    "BLACKPINK": [
+      {"title":"DDU-DU DDU-DU","traits":{"energy":9,"happiness":6,"social":8,"nostalgia":5,"drama":6},"tags":["Bold","Drop","Fierce"],"why":"Fierce and bold. Finger guns ready."},
+      {"title":"How You Like That","traits":{"energy":9,"happiness":6,"social":8,"nostalgia":4,"drama":6},"tags":["Comeback","Fierce","Drop"],"why":"You're back and stronger. How do you like that?"},
+      {"title":"Kill This Love","traits":{"energy":9,"happiness":5,"social":8,"nostalgia":5,"drama":7},"tags":["Brass","Fierce","Loud"],"why":"Big brass and fierce energy."},
+      {"title":"BOOMBAYAH","traits":{"energy":10,"happiness":8,"social":9,"nostalgia":6,"drama":4},"tags":["Party","Loud","Fun"],"why":"Party and shouting. Boombayah!"},
+      {"title":"Pink Venom","traits":{"energy":8,"happiness":6,"social":7,"nostalgia":3,"drama":6},"tags":["Bold","Fierce","Cool"],"why":"Bold, fierce and cool."},
+      {"title":"Shut Down","traits":{"energy":7,"happiness":6,"social":7,"nostalgia":3,"drama":5},"tags":["Strings","Cool","Bold"],"why":"Classical sample, bold attitude."},
+      {"title":"Lovesick Girls","traits":{"energy":8,"happiness":6,"social":7,"nostalgia":4,"drama":6},"tags":["Bittersweet","Dance","Big"],"why":"Bittersweet dance anthem."},
+      {"title":"As If It's Your Last","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":6,"drama":4},"tags":["Bright","Cute","Dance"],"why":"Bright and cute."}
+    ],
+    "TWICE": [
+      {"title":"TT","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":7,"drama":4},"tags":["Cute","Dance","Bouncy"],"why":"Cute and bouncy. Sulky little pout."},
+      {"title":"Cheer Up","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":7,"drama":3},"tags":["Cheer up","Cute","Bright"],"why":"Cheer up! Bright and fun."},
+      {"title":"FANCY","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":5,"drama":4},"tags":["Bright","Dance","Fun"],"why":"Bright, fancy dance."},
+      {"title":"What is Love?","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":6,"drama":3},"tags":["Cute","Bouncy","Fun"],"why":"Cute, bouncy and curious."},
+      {"title":"Feel Special","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":5,"drama":5},"tags":["Uplifting","Dance","Special"],"why":"You feel special today."},
+      {"title":"LIKEY","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":6,"drama":3},"tags":["Fun","Bright","Social"],"why":"Bright and fun."},
+      {"title":"The Feels","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":3,"drama":2},"tags":["Disco","Bright","Fun"],"why":"Bright disco fun."}
+    ],
+    "NewJeans": [
+      {"title":"Hype Boy","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":3,"drama":3},"tags":["Fresh","Bouncy","Light"],"why":"Fresh and bouncy. Light as air."},
+      {"title":"Ditto","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":5,"drama":5},"tags":["Wistful","Camcorder","Soft"],"why":"Soft, wistful and filmed on an old camcorder."},
+      {"title":"OMG","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":3,"drama":3},"tags":["Cute","Light","Fun"],"why":"Cute and light."},
+      {"title":"Super Shy","traits":{"energy":7,"happiness":8,"social":6,"nostalgia":2,"drama":3},"tags":["Shy","Fast","Light"],"why":"Super shy, super fast, super light."},
+      {"title":"Attention","traits":{"energy":6,"happiness":7,"social":5,"nostalgia":3,"drama":3},"tags":["Light","Fresh","Easy"],"why":"Fresh and easy."},
+      {"title":"ETA","traits":{"energy":8,"happiness":8,"social":7,"nostalgia":2,"drama":4},"tags":["Fast","Fresh","Fun"],"why":"Fast and fresh."},
+      {"title":"Cookie","traits":{"energy":6,"happiness":7,"social":5,"nostalgia":3,"drama":3},"tags":["Cute","Smooth","Fresh"],"why":"Cute and smooth."},
+      {"title":"How Sweet","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":2,"drama":3},"tags":["Sweet","Fresh","Bright"],"why":"Sweet and bright."}
+    ],
+    "Toots & The Maytals": [
+      {"title":"Pressure Drop","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":10,"drama":4},"tags":["Ska","Classic","Groove"],"why":"Classic ska groove. Easy and warm."},
+      {"title":"54-46 That's My Number","traits":{"energy":7,"happiness":7,"social":6,"nostalgia":10,"drama":5},"tags":["Ska","Story","Groove"],"why":"A ska story with a great groove."},
+      {"title":"Monkey Man","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":10,"drama":2},"tags":["Ska","Bouncy","Silly"],"why":"Bouncy, silly ska."},
+      {"title":"Funky Kingston","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":10,"drama":3},"tags":["Funk reggae","Party","Groove"],"why":"Funky reggae party."},
+      {"title":"Sweet and Dandy","traits":{"energy":6,"happiness":8,"social":7,"nostalgia":10,"drama":2},"tags":["Ska","Wedding","Sweet"],"why":"Sweet ska wedding tune."},
+      {"title":"Reggae Got Soul","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":10,"drama":4},"tags":["Reggae","Soul","Warm"],"why":"Warm soul reggae."},
+      {"title":"Country Roads","traits":{"energy":6,"happiness":8,"social":7,"nostalgia":10,"drama":3},"tags":["Cover","Reggae","Sing-along"],"why":"A reggae sing-along cover."}
+    ],
+    "Jimmy Cliff": [
+      {"title":"The Harder They Come","traits":{"energy":7,"happiness":7,"social":6,"nostalgia":10,"drama":6},"tags":["Determined","Reggae","Classic"],"why":"Determined and tough. You won't give up."},
+      {"title":"Many Rivers to Cross","traits":{"energy":2,"happiness":4,"social":3,"nostalgia":10,"drama":8},"tags":["Gospel","Slow","Big voice"],"why":"Slow, big gospel reggae."},
+      {"title":"You Can Get It If You Really Want","traits":{"energy":7,"happiness":9,"social":7,"nostalgia":10,"drama":3},"tags":["Try","Upbeat","Reggae"],"why":"You can get it if you really want. Keep trying."},
+      {"title":"I Can See Clearly Now","traits":{"energy":6,"happiness":9,"social":6,"nostalgia":9,"drama":2},"tags":["Sunny","Clear","Optimist"],"why":"The rain is gone. Everything's clear today."},
+      {"title":"Wonderful World, Beautiful People","traits":{"energy":7,"happiness":9,"social":7,"nostalgia":10,"drama":2},"tags":["Optimist","Bright","Reggae"],"why":"Bright and optimistic."},
+      {"title":"Sitting in Limbo","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":10,"drama":5},"tags":["Waiting","Calm","Reggae"],"why":"Waiting calmly."},
+      {"title":"Reggae Night","traits":{"energy":7,"happiness":8,"social":8,"nostalgia":9,"drama":3},"tags":["Night","Reggae","Party"],"why":"Reggae night party."}
+    ],
+    "Bob Marley & The Wailers": [
+      {"title":"Three Little Birds","traits":{"energy":4,"happiness":9,"social":6,"nostalgia":10,"drama":1},"tags":["Don't worry","Sunny","Calm"],"why":"Every little thing is gonna be alright. You believe it today."},
+      {"title":"One Love / People Get Ready","traits":{"energy":6,"happiness":9,"social":9,"nostalgia":10,"drama":2},"tags":["Unity","Upbeat","Together"],"why":"Let's get together and feel alright."},
+      {"title":"Redemption Song","traits":{"energy":2,"happiness":5,"social":3,"nostalgia":10,"drama":8},"tags":["Acoustic","Powerful","Classic"],"why":"Just a guitar and a voice. Powerful and simple."},
+      {"title":"Is This Love","traits":{"energy":5,"happiness":8,"social":5,"nostalgia":10,"drama":2},"tags":["Smooth","Warm","Classic"],"why":"Warm and smooth."},
+      {"title":"Could You Be Loved","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":10,"drama":3},"tags":["Dance","Reggae","Bouncy"],"why":"Bouncy reggae dance."},
+      {"title":"Jamming","traits":{"energy":7,"happiness":9,"social":8,"nostalgia":10,"drama":2},"tags":["Jam","Easy","Groove"],"why":"Jamming. Easy groove."},
+      {"title":"No Woman, No Cry","traits":{"energy":3,"happiness":5,"social":6,"nostalgia":10,"drama":7},"tags":["Sing-along","Gentle","Comfort"],"why":"Everything's going to be alright. Gentle sing-along."},
+      {"title":"Buffalo Soldier","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":10,"drama":5},"tags":["Story","Groove","Woy yoy"],"why":"A story with a big \"woy yoy yoy\"."},
+      {"title":"Get Up, Stand Up","traits":{"energy":7,"happiness":6,"social":7,"nostalgia":10,"drama":6},"tags":["Stand up","Protest","Groove"],"why":"Get up, stand up. Don't give up."},
+      {"title":"Stir It Up","traits":{"energy":5,"happiness":8,"social":5,"nostalgia":10,"drama":2},"tags":["Smooth","Easy","Warm"],"why":"Smooth and easy."},
+      {"title":"Exodus","traits":{"energy":7,"happiness":6,"social":6,"nostalgia":10,"drama":6},"tags":["Movement","Groove","Long"],"why":"A long, moving groove."},
+      {"title":"Waiting in Vain","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":10,"drama":4},"tags":["Waiting","Smooth","Gentle"],"why":"Waiting patiently. Smooth."},
+      {"title":"Sun Is Shining","traits":{"energy":5,"happiness":7,"social":4,"nostalgia":10,"drama":3},"tags":["Sunny","Easy","Warm"],"why":"Sun is shining, weather is sweet."},
+      {"title":"Natural Mystic","traits":{"energy":4,"happiness":5,"social":3,"nostalgia":10,"drama":5},"tags":["Mystic","Slow","Calm"],"why":"Slow, mystic and calm."}
+    ],
+    "UB40": [
+      {"title":"Red Red Wine","traits":{"energy":5,"happiness":7,"social":7,"nostalgia":10,"drama":3},"tags":["Sway","Reggae pop","Sing-along"],"why":"A gentle sway and a big sing-along. Easy-going."},
+      {"title":"(I Can't Help) Falling in Love with You","traits":{"energy":5,"happiness":7,"social":6,"nostalgia":10,"drama":3},"tags":["Reggae pop","Cover","Sweet"],"why":"Sweet reggae pop cover."},
+      {"title":"Kingston Town","traits":{"energy":4,"happiness":7,"social":5,"nostalgia":10,"drama":3},"tags":["Calm","Reggae","Dreamy"],"why":"Calm, dreamy reggae."},
+      {"title":"Food for Thought","traits":{"energy":6,"happiness":5,"social":5,"nostalgia":10,"drama":5},"tags":["Thoughtful","Reggae","Early"],"why":"Thoughtful early reggae."},
+      {"title":"Here I Am (Come and Take Me)","traits":{"energy":5,"happiness":7,"social":5,"nostalgia":10,"drama":3},"tags":["Smooth","Reggae","Cover"],"why":"Smooth reggae cover."},
+      {"title":"Higher Ground","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":9,"drama":4},"tags":["Reggae","Upbeat","Rise"],"why":"Upbeat reggae."}
+    ],
+    "Shaggy": [
+      {"title":"Boombastic","traits":{"energy":7,"happiness":9,"social":7,"nostalgia":10,"drama":2},"tags":["Smooth","Cheeky","Classic"],"why":"Smooth and cheeky."},
+      {"title":"Angel","traits":{"energy":6,"happiness":8,"social":7,"nostalgia":9,"drama":4},"tags":["Sing-along","Warm","Sweet"],"why":"Warm sing-along."},
+      {"title":"Oh Carolina","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":10,"drama":3},"tags":["Dancehall","Party","Fast"],"why":"Fast dancehall party."},
+      {"title":"In the Summertime","traits":{"energy":6,"happiness":9,"social":7,"nostalgia":10,"drama":2},"tags":["Summer","Easy","Cover"],"why":"Summer, easy and fun."}
+    ],
+    "Sean Paul": [
+      {"title":"Temperature","traits":{"energy":9,"happiness":8,"social":9,"nostalgia":9,"drama":3},"tags":["Dancehall","Party","Hot"],"why":"The temperature is rising and you're dancing."},
+      {"title":"Get Busy","traits":{"energy":9,"happiness":8,"social":9,"nostalgia":9,"drama":3},"tags":["Dancehall","Party","Busy"],"why":"Get busy on the dance floor."},
+      {"title":"Gimme the Light","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":9,"drama":3},"tags":["Dancehall","Party","Light"],"why":"Dancehall party."},
+      {"title":"Like Glue","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":9,"drama":3},"tags":["Dancehall","Stick","Party"],"why":"Stuck like glue to the dance floor."},
+      {"title":"No Lie","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":4,"drama":3},"tags":["Dancehall","Pop","Fun"],"why":"Fun dancehall pop."},
+      {"title":"Got 2 Luv U","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":5,"drama":3},"tags":["Dancehall","Party","Bright"],"why":"Bright dancehall party."},
+      {"title":"Cheap Thrills","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":5,"drama":3},"tags":["Dance","Fun","Cheap"],"why":"Having fun without spending a cent."},
+      {"title":"We Be Burnin'","traits":{"energy":8,"happiness":8,"social":8,"nostalgia":9,"drama":3},"tags":["Dancehall","Party","Hot"],"why":"Hot dancehall."}
+    ],
+    "Black Sabbath": [
+      {"title":"Paranoid","traits":{"energy":10,"happiness":4,"social":6,"nostalgia":10,"drama":8},"tags":["Riff","Fast","Heavy"],"why":"Fast, heavy and slightly paranoid. You're head-banging in the kitchen."},
+      {"title":"Iron Man","traits":{"energy":7,"happiness":4,"social":5,"nostalgia":10,"drama":8},"tags":["Riff","Heavy","Robot voice"],"why":"That slow, heavy riff. You're stomping like a giant."},
+      {"title":"War Pigs","traits":{"energy":7,"happiness":3,"social":4,"nostalgia":10,"drama":9},"tags":["Air raid","Heavy","Epic"],"why":"Heavy, epic and very loud."},
+      {"title":"Children of the Grave","traits":{"energy":9,"happiness":4,"social":5,"nostalgia":10,"drama":8},"tags":["Gallop","Heavy","Fast"],"why":"Galloping heavy riff."},
+      {"title":"Changes","traits":{"energy":2,"happiness":3,"social":2,"nostalgia":10,"drama":7},"tags":["Piano","Ballad","Soft"],"why":"A soft piano ballad. Surprising for them."},
+      {"title":"N.I.B.","traits":{"energy":7,"happiness":4,"social":4,"nostalgia":10,"drama":7},"tags":["Bass solo","Heavy","Dark"],"why":"Bass solo and a dark riff."}
+    ],
+    "Ramones": [
+      {"title":"Blitzkrieg Bop","traits":{"energy":10,"happiness":9,"social":9,"nostalgia":10,"drama":3},"tags":["Hey ho let's go","Fast","Punk"],"why":"Hey ho, let's go! Two minutes of pure punk fun."},
+      {"title":"I Wanna Be Sedated","traits":{"energy":9,"happiness":8,"social":7,"nostalgia":10,"drama":4},"tags":["Fast","Silly","Punk"],"why":"Fast, silly punk. You're bored and restless."},
+      {"title":"Rockaway Beach","traits":{"energy":10,"happiness":10,"social":8,"nostalgia":10,"drama":2},"tags":["Beach","Fast","Fun"],"why":"Hitching a ride to the beach. Fast and fun."},
+      {"title":"Sheena Is a Punk Rocker","traits":{"energy":9,"happiness":9,"social":7,"nostalgia":10,"drama":3},"tags":["Fast","Punk","Fun"],"why":"Fast punk fun."},
+      {"title":"Pet Sematary","traits":{"energy":7,"happiness":6,"social":6,"nostalgia":10,"drama":5},"tags":["Spooky","Punk","Catchy"],"why":"Spooky but catchy."},
+      {"title":"Judy Is a Punk","traits":{"energy":10,"happiness":7,"social":6,"nostalgia":10,"drama":3},"tags":["Short","Fast","Punk"],"why":"Very short and very fast."}
+    ],
+    "The Clash": [
+      {"title":"London Calling","traits":{"energy":8,"happiness":4,"social":6,"nostalgia":10,"drama":8},"tags":["London","Big riff","Iconic"],"why":"London is calling. Big riff, serious mood."},
+      {"title":"Should I Stay or Should I Go","traits":{"energy":9,"happiness":7,"social":8,"nostalgia":10,"drama":6},"tags":["Decision","Riff","Indecisive"],"why":"You can't decide. Stay? Go? Scream about it."},
+      {"title":"Rock the Casbah","traits":{"energy":9,"happiness":8,"social":8,"nostalgia":10,"drama":4},"tags":["Dance","Punk","Fun"],"why":"Danceable punk fun."},
+      {"title":"Train in Vain","traits":{"energy":7,"happiness":7,"social":6,"nostalgia":10,"drama":4},"tags":["Train","Upbeat","Punk"],"why":"Upbeat punk with a train rhythm."},
+      {"title":"I Fought the Law","traits":{"energy":9,"happiness":7,"social":7,"nostalgia":10,"drama":5},"tags":["Cover","Fast","Punk"],"why":"Fast punk cover."},
+      {"title":"Lost in the Supermarket","traits":{"energy":6,"happiness":5,"social":4,"nostalgia":10,"drama":5},"tags":["Supermarket","Lost","Groove"],"why":"Wandering lost in the supermarket."},
+      {"title":"White Riot","traits":{"energy":10,"happiness":4,"social":7,"nostalgia":10,"drama":7},"tags":["Fast","Loud","Punk"],"why":"Fast, loud punk."},
+      {"title":"Spanish Bombs","traits":{"energy":7,"happiness":6,"social":6,"nostalgia":10,"drama":5},"tags":["Spanish","Upbeat","Punk"],"why":"Upbeat punk with a Spanish twist."}
+    ],
+    "Iron Maiden": [
+      {"title":"The Trooper","traits":{"energy":10,"happiness":5,"social":7,"nostalgia":10,"drama":9},"tags":["Gallop","Battle","Epic"],"why":"Galloping into battle. Epic and fast."},
+      {"title":"Run to the Hills","traits":{"energy":10,"happiness":5,"social":7,"nostalgia":10,"drama":9},"tags":["Fast","Scream","Epic"],"why":"Run to the hills! Fast and epic."},
+      {"title":"Fear of the Dark","traits":{"energy":8,"happiness":4,"social":7,"nostalgia":10,"drama":9},"tags":["Crowd sing","Spooky","Epic"],"why":"Everyone sings the riff. Spooky and epic."},
+      {"title":"Hallowed Be Thy Name","traits":{"energy":8,"happiness":3,"social":5,"nostalgia":10,"drama":10},"tags":["Epic","Long","Dramatic"],"why":"Long and hugely dramatic."},
+      {"title":"The Number of the Beast","traits":{"energy":9,"happiness":5,"social":6,"nostalgia":10,"drama":8},"tags":["Scream","Heavy","Fast"],"why":"Heavy, fast and screaming."},
+      {"title":"Aces High","traits":{"energy":10,"happiness":6,"social":6,"nostalgia":10,"drama":8},"tags":["Flying","Fast","Epic"],"why":"Flying fast into the sky."},
+      {"title":"2 Minutes to Midnight","traits":{"energy":9,"happiness":4,"social":6,"nostalgia":10,"drama":8},"tags":["Heavy","Fast","Riff"],"why":"Heavy riff, fast pace."},
+      {"title":"Wasted Years","traits":{"energy":8,"happiness":6,"social":6,"nostalgia":10,"drama":7},"tags":["Riff","Make the most","Melodic"],"why":"Make the most of your time. Melodic riff."}
+    ],
+    "Metallica": [
+      {"title":"Enter Sandman","traits":{"energy":9,"happiness":4,"social":7,"nostalgia":10,"drama":8},"tags":["Riff","Heavy","Bedtime"],"why":"Bedtime, heavy metal style. Exit light, enter night."},
+      {"title":"Nothing Else Matters","traits":{"energy":4,"happiness":4,"social":4,"nostalgia":10,"drama":9},"tags":["Ballad","Acoustic","Big"],"why":"Nothing else matters today. Big ballad."},
+      {"title":"Master of Puppets","traits":{"energy":10,"happiness":3,"social":6,"nostalgia":10,"drama":9},"tags":["Fast","Heavy","Epic"],"why":"Fast, heavy and epic."},
+      {"title":"One","traits":{"energy":7,"happiness":3,"social":3,"nostalgia":10,"drama":10},"tags":["Build","Intense","Epic"],"why":"Slow build to intense heavy chaos."},
+      {"title":"The Unforgiven","traits":{"energy":5,"happiness":3,"social":3,"nostalgia":10,"drama":9},"tags":["Ballad","Heavy","Moody"],"why":"Moody heavy ballad."},
+      {"title":"Seek & Destroy","traits":{"energy":10,"happiness":5,"social":7,"nostalgia":10,"drama":7},"tags":["Fast","Thrash","Loud"],"why":"Fast thrash. Loud and raw."},
+      {"title":"For Whom the Bell Tolls","traits":{"energy":8,"happiness":3,"social":5,"nostalgia":10,"drama":9},"tags":["Bell","Heavy","Epic"],"why":"Bells ring, heavy riff."},
+      {"title":"Sad but True","traits":{"energy":7,"happiness":3,"social":5,"nostalgia":10,"drama":8},"tags":["Heavy","Slow","Riff"],"why":"Heavy and slow."},
+      {"title":"Whiskey in the Jar","traits":{"energy":8,"happiness":7,"social":7,"nostalgia":10,"drama":5},"tags":["Folk","Cover","Fun"],"why":"A folk cover, rock style."}
+    ],
+    "Green Day": [
+      {"title":"Basket Case","traits":{"energy":10,"happiness":6,"social":7,"nostalgia":10,"drama":6},"tags":["Restless","Fast","Punk"],"why":"Restless, twitchy and fast. Your brain won't stop."},
+      {"title":"American Idiot","traits":{"energy":10,"happiness":5,"social":7,"nostalgia":9,"drama":8},"tags":["Loud","Angry","Fast"],"why":"Loud, angry and fast."},
+      {"title":"Boulevard of Broken Dreams","traits":{"energy":6,"happiness":3,"social":4,"nostalgia":9,"drama":8},"tags":["Walking alone","Moody","Big"],"why":"Walking alone down an empty street."},
+      {"title":"Good Riddance (Time of Your Life)","traits":{"energy":3,"happiness":6,"social":5,"nostalgia":10,"drama":7},"tags":["Acoustic","Graduation","Memories"],"why":"Looking back at good times. Gentle and fond."},
+      {"title":"When I Come Around","traits":{"energy":7,"happiness":7,"social":6,"nostalgia":10,"drama":4},"tags":["Easy","Punk","Cool"],"why":"Easygoing punk."},
+      {"title":"Holiday","traits":{"energy":9,"happiness":6,"social":7,"nostalgia":9,"drama":7},"tags":["Loud","Fast","Punk"],"why":"Loud, fast punk."},
+      {"title":"Longview","traits":{"energy":7,"happiness":6,"social":5,"nostalgia":10,"drama":4},"tags":["Bored","Bass","Punk"],"why":"Bored on the couch, punk style."},
+      {"title":"Welcome to Paradise","traits":{"energy":9,"happiness":6,"social":6,"nostalgia":10,"drama":5},"tags":["Fast","Punk","New place"],"why":"Fast punk about a new place."},
+      {"title":"Minority","traits":{"energy":9,"happiness":7,"social":7,"nostalgia":9,"drama":5},"tags":["Fast","Proud","Punk"],"why":"Proud and fast."}
+    ],
+    "Linkin Park": [
+      {"title":"In the End","traits":{"energy":7,"happiness":3,"social":5,"nostalgia":9,"drama":9},"tags":["Rap rock","Big chorus","Iconic"],"why":"It doesn't even matter. Big chorus."},
+      {"title":"Numb","traits":{"energy":7,"happiness":3,"social":4,"nostalgia":9,"drama":9},"tags":["Pressure","Big chorus","Emotional"],"why":"Too much pressure. Big emotional chorus."},
+      {"title":"Faint","traits":{"energy":10,"happiness":4,"social":6,"nostalgia":9,"drama":9},"tags":["Fast","Scream","Intense"],"why":"Fast and screaming."},
+      {"title":"What I've Done","traits":{"energy":7,"happiness":4,"social":5,"nostalgia":8,"drama":8},"tags":["Fresh start","Big","Rock"],"why":"A fresh start. Big rock."},
+      {"title":"Breaking the Habit","traits":{"energy":7,"happiness":4,"social":4,"nostalgia":9,"drama":8},"tags":["Change","Electronic","Emotional"],"why":"Breaking a habit. Emotional."},
+      {"title":"One Step Closer","traits":{"energy":9,"happiness":3,"social":6,"nostalgia":9,"drama":9},"tags":["Fed up","Scream","Loud"],"why":"One step closer to the edge. Loud and fed up."},
+      {"title":"Somewhere I Belong","traits":{"energy":6,"happiness":4,"social":4,"nostalgia":9,"drama":8},"tags":["Searching","Big","Emotional"],"why":"Looking for where you belong."},
+      {"title":"Bleed It Out","traits":{"energy":10,"happiness":5,"social":7,"nostalgia":8,"drama":7},"tags":["Fast","Loud","Rap rock"],"why":"Fast and loud."},
+      {"title":"The Emptiness Machine","traits":{"energy":9,"happiness":4,"social":6,"nostalgia":1,"drama":8},"tags":["Brand new","Loud","Comeback"],"why":"A brand new comeback. Loud and dramatic."}
+    ],
+    "Paramore": [
+      {"title":"Misery Business","traits":{"energy":10,"happiness":6,"social":8,"nostalgia":9,"drama":7},"tags":["Pop punk","Fast","Loud"],"why":"Fast pop punk energy. You're bouncing off the walls."},
+      {"title":"Still into You","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":6,"drama":3},"tags":["Bouncy","Sweet","Pop"],"why":"Bouncy and sweet."},
+      {"title":"Ain't It Fun","traits":{"energy":8,"happiness":8,"social":7,"nostalgia":6,"drama":4},"tags":["Fun","Gospel","Grown up"],"why":"Living in the real world. Ain't it fun?"},
+      {"title":"The Only Exception","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":8,"drama":6},"tags":["Acoustic","Gentle","Honest"],"why":"Gentle and honest."},
+      {"title":"Decode","traits":{"energy":7,"happiness":4,"social":5,"nostalgia":8,"drama":8},"tags":["Movie","Dark","Big"],"why":"Dark and big."},
+      {"title":"Hard Times","traits":{"energy":8,"happiness":8,"social":7,"nostalgia":4,"drama":4},"tags":["Bouncy","80s","Fun"],"why":"Bouncy eighties-style fun."},
+      {"title":"That's What You Get","traits":{"energy":8,"happiness":7,"social":7,"nostalgia":8,"drama":5},"tags":["Pop punk","Fast","Bittersweet"],"why":"Fast and bittersweet."},
+      {"title":"crushcrushcrush","traits":{"energy":9,"happiness":6,"social":7,"nostalgia":8,"drama":6},"tags":["Fast","Pop punk","Loud"],"why":"Fast and loud."},
+      {"title":"This Is Why","traits":{"energy":7,"happiness":6,"social":5,"nostalgia":2,"drama":5},"tags":["Brand new","Groove","Stay home"],"why":"A reason to stay home. Groovy."}
+    ],
+    "Ennio Morricone": [
+      {"title":"The Good, the Bad and the Ugly (Main Title)","traits":{"energy":7,"happiness":6,"social":4,"nostalgia":10,"drama":8},"tags":["Western","Whistle","Showdown"],"why":"Standing in a dusty street at noon. Someone's about to blink first."},
+      {"title":"The Ecstasy of Gold","traits":{"energy":7,"happiness":6,"social":3,"nostalgia":10,"drama":10},"tags":["Western","Epic","Chase"],"why":"Running in circles through a graveyard of possibilities. Very epic."},
+      {"title":"Gabriel's Oboe","traits":{"energy":1,"happiness":5,"social":1,"nostalgia":10,"drama":7},"tags":["Oboe","Gentle","Beautiful"],"why":"Gentle oboe. Calm and beautiful."},
+      {"title":"Once Upon a Time in the West","traits":{"energy":3,"happiness":4,"social":2,"nostalgia":10,"drama":9},"tags":["Western","Slow","Grand"],"why":"Slow, grand and sweeping. The sun sets over a big landscape."},
+      {"title":"Chi Mai","traits":{"energy":2,"happiness":4,"social":1,"nostalgia":10,"drama":7},"tags":["Strings","Wistful","Slow"],"why":"Slow strings, wistful mood."},
+      {"title":"Cinema Paradiso (Love Theme)","traits":{"energy":2,"happiness":6,"social":2,"nostalgia":10,"drama":7},"tags":["Cinema","Nostalgic","Gentle"],"why":"Watching old movies in a small town cinema. Pure nostalgia."},
+      {"title":"L'arena","traits":{"energy":5,"happiness":5,"social":3,"nostalgia":10,"drama":8},"tags":["Western","Build","Epic"],"why":"A slow build to something epic."}
+    ],
+    "John Williams": [
+      {"title":"Star Wars (Main Title)","traits":{"energy":9,"happiness":8,"social":6,"nostalgia":10,"drama":8},"tags":["Space","Fanfare","Epic"],"why":"A long time ago, in a galaxy far, far away. Huge fanfare."},
+      {"title":"The Imperial March (Darth Vader's Theme)","traits":{"energy":7,"happiness":4,"social":4,"nostalgia":10,"drama":9},"tags":["Villain","March","Dark"],"why":"You're walking into the office like a villain. Duh duh duh."},
+      {"title":"Hedwig's Theme","traits":{"energy":4,"happiness":6,"social":3,"nostalgia":10,"drama":6},"tags":["Magic","Celesta","Childhood"],"why":"Instantly eleven years old, waiting for a letter by owl."},
+      {"title":"Jurassic Park Theme","traits":{"energy":4,"happiness":7,"social":4,"nostalgia":10,"drama":8},"tags":["Wonder","Dinosaurs","Grand"],"why":"Seeing dinosaurs for the first time. Pure wonder."},
+      {"title":"Raiders March","traits":{"energy":8,"happiness":8,"social":5,"nostalgia":10,"drama":6},"tags":["Adventure","March","Fun"],"why":"Adventure time. Hat on, whip ready."},
+      {"title":"Theme from Jaws","traits":{"energy":6,"happiness":3,"social":2,"nostalgia":10,"drama":8},"tags":["Shark","Tension","Duh-dun"],"why":"Duh-dun, duh-dun. Something's coming closer."},
+      {"title":"E.T. the Extra-Terrestrial (Flying Theme)","traits":{"energy":7,"happiness":8,"social":4,"nostalgia":10,"drama":8},"tags":["Flying bike","Wonder","Childhood"],"why":"Flying across the moon on a bike."},
+      {"title":"Superman March","traits":{"energy":8,"happiness":8,"social":5,"nostalgia":10,"drama":7},"tags":["Hero","March","Bright"],"why":"You're a superhero today."}
+    ],
+    "Vangelis": [
+      {"title":"Chariots of Fire","traits":{"energy":4,"happiness":7,"social":4,"nostalgia":10,"drama":7},"tags":["Slow motion run","Synth","Victory"],"why":"Running on the beach in slow motion. Victory feels close."},
+      {"title":"Blade Runner Blues","traits":{"energy":1,"happiness":3,"social":1,"nostalgia":10,"drama":6},"tags":["Rainy city","Synth","Slow"],"why":"A rainy future city at night. Very slow and moody."},
+      {"title":"Conquest of Paradise","traits":{"energy":4,"happiness":6,"social":4,"nostalgia":10,"drama":9},"tags":["Choir","Epic","Grand"],"why":"A big choir and a grand feeling. Sailing toward something new."},
+      {"title":"Love Theme (From Blade Runner)","traits":{"energy":2,"happiness":5,"social":2,"nostalgia":10,"drama":6},"tags":["Sax","Rainy","Smooth"],"why":"Smooth sax on a rainy night."},
+      {"title":"Blade Runner (End Titles)","traits":{"energy":6,"happiness":4,"social":3,"nostalgia":10,"drama":8},"tags":["Synth","Driving","Epic"],"why":"Driving synths into the credits."},
+      {"title":"Alpha","traits":{"energy":3,"happiness":5,"social":2,"nostalgia":10,"drama":5},"tags":["Synth","Cosmic","Gentle"],"why":"Gentle cosmic synth."}
+    ],
+    "Hans Zimmer": [
+      {"title":"Time","traits":{"energy":4,"happiness":4,"social":2,"nostalgia":7,"drama":10},"tags":["Build","Piano","Epic"],"why":"A slow piano that builds into something enormous. Big feelings."},
+      {"title":"He's a Pirate","traits":{"energy":9,"happiness":8,"social":6,"nostalgia":9,"drama":8},"tags":["Pirates","Adventure","Epic"],"why":"Sailing on a pirate ship. Adventure and chaos."},
+      {"title":"Cornfield Chase","traits":{"energy":5,"happiness":5,"social":2,"nostalgia":6,"drama":8},"tags":["Organ","Space","Wonder"],"why":"Organ swirling, looking up at the stars."},
+      {"title":"Now We Are Free","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":9,"drama":9},"tags":["Gladiator","Choir","Grand"],"why":"A gentle voice over golden fields. Grand and peaceful."},
+      {"title":"Circle of Life","traits":{"energy":6,"happiness":8,"social":6,"nostalgia":10,"drama":9},"tags":["Lion King","Sunrise","Big"],"why":"The sun rises over the savanna. Everyone is here."},
+      {"title":"This Land","traits":{"energy":4,"happiness":6,"social":3,"nostalgia":10,"drama":7},"tags":["Lion King","Wide","Sweeping"],"why":"Sweeping and wide."},
+      {"title":"Dream Is Collapsing","traits":{"energy":7,"happiness":3,"social":3,"nostalgia":7,"drama":9},"tags":["Inception","Bwaaam","Tense"],"why":"Bwaaam. Everything is tense and collapsing."},
+      {"title":"Why So Serious?","traits":{"energy":7,"happiness":3,"social":3,"nostalgia":7,"drama":9},"tags":["Joker","Tension","Dark"],"why":"Very tense and dark."},
+      {"title":"No Time for Caution","traits":{"energy":8,"happiness":5,"social":3,"nostalgia":6,"drama":10},"tags":["Docking","Organ","Epic"],"why":"Organ blasting, spinning in space. Maximum epic."}
+    ],
+    "Joe Hisaishi": [
+      {"title":"One Summer's Day","traits":{"energy":3,"happiness":6,"social":2,"nostalgia":9,"drama":7},"tags":["Ghibli","Summer","Wistful"],"why":"A quiet summer day from a Ghibli film. Wistful and sweet."},
+      {"title":"Merry-Go-Round of Life","traits":{"energy":5,"happiness":7,"social":4,"nostalgia":9,"drama":7},"tags":["Ghibli","Waltz","Magic"],"why":"A magical waltz through a moving castle."},
+      {"title":"My Neighbor Totoro","traits":{"energy":6,"happiness":10,"social":6,"nostalgia":10,"drama":2},"tags":["Ghibli","Childhood","Cute"],"why":"Walking with a big fluffy forest spirit. Pure childhood joy."},
+      {"title":"Summer","traits":{"energy":5,"happiness":8,"social":4,"nostalgia":10,"drama":4},"tags":["Piano","Summer","Bright"],"why":"A bright piano summer. Holiday feeling."},
+      {"title":"The Path of the Wind","traits":{"energy":2,"happiness":6,"social":2,"nostalgia":10,"drama":5},"tags":["Ghibli","Gentle","Wind"],"why":"Gentle wind through the trees."},
+      {"title":"Kiki's Delivery Service","traits":{"energy":5,"happiness":8,"social":4,"nostalgia":9,"drama":3},"tags":["Ghibli","Flying","Light"],"why":"Flying on a broom over a seaside town."},
+      {"title":"Princess Mononoke Theme","traits":{"energy":3,"happiness":4,"social":2,"nostalgia":9,"drama":8},"tags":["Ghibli","Forest","Grand"],"why":"A grand, ancient forest."}
+    ],
+    "Ramin Djawadi": [
+      {"title":"Main Title (Game of Thrones)","traits":{"energy":7,"happiness":5,"social":5,"nostalgia":7,"drama":9},"tags":["Epic","Cello","Map"],"why":"Flying over a big fantasy map. Very epic."},
+      {"title":"Light of the Seven","traits":{"energy":4,"happiness":3,"social":2,"nostalgia":6,"drama":10},"tags":["Piano","Building","Dramatic"],"why":"Slow piano, then a choir. Something big is about to happen."},
+      {"title":"The Rains of Castamere","traits":{"energy":3,"happiness":3,"social":2,"nostalgia":7,"drama":8},"tags":["Ominous","Slow","Dark"],"why":"Slow and ominous."},
+      {"title":"Westworld Main Title","traits":{"energy":4,"happiness":4,"social":2,"nostalgia":5,"drama":7},"tags":["Piano","Robot","Cold"],"why":"Cold, precise piano."}
+    ],
+    "Miriam Makeba": [
+      {"title":"Pata Pata","traits":{"energy":8,"happiness":10,"social":9,"nostalgia":10,"drama":2},"tags":["Dance","Joyful","Classic"],"why":"A joyful dance everyone can do. Pata pata!"},
+      {"title":"Malaika","traits":{"energy":2,"happiness":6,"social":2,"nostalgia":10,"drama":5},"tags":["Gentle","Swahili","Soft"],"why":"Gentle and soft."},
+      {"title":"The Click Song (Qongqothwane)","traits":{"energy":6,"happiness":8,"social":6,"nostalgia":10,"drama":3},"tags":["Clicks","Wedding","Joyful"],"why":"A joyful wedding song full of clicks."},
+      {"title":"Mbube","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":10,"drama":4},"tags":["Choir","Classic","Lion"],"why":"The original lion song. Big harmony."}
+    ],
+    "Youssou N'Dour": [
+      {"title":"7 Seconds","traits":{"energy":4,"happiness":5,"social":4,"nostalgia":9,"drama":7},"tags":["Duet","Calm","Classic"],"why":"Calm and thoughtful. Seven seconds can change a lot."},
+      {"title":"Birima","traits":{"energy":6,"happiness":8,"social":6,"nostalgia":9,"drama":3},"tags":["Upbeat","Warm","Senegal"],"why":"Upbeat and warm."},
+      {"title":"Set","traits":{"energy":8,"happiness":8,"social":7,"nostalgia":9,"drama":4},"tags":["Mbalax","Fast","Clean"],"why":"Fast mbalax. Clean and bright."},
+      {"title":"Shaking the Tree","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":9,"drama":5},"tags":["Duet","Uplifting","Warm"],"why":"Uplifting duet."},
+      {"title":"New Africa","traits":{"energy":7,"happiness":7,"social":7,"nostalgia":9,"drama":5},"tags":["Uplifting","Big","Proud"],"why":"Proud and uplifting."}
+    ],
+    "Khaled": [
+      {"title":"Aïcha","traits":{"energy":5,"happiness":6,"social":5,"nostalgia":10,"drama":7},"tags":["Raï","Big chorus","Classic"],"why":"A huge raï chorus. Sweeping and warm."},
+      {"title":"Didi","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":10,"drama":3},"tags":["Raï","Party","Dance"],"why":"Raï party. Everyone dancing."},
+      {"title":"C'est la vie","traits":{"energy":8,"happiness":9,"social":9,"nostalgia":6,"drama":3},"tags":["Party","Life","Bright"],"why":"That's life. Bright and fun."},
+      {"title":"Wahrane Wahrane","traits":{"energy":7,"happiness":6,"social":6,"nostalgia":10,"drama":5},"tags":["Raï","Home","Warm"],"why":"Thinking of home."},
+      {"title":"Abdel Kader","traits":{"energy":7,"happiness":7,"social":8,"nostalgia":10,"drama":6},"tags":["Raï","Big","Live"],"why":"Big raï anthem."}
+    ],
+    "Cesária Évora": [
+      {"title":"Sodade","traits":{"energy":2,"happiness":5,"social":3,"nostalgia":10,"drama":7},"tags":["Barefoot","Longing","Gentle"],"why":"Barefoot and gentle. Missing somewhere far away."},
+      {"title":"Petit Pays","traits":{"energy":3,"happiness":7,"social":3,"nostalgia":10,"drama":5},"tags":["Small country","Gentle","Warm"],"why":"A warm tribute to a small country."},
+      {"title":"Angola","traits":{"energy":7,"happiness":9,"social":7,"nostalgia":10,"drama":2},"tags":["Upbeat","Dance","Joyful"],"why":"Upbeat and joyful."},
+      {"title":"Carnaval de São Vicente","traits":{"energy":8,"happiness":9,"social":9,"nostalgia":10,"drama":2},"tags":["Carnival","Party","Joy"],"why":"Carnival time. Party in the street."},
+      {"title":"Besame Mucho","traits":{"energy":3,"happiness":5,"social":3,"nostalgia":10,"drama":5},"tags":["Bolero","Gentle","Classic"],"why":"A gentle bolero classic."}
+    ],
+    "Gipsy Kings": [
+      {"title":"Bamboleo","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":10,"drama":3},"tags":["Flamenco","Party","Clapping"],"why":"Flamenco guitars and everyone clapping. Instant summer."},
+      {"title":"Djobi Djoba","traits":{"energy":9,"happiness":9,"social":9,"nostalgia":10,"drama":3},"tags":["Flamenco","Fast","Party"],"why":"Fast flamenco party."},
+      {"title":"Volare","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":10,"drama":2},"tags":["Sing-along","Flying","Summer"],"why":"Volare, oh oh! Summer sing-along."},
+      {"title":"Baila Me","traits":{"energy":8,"happiness":9,"social":8,"nostalgia":10,"drama":2},"tags":["Dance","Flamenco","Fun"],"why":"Dance with me."},
+      {"title":"Inspiration","traits":{"energy":4,"happiness":6,"social":2,"nostalgia":10,"drama":5},"tags":["Guitar","Instrumental","Calm"],"why":"Calm, flowing guitar."}
+    ],
+    "Angélique Kidjo": [
+      {"title":"Agolo","traits":{"energy":7,"happiness":9,"social":7,"nostalgia":9,"drama":3},"tags":["Joyful","Earth","Upbeat"],"why":"Joyful and upbeat."},
+      {"title":"Wombo Lombo","traits":{"energy":9,"happiness":9,"social":8,"nostalgia":9,"drama":3},"tags":["Dance","Fast","Fun"],"why":"Fast dance fun."},
+      {"title":"Batonga","traits":{"energy":8,"happiness":9,"social":7,"nostalgia":9,"drama":3},"tags":["Upbeat","Free","Dance"],"why":"Upbeat and free."},
+      {"title":"Afirika","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":9,"drama":4},"tags":["Proud","Upbeat","Warm"],"why":"Proud and warm."},
+      {"title":"Mother Nature","traits":{"energy":6,"happiness":7,"social":6,"nostalgia":3,"drama":4},"tags":["Fresh","Nature","Bright"],"why":"Fresh and bright."}
+    ],
+    "Amadou & Mariam": [
+      {"title":"Dimanche à Bamako","traits":{"energy":7,"happiness":9,"social":8,"nostalgia":9,"drama":2},"tags":["Sunday","Wedding","Joyful"],"why":"Sunday in Bamako. Everyone at the wedding."},
+      {"title":"Sabali","traits":{"energy":4,"happiness":6,"social":3,"nostalgia":7,"drama":4},"tags":["Synth","Patience","Gentle"],"why":"Gentle synth about patience."},
+      {"title":"Beaux dimanches","traits":{"energy":6,"happiness":8,"social":6,"nostalgia":9,"drama":2},"tags":["Sunday","Warm","Easy"],"why":"Beautiful Sundays. Warm and easy."},
+      {"title":"Je pense à toi","traits":{"energy":4,"happiness":6,"social":4,"nostalgia":9,"drama":4},"tags":["Gentle","Warm","Simple"],"why":"Gentle and simple."},
+      {"title":"Coulibaly","traits":{"energy":7,"happiness":8,"social":7,"nostalgia":8,"drama":3},"tags":["Upbeat","Guitar","Fun"],"why":"Upbeat guitar fun."}
     ]
   }
 }

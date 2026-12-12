@@ -15,7 +15,8 @@
  *   1. songs that never or almost never win
  *   2. songs that win way too often
  *   3. traits that the answers push up or down much more than the others
- *   4. suggestions for fixes
+ *   4. win share per genre and per decade (vs. their share of the catalog)
+ *   5. suggestions for fixes
  */
 'use strict';
 
@@ -38,13 +39,17 @@ function arg(name, fallback) {
   const i = process.argv.indexOf(name);
   return i > -1 ? Number(process.argv[i + 1]) : fallback;
 }
-const PLAYERS = arg('--players', 10000);
+// more songs need more players for a fair test: at least 20 per song
+const PLAYERS = arg('--players', Math.max(10000, songs.length * 20));
 const SEED = arg('--seed', 12345);
 const TWO_PICK_CHANCE = arg('--two', 0.4);
 
 // "never" = 0 wins, "almost never" = under 25% of a fair share, "too often" = over 3x a fair share
 const RARE_FACTOR = 0.25;
 const OFTEN_FACTOR = 3;
+// a genre or decade is flagged when its win share is over 1.4x or under 0.6x its catalog share
+const OVER_SHARE = 1.4;
+const UNDER_SHARE = 0.6;
 
 /** Tiny random number generator with a seed, so runs are repeatable. */
 function makeRandom(seed) {
@@ -84,11 +89,41 @@ function playOnce(questions, random) {
 }
 
 function pickWinner(traits, random) {
-  const ranked = songs
-    .map((song, i) => ({ i, d: distance(traits, song.traits) }))
-    .sort((x, y) => x.d - y.d);
-  const pool = ranked.slice(0, PICK_FROM_TOP);
+  // keep only the closest few while walking the list once (faster than sorting 1000+ songs)
+  const pool = [];
+  for (let i = 0; i < songs.length; i++) {
+    const d = distance(traits, songs[i].traits);
+    if (pool.length < PICK_FROM_TOP || d < pool[pool.length - 1].d) {
+      pool.push({ i, d });
+      pool.sort((x, y) => x.d - y.d);
+      if (pool.length > PICK_FROM_TOP) pool.pop();
+    }
+  }
   return pool[Math.floor(random() * pool.length)].i;
+}
+
+// Genre group (from artists.json, saved on each song) and decade of release
+const groupOf = (s) => s.group || 'other';
+const decadeOf = (s) => (s.releaseYear ? `${Math.floor(s.releaseYear / 10) * 10}s` : 'unknown');
+
+/** Win share vs. catalog share per group. ratio 1.00 = exactly fair. */
+function shareTable(title, wins, keyOf) {
+  const rows = {};
+  songs.forEach((s, i) => {
+    const k = keyOf(s);
+    rows[k] = rows[k] || { songs: 0, wins: 0 };
+    rows[k].songs++;
+    rows[k].wins += wins[i];
+  });
+  const total = wins.reduce((a, b) => a + b, 0);
+  const list = Object.entries(rows).map(([k, r]) => ({ k, ...r, ratio: (r.wins / total) / (r.songs / songs.length) }))
+    .sort((a, b) => b.ratio - a.ratio);
+  console.log(`\n${title}  (catalog share → win share, ratio 1.00 = fair)`);
+  for (const r of list) {
+    const flag = r.ratio > OVER_SHARE ? '  <-- wins too often' : r.ratio < UNDER_SHARE ? '  <-- wins too rarely' : '';
+    console.log(`   ${pad(r.k, 18)}${lpad(r.songs, 5)} songs ${lpad(pct(r.songs, songs.length), 7)} → ${lpad(pct(r.wins, total), 7)}   ${r.ratio.toFixed(2)}${flag}`);
+  }
+  return list.filter((r) => r.ratio > OVER_SHARE || r.ratio < UNDER_SHARE);
 }
 
 const mean = (xs) => xs.reduce((a, b) => a + b, 0) / xs.length;
@@ -170,8 +205,18 @@ function report(modeKey) {
     console.log(`   ${pad(r.t, 10)}${lpad('+' + r.up, 5)}${lpad('-' + r.down, 6)}${lpad((r.net > 0 ? '+' : '') + r.net, 6)}${lpad(r.uses, 6)}   ${pad(`${r.pAvg.toFixed(1)} ± ${r.pSd.toFixed(1)}`, 22)}${r.songAvg.toFixed(1)}`);
   }
 
+  const badGenres = shareTable('WIN SHARE PER GENRE', wins, groupOf);
+  const badDecades = shareTable('WIN SHARE PER DECADE', wins, decadeOf);
+
   // Suggestions
   const tips = [];
+  for (const g of [...badGenres, ...badDecades]) {
+    const of = songs.filter((s) => groupOf(s) === g.k || decadeOf(s) === g.k);
+    const avg = Object.fromEntries(TRAITS.map((t) => [t, mean(of.map((s) => s.traits[t]))]));
+    const far = rows.map((r) => ({ t: r.t, gap: avg[r.t] - r.pAvg })).sort((a, b) => Math.abs(b.gap) - Math.abs(a.gap))[0];
+    tips.push(`"${g.k}" wins ${g.ratio.toFixed(2)}x its share. Its songs average ${traitStr(Object.fromEntries(TRAITS.map((t) => [t, avg[t].toFixed(1)])))}; ` +
+      `the biggest gap from where players land is ${far.t} (${far.gap > 0 ? '+' : ''}${far.gap.toFixed(1)}).`);
+  }
   const totalPush = mean(rows.map((r) => r.up + r.down));
   for (const r of rows) {
     if (Math.abs(r.net) >= 8) {
@@ -218,13 +263,13 @@ function report(modeKey) {
   if (!tips.length) console.log('   Looks balanced. Nothing to fix.');
   for (const tip of tips) console.log(`   - ${tip}`);
 
-  return { never: never.length, rare: rare.length, often: often.length, winnersCount };
+  return { never: never.length, rare: rare.length, often: often.length, winnersCount, genres: badGenres.length, decades: badDecades.length };
 }
 
 const summary = Object.keys(modes).map((m) => ({ mode: m, ...report(m) }));
 console.log(`\n${'='.repeat(70)}\nSUMMARY`);
 for (const s of summary) {
-  console.log(`   ${pad(s.mode, 12)} winners ${s.winnersCount}/${songs.length}   never ${s.never}   almost never ${s.rare}   too often ${s.often}`);
+  console.log(`   ${pad(s.mode, 12)} winners ${s.winnersCount}/${songs.length}   never ${s.never}   almost never ${s.rare}   too often ${s.often}   genres off ${s.genres}   decades off ${s.decades}`);
 }
 console.log('\nNote: random players answer without a personality, so they cluster in the middle.');
 console.log('Real players answer more consistently and reach the edges more often.');
