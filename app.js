@@ -13,7 +13,7 @@
   const MIN = 0;
   const MAX = 10;
   const PICK_FROM_TOP = 3; // pick randomly among the 3 closest songs
-  const TAP_DELAY = 380;   // ms the pink "picked" state stays visible
+  const MAX_PICKS = 2;     // you may choose 1 or 2 answers per question
 
   const DEBUG = new URLSearchParams(location.search).get('debug') === '1';
 
@@ -22,9 +22,8 @@
     songs: [],
     modes: {},
     mode: null,     // "today" or "personality"
-    picks: [],      // answer index chosen for each question so far
-    busy: false,    // true while the pink "picked" animation plays
-    lastRanking: [],
+    picks: [],      // for each finished question: the chosen answer indexes, e.g. [[0], [1, 3], ...]
+    current: [],    // answers selected on the question you're looking at (oldest first)
     pool: [],
     winner: null,
   };
@@ -63,15 +62,32 @@
   // ---------- Scoring ----------
 
   /**
+   * The effect of one question: the AVERAGE of the picked answers' effects.
+   * Picking 2 answers therefore never counts double.
+   * Example: A = { energy: 2 }, B = { energy: -2, social: 2 }  ->  { energy: 0, social: 1 }
+   */
+  function averageEffects(question, answerIndexes) {
+    const total = {};
+    for (const i of answerIndexes) {
+      for (const [trait, change] of Object.entries(question.answers[i].effects || {})) {
+        total[trait] = (total[trait] || 0) + change;
+      }
+    }
+    const avg = {};
+    for (const [trait, sum] of Object.entries(total)) avg[trait] = sum / answerIndexes.length;
+    return avg;
+  }
+
+  /**
    * Work out the player's traits from scratch:
-   * start at 5, add each chosen answer's effects, clamp to 0–10 after every step.
+   * start at 5, add each question's (averaged) effects, clamp to 0–10 after every step.
    * Recomputing from the list of picks makes "Back" an exact undo.
    */
   function computeTraits(mode = state.mode, picks = state.picks) {
     const traits = Object.fromEntries(TRAITS.map((t) => [t, START_VALUE]));
     const questions = state.modes[mode]?.questions || [];
-    picks.forEach((answerIndex, qIndex) => {
-      const effects = questions[qIndex].answers[answerIndex].effects || {};
+    picks.forEach((answerIndexes, qIndex) => {
+      const effects = averageEffects(questions[qIndex], answerIndexes);
       for (const [trait, change] of Object.entries(effects)) {
         if (trait in traits) traits[trait] = clamp(traits[trait] + change);
       }
@@ -126,55 +142,70 @@
     $('#q-progress-fill').style.width = `${(number / total) * 100}%`;
 
     const list = $('#q-answers');
-    list.classList.remove('is-locked');
     list.replaceChildren(
       ...q.answers.map((answer, i) => {
         const letter = el('span', { className: 'answer-letter' }, 'ABCD'[i]);
         const btn = el('button', { className: 'answer', type: 'button' }, letter, el('span', {}, answer.text));
-        btn.addEventListener('click', () => choose(i, btn));
+        btn.dataset.index = i;
+        btn.addEventListener('click', () => toggleAnswer(i));
         return btn;
       })
     );
+    $('#q-next').textContent = number === total ? 'See my twin' : 'Next';
+    updateSelection();
 
     // Replay the slide-in animation
     const body = $('#q-body');
     body.classList.remove('is-entering');
     void body.offsetWidth; // forces the browser to restart the animation
     body.classList.add('is-entering');
+  }
 
+  /** Tap = select, tap again = deselect, a 3rd pick replaces the oldest one. */
+  function toggleAnswer(i) {
+    const at = state.current.indexOf(i);
+    if (at > -1) {
+      state.current.splice(at, 1);
+    } else {
+      state.current.push(i);
+      if (state.current.length > MAX_PICKS) state.current.shift();
+    }
+    updateSelection();
+  }
+
+  /** Show which answers are picked (pink + check) and enable "Next". */
+  function updateSelection() {
+    document.querySelectorAll('#q-answers .answer').forEach((btn) => {
+      const i = Number(btn.dataset.index);
+      const on = state.current.includes(i);
+      btn.classList.toggle('is-picked', on);
+      btn.setAttribute('aria-pressed', on);
+      btn.querySelector('.answer-letter').replaceChildren(on ? icon(ICON_CHECK) : 'ABCD'[i]);
+    });
+    $('#q-next').disabled = state.current.length === 0;
     updateDebug();
   }
 
-  function choose(answerIndex, btn) {
-    if (state.busy) return;
-    state.busy = true;
-
-    // Pink + check mark for a moment
-    btn.classList.add('is-picked');
-    btn.querySelector('.answer-letter').replaceChildren(icon(ICON_CHECK));
-    $('#q-answers').classList.add('is-locked');
-
-    state.picks.push(answerIndex);
-    updateDebug();
-
-    setTimeout(() => {
-      state.busy = false;
-      if (state.picks.length >= currentMode().questions.length) {
-        finish();
-      } else {
-        renderQuestion();
-        $('#q-text').focus({ preventScroll: true });
-      }
-    }, TAP_DELAY);
+  function goNext() {
+    if (!state.current.length) return;
+    state.picks.push([...state.current].sort((a, b) => a - b));
+    state.current = [];
+    if (state.picks.length >= currentMode().questions.length) {
+      finish();
+    } else {
+      renderQuestion();
+      $('#q-text').focus({ preventScroll: true });
+    }
   }
 
   function goBack() {
-    if (state.busy) return;
     if (state.picks.length === 0) {
+      state.current = [];
       show('mode');
       return;
     }
-    state.picks.pop(); // undo the previous answer's effects
+    // Undo the previous question's effects, but keep its answers highlighted
+    state.current = state.picks.pop();
     renderQuestion();
     $('#q-text').focus({ preventScroll: true });
   }
@@ -183,7 +214,9 @@
     if (!state.modes[modeKey] || !state.songs.length) return; // data not loaded yet
     state.mode = modeKey;
     state.picks = [];
+    state.current = [];
     state.winner = null;
+    state.pool = [];
     renderQuestion();
     show('question');
   }
@@ -293,6 +326,11 @@
   }
 
   // ---------- Debug panel (?debug=1) ----------
+  /** 1.5 stays 1.5, 2.0 becomes 2 */
+  const fmt = (n) => String(Math.round(n * 10) / 10);
+  const effectsText = (eff) =>
+    Object.entries(eff).map(([t, v]) => `${t} ${v > 0 ? '+' : ''}${fmt(v)}`).join(', ') || 'no change';
+
   let debugBody = null;
 
   /** Build the panel once: a fold-out box, open on desktop, folded on phones. */
@@ -325,11 +363,24 @@
     const rows = TRAITS.map((t) => {
       const bar = el('div', { className: 'debug-bar' }, el('span'));
       bar.firstChild.style.width = `${traits[t] * 10}%`;
-      return el('div', { className: 'debug-row' }, el('span', {}, t), bar, el('span', {}, traits[t]));
+      return el('div', { className: 'debug-row' }, el('span', {}, t), bar, el('span', {}, fmt(traits[t])));
     });
 
+    // One line per question: which answers were picked and the averaged effect
+    const questions = currentMode().questions;
+    const answerLine = (qIndex, picked, live) => {
+      const letters = picked.map((i) => 'ABCD'[i]).join('+') || '–';
+      const eff = picked.length ? effectsText(averageEffects(questions[qIndex], picked)) : 'nothing picked yet';
+      return el('li', { className: live ? 'is-live' : '' }, `Q${qIndex + 1} ${letters}: ${eff}`);
+    };
+    const onQuestion = !$('#screen-question').hidden;
+    const answerItems = state.picks.map((p, qi) => answerLine(qi, p, false));
+    if (onQuestion && state.picks.length < questions.length) {
+      answerItems.push(answerLine(state.picks.length, state.current, true));
+    }
+
     const items = ranking.map((r) => {
-      const li = el('li', {}, `${r.song.title} – ${r.song.artist}  d=${r.d}`);
+      const li = el('li', {}, `${r.song.title} – ${r.song.artist}  d=${fmt(r.d)}`);
       if (onResult && poolIds.has(r.song.id)) li.classList.add('is-pool');
       if (onResult && r.song.id === state.winner.id) li.classList.add('is-winner');
       return li;
@@ -338,6 +389,10 @@
     debugBody.replaceChildren(
       el('h4', {}, `Traits · ${state.picks.length} answered`),
       ...rows,
+      el('hr'),
+      el('h4', {}, 'Answers → averaged effect'),
+      el('ul', { className: 'debug-answers' }, ...answerItems),
+      el('p', { className: 'debug-note' }, 'Live line = current question, not counted until Next.'),
       el('hr'),
       el('h4', {}, 'Closest songs'),
       el('ol', {}, ...items),
@@ -364,6 +419,7 @@
       b.addEventListener('click', () => startMode(b.dataset.mode))
     );
     $('#q-back').addEventListener('click', goBack);
+    $('#q-next').addEventListener('click', goNext);
     $('#r-share').addEventListener('click', share);
     $('#r-again').addEventListener('click', () => { state.mode = null; state.picks = []; show('mode'); });
   }

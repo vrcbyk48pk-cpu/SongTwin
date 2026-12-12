@@ -5,10 +5,12 @@
  *
  * Run it from the project folder:  node scripts/check-balance.js
  * Options:  --players 20000   how many fake players per mode (default 10000)
+ *           --two 0.4         chance a player picks 2 answers instead of 1 (default 0.4)
  *           --seed 42         same seed = same results every run
  *
  * It plays the quiz with random answers, exactly like app.js scores it
- * (start at 5, add effects, clamp 0–10, Manhattan distance, random pick from top 3),
+ * (pick 1 or 2 answers, average their effects, start at 5, clamp 0–10,
+ *  Manhattan distance, random pick from top 3),
  * then reports:
  *   1. songs that never or almost never win
  *   2. songs that win way too often
@@ -38,6 +40,7 @@ function arg(name, fallback) {
 }
 const PLAYERS = arg('--players', 10000);
 const SEED = arg('--seed', 12345);
+const TWO_PICK_CHANCE = arg('--two', 0.4);
 
 // "never" = 0 wins, "almost never" = under 25% of a fair share, "too often" = over 3x a fair share
 const RARE_FACTOR = 0.25;
@@ -55,11 +58,25 @@ function makeRandom(seed) {
   };
 }
 
+/** Same as averageEffects() in app.js: 2 answers = the average of both. */
+function averageEffects(question, answerIndexes) {
+  const total = {};
+  for (const i of answerIndexes) {
+    for (const [t, v] of Object.entries(question.answers[i].effects || {})) total[t] = (total[t] || 0) + v;
+  }
+  for (const t of Object.keys(total)) total[t] /= answerIndexes.length;
+  return total;
+}
+
+/** A random player: picks 1 answer, or sometimes 2 different ones. */
 function playOnce(questions, random) {
   const traits = Object.fromEntries(TRAITS.map((t) => [t, START_VALUE]));
   for (const q of questions) {
-    const answer = q.answers[Math.floor(random() * q.answers.length)];
-    for (const [t, change] of Object.entries(answer.effects || {})) {
+    const n = q.answers.length;
+    const first = Math.floor(random() * n);
+    const picked = [first];
+    if (random() < TWO_PICK_CHANCE) picked.push((first + 1 + Math.floor(random() * (n - 1))) % n);
+    for (const [t, change] of Object.entries(averageEffects(q, picked))) {
       traits[t] = clamp(traits[t] + change);
     }
   }
@@ -118,7 +135,8 @@ function report(modeKey) {
   const { wins, finals } = simulate(modeKey);
   const stats = effectStats(modeKey);
 
-  console.log(`\n${'='.repeat(70)}\nMODE: ${modes[modeKey].name}  (${PLAYERS} random players, ${songs.length} songs)`);
+  console.log(`\n${'='.repeat(70)}\nMODE: ${modes[modeKey].name}  (${PLAYERS} random players, ${modes[modeKey].questions.length} questions, ${songs.length} songs)`);
+  console.log(`Players pick 2 answers ${Math.round(TWO_PICK_CHANCE * 100)}% of the time (effects averaged).`);
   console.log(`A fair share would be about ${fair.toFixed(1)} wins per song.\n`);
 
   // Songs that (almost) never win

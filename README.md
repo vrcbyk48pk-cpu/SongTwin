@@ -1,6 +1,6 @@
 # SongTwin
 
-A quiz for the group chat: answer 15 quick questions and get matched to your song twin.
+A quiz for the group chat: answer 10 quick questions and get matched to your song twin.
 Plain HTML, CSS and JavaScript. No framework, no build step. Hosted on GitHub Pages.
 
 ## Run it on your computer
@@ -32,7 +32,7 @@ trait scores and the 5 closest songs.
 | `index.html` | The page itself: all 4 screens (start, mode, question, result). |
 | `style.css` | All the colours, fonts and the "sticker" look. |
 | `app.js` | Switches screens, keeps score, finds your song twin, sharing, debug panel. |
-| `data/questions.json` | The two quiz modes, 15 questions each, with the trait effects of every answer. |
+| `data/questions.json` | The two quiz modes, 10 questions each, with the trait effects of every answer. |
 | `data/songs.json` | The song catalog with trait scores, tags and the "why it's you" text. |
 | `data/artists.json` | The list of artists the song catalog is built from. |
 | `scripts/fetch-songs.js` | Builds `songs.json` from the iTunes Search API (run once, by hand). |
@@ -41,7 +41,9 @@ trait scores and the 5 closest songs.
 ## How the scoring works
 
 1. You start with 5 out of 10 on each trait: energy, happiness, social, romance, drama.
-2. Every answer nudges a few traits up or down (between -3 and +3). Traits stay between 0 and 10.
+2. Every answer nudges a few traits up or down (between -3 and +3). On each question you
+   can pick 1 or 2 answers. With 2 answers, the app uses the **average** of their effects,
+   so picking two never counts double. Traits stay between 0 and 10.
 3. At the end, your traits are compared to every song. The "distance" is the sum of the
    differences per trait (this is called *Manhattan distance*). Smaller = more alike.
 4. You get a random pick from the 3 closest songs, so retakes stay fun.
