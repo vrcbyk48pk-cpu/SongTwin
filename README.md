@@ -33,9 +33,10 @@ trait scores and the 5 closest songs.
 | `style.css` | All the colours, fonts and the "sticker" look. |
 | `app.js` | Switches screens, keeps score, finds your song twin, sharing, debug panel. |
 | `data/questions.json` | The two quiz modes, 10 questions each, with the trait effects of every answer. |
-| `data/songs.json` | The song catalog with trait scores, tags and the "why it's you" text. |
-| `data/artists.json` | The list of artists the song catalog is built from. |
-| `scripts/fetch-songs.js` | Builds `songs.json` from the iTunes Search API (run once, by hand). |
+| `data/songs.json` | The song catalog (1,656 songs) with trait scores, tags, the "why it's you" text, genre and release year. The app reads this. |
+| `data/artists.json` | The 184 artists, each with a genre group. |
+| `data/songlist.json` | Which songs we want per artist, with their scores, tags and "why" text. Written by hand. |
+| `scripts/fetch-songs.js` | Looks up the songs from `songlist.json` on iTunes and adds them to `songs.json` (run by hand). |
 | `scripts/check-balance.js` | Simulates thousands of players to check the scoring is fair. |
 
 ## How the scoring works
@@ -49,25 +50,41 @@ trait scores and the 5 closest songs.
    differences per trait (this is called *Manhattan distance*). Smaller = more alike.
 4. You get a random pick from the 3 closest songs, so retakes stay fun.
 
+### Every song gets a fair chance
+
+Popularity, release date and genre play no role in the matching: a deep cut has exactly
+the same chance as a hit. To keep it that way, `check-balance.js` plays the quiz with tens
+of thousands of random players and prints, per mode, how often each **genre** and each
+**decade** wins compared to its share of the catalog (1.00 = exactly fair). Anything under
+0.6 or over 1.4 is flagged.
+
+After hand-scoring, the song scores were re-spread so they cover the same range as where
+players end up, and songs that were stuck in a crowded spot were moved a step or two toward
+a quieter one (at most 3 points per trait, the original songs at most 1). A song that was
+rated more energetic than another stays more energetic; only the scale changed.
+
 ## Add or change artists
 
-1. Edit `data/artists.json`. Spell each name exactly like Apple Music does
-   (the script only keeps songs where the artist name matches).
-2. Run the fetch script (needs [Node.js](https://nodejs.org) 18 or newer):
+1. Add the artist to `data/artists.json` with a genre group. Spell the name exactly like
+   Apple Music does. If they also released music under another name, list it:
+   `{ "name": "George Michael", "genre": "pop", "also": ["Wham!"] }`.
+2. Add their songs to `data/songlist.json`: a title, `traits` (energy, happiness, social,
+   nostalgia, drama, each 0–10), three `tags` and a `why` text. Describe the vibe in your
+   own words, never use lyrics. Only pick songs you know well enough to score honestly.
+3. Run the fetch script (needs [Node.js](https://nodejs.org) 18 or newer):
 
    ```bash
    node scripts/fetch-songs.js
    ```
 
-   It asks iTunes for each artist, waits 3.5 seconds between requests (Apple allows
-   about 20 per minute) and keeps the top 12 songs per artist. It skips duplicates,
-   live versions, remixes, karaoke, instrumentals and sped up / slowed versions.
-   Progress is saved after every artist in `scripts/.cache/`, so if it crashes, run it
-   again and it picks up where it stopped. Use `--fresh` to start from zero.
-3. Songs that were already in `songs.json` keep their scores. New songs get
-   `"traits": null`; the app skips those until they're scored.
-4. Give each new song `traits` (energy, happiness, social, nostalgia, drama, each 0–10),
-   three `tags` and a `why` text. Describe the vibe in your own words, never use lyrics.
+   Per artist it does **one** iTunes search (up to 200 results) and matches your titles.
+   A title that isn't in those results gets one extra search of its own. It waits 3.5
+   seconds between requests (Apple allows about 20 per minute), skips live versions,
+   remixes, karaoke and sped up / slowed versions, and saves the iTunes genre and release
+   year of every song. At the end it lists the titles it couldn't find. The answers from
+   iTunes are saved in `scripts/.cache/`, so a second run is fast. `PER_ARTIST` at the top
+   of the script sets the maximum songs per artist (30).
+4. Songs already in `songs.json` are never removed or changed; the script only adds.
 5. Run `node scripts/check-balance.js` to see if the new songs make the quiz lopsided.
 
 > Behind a company or cloud proxy, Node's `fetch` may need `NODE_USE_ENV_PROXY=1` in

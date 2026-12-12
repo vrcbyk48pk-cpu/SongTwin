@@ -50,6 +50,8 @@ const OFTEN_FACTOR = 3;
 // a genre or decade is flagged when its win share is over 1.4x or under 0.6x its catalog share
 const OVER_SHARE = 1.4;
 const UNDER_SHARE = 0.6;
+// groups with fewer songs than this are shown but not flagged: too few to judge
+const MIN_GROUP = 10;
 
 /** Tiny random number generator with a seed, so runs are repeatable. */
 function makeRandom(seed) {
@@ -120,10 +122,10 @@ function shareTable(title, wins, keyOf) {
     .sort((a, b) => b.ratio - a.ratio);
   console.log(`\n${title}  (catalog share → win share, ratio 1.00 = fair)`);
   for (const r of list) {
-    const flag = r.ratio > OVER_SHARE ? '  <-- wins too often' : r.ratio < UNDER_SHARE ? '  <-- wins too rarely' : '';
+    const flag = r.songs < MIN_GROUP ? '  (too few songs to judge)' : r.ratio > OVER_SHARE ? '  <-- wins too often' : r.ratio < UNDER_SHARE ? '  <-- wins too rarely' : '';
     console.log(`   ${pad(r.k, 18)}${lpad(r.songs, 5)} songs ${lpad(pct(r.songs, songs.length), 7)} → ${lpad(pct(r.wins, total), 7)}   ${r.ratio.toFixed(2)}${flag}`);
   }
-  return list.filter((r) => r.ratio > OVER_SHARE || r.ratio < UNDER_SHARE);
+  return list.filter((r) => r.songs >= MIN_GROUP && (r.ratio > OVER_SHARE || r.ratio < UNDER_SHARE));
 }
 
 const mean = (xs) => xs.reduce((a, b) => a + b, 0) / xs.length;
