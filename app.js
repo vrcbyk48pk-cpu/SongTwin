@@ -375,7 +375,7 @@
         loadJSON('data/songs.json'),
         loadJSON('data/questions.json'),
       ]);
-      state.songs = songs;
+      state.songs = songs.filter((s) => s.traits); // skip songs that aren't scored yet
       state.modes = modes;
       updateDebug();
     } catch (err) {

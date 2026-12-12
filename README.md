@@ -45,3 +45,27 @@ trait scores and the 5 closest songs.
 3. At the end, your traits are compared to every song. The "distance" is the sum of the
    differences per trait (this is called *Manhattan distance*). Smaller = more alike.
 4. You get a random pick from the 3 closest songs, so retakes stay fun.
+
+## Add or change artists
+
+1. Edit `data/artists.json`. Spell each name exactly like Apple Music does
+   (the script only keeps songs where the artist name matches).
+2. Run the fetch script (needs [Node.js](https://nodejs.org) 18 or newer):
+
+   ```bash
+   node scripts/fetch-songs.js
+   ```
+
+   It asks iTunes for each artist, waits 3.5 seconds between requests (Apple allows
+   about 20 per minute) and keeps the top 12 songs per artist. It skips duplicates,
+   live versions, remixes, karaoke, instrumentals and sped up / slowed versions.
+   Progress is saved after every artist in `scripts/.cache/`, so if it crashes, run it
+   again and it picks up where it stopped. Use `--fresh` to start from zero.
+3. Songs that were already in `songs.json` keep their scores. New songs get
+   `"traits": null`; the app skips those until they're scored.
+4. Give each new song `traits` (energy, happiness, social, romance, drama, each 0–10),
+   three `tags` and a `why` text. Describe the vibe in your own words, never use lyrics.
+5. Run `node scripts/check-balance.js` to see if the new songs make the quiz lopsided.
+
+> Behind a company or cloud proxy, Node's `fetch` may need `NODE_USE_ENV_PROXY=1` in
+> front of the command. On a normal home computer you don't need this.
