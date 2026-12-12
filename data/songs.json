@@ -10,15 +10,15 @@
       "energy": 5,
       "happiness": 5,
       "social": 3,
-      "romance": 5,
+      "nostalgia": 1,
       "drama": 6
     },
     "tags": [
+      "Brand new era",
       "Storytelling",
-      "Mid tempo",
-      "A bit dramatic"
+      "Fresh drop"
     ],
-    "why": "You're narrating your own life like it's the start of a new era. Something happened, and you're turning it into a story."
+    "why": "You're starting a new chapter and narrating it like a series finale. Fresh, shiny and very of-the-moment."
   },
   {
     "id": "1445882199",
@@ -31,15 +31,15 @@
       "energy": 10,
       "happiness": 10,
       "social": 10,
-      "romance": 0,
+      "nostalgia": 8,
       "drama": 2
     },
     "tags": [
       "Unbothered",
       "Dance break",
-      "Group mood"
+      "Throwback"
     ],
-    "why": "Someone said something about you and you genuinely could not care less. You're dancing down the hallway and it's contagious."
+    "why": "Someone said something and you could not care less. You're dancing down the hallway like it's 2014 again."
   },
   {
     "id": "1468058171",
@@ -52,15 +52,15 @@
       "energy": 9,
       "happiness": 6,
       "social": 9,
-      "romance": 7,
+      "nostalgia": 5,
       "drama": 8
     },
     "tags": [
-      "Summer crush",
       "Scream-along",
+      "Summer night",
       "Very dramatic"
     ],
-    "why": "A secret crush, a hot night and way too many feelings for one summer. You're one bridge away from yelling it in the car."
+    "why": "Last stop of the night, windows down, everyone yelling the bridge. Summer feels endless and slightly chaotic."
   },
   {
     "id": "1445882174",
@@ -73,15 +73,15 @@
       "energy": 7,
       "happiness": 7,
       "social": 6,
-      "romance": 7,
+      "nostalgia": 7,
       "drama": 7
     },
     "tags": [
       "Self-aware",
-      "Flirty chaos",
+      "Cheeky",
       "Main character"
     ],
-    "why": "You know exactly what people say about you, and you're playing along with a wink. Charming, a bit dangerous, fully in on the joke."
+    "why": "You know exactly what people say about you and you're playing along with a wink. Charming, a bit dangerous, fully in on the joke."
   },
   {
     "id": "1552791427",
@@ -94,15 +94,15 @@
       "energy": 7,
       "happiness": 9,
       "social": 7,
-      "romance": 10,
+      "nostalgia": 10,
       "drama": 5
     },
     "tags": [
-      "Fairytale love",
+      "Childhood anthem",
       "Sing-along",
       "Big chorus"
     ],
-    "why": "You still believe in the big romantic gesture. Somewhere in your head there's a balcony, a dramatic run and a very happy ending."
+    "why": "Instant flashback to singing this into a hairbrush. Every word is still in there, and so is the drama."
   },
   {
     "id": "1650841515",
@@ -115,7 +115,7 @@
       "energy": 5,
       "happiness": 3,
       "social": 5,
-      "romance": 1,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
@@ -136,7 +136,7 @@
       "energy": 6,
       "happiness": 9,
       "social": 7,
-      "romance": 1,
+      "nostalgia": 7,
       "drama": 4
     },
     "tags": [
@@ -144,7 +144,7 @@
       "Sunny",
       "Good vibes"
     ],
-    "why": "People are being weird online again and you're sipping something cold, unbothered. Let them be loud, you're busy having a nice day."
+    "why": "People are being weird online again and you're sipping something cold. Let them be loud, you're busy having a nice day."
   },
   {
     "id": "1445882363",
@@ -157,7 +157,7 @@
       "energy": 3,
       "happiness": 5,
       "social": 2,
-      "romance": 9,
+      "nostalgia": 7,
       "drama": 6
     },
     "tags": [
@@ -165,7 +165,7 @@
       "Slow burn",
       "Cinematic"
     ],
-    "why": "Romance with a sunset filter. You know it might not last, but you want it to look gorgeous while it does."
+    "why": "Everything looks like it's shot on film today. Slow, golden and a little wistful."
   },
   {
     "id": "1445882358",
@@ -178,15 +178,15 @@
       "energy": 7,
       "happiness": 2,
       "social": 6,
-      "romance": 0,
+      "nostalgia": 8,
       "drama": 10
     },
     "tags": [
       "Petty",
-      "Revenge era",
-      "Squad up"
+      "Squad up",
+      "Throwback"
     ],
-    "why": "Someone crossed you and you remember everything. You're not crying about it, you're assembling a squad."
+    "why": "Someone crossed your friend and you remember everything. You're not crying about it, you're assembling a squad."
   },
   {
     "id": "1440934252",
@@ -199,15 +199,15 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 10,
+      "nostalgia": 6,
       "drama": 9
     },
     "tags": [
-      "Obsessed",
       "Intense",
-      "Dark love"
+      "Dark pop",
+      "Big voice"
     ],
-    "why": "You're completely gone for someone and you don't care who knows it. Big, dramatic and a little bit dark."
+    "why": "You're all in on something and you don't care who knows it. Big, dramatic and a little dark."
   },
   {
     "id": "1445882179",
@@ -220,15 +220,15 @@
       "energy": 6,
       "happiness": 7,
       "social": 5,
-      "romance": 9,
+      "nostalgia": 7,
       "drama": 5
     },
     "tags": [
       "Night drive",
       "Effortless",
-      "On and off"
+      "Classic"
     ],
-    "why": "A late night drive with someone you keep going back to. It never goes out of style, and neither do you."
+    "why": "A late night drive with the windows down and the city lights on. It never goes out of style, and neither do you."
   },
   {
     "id": "1440934255",
@@ -241,7 +241,7 @@
       "energy": 7,
       "happiness": 3,
       "social": 5,
-      "romance": 0,
+      "nostalgia": 7,
       "drama": 10
     },
     "tags": [
@@ -262,13 +262,13 @@
       "energy": 7,
       "happiness": 6,
       "social": 6,
-      "romance": 5,
+      "nostalgia": 1,
       "drama": 5
     },
     "tags": [
       "Night cruise",
       "Smooth",
-      "Easy pace"
+      "Brand new"
     ],
     "why": "You're cruising through the night, taking it slow but looking good while you do it."
   },
@@ -283,15 +283,15 @@
       "energy": 7,
       "happiness": 7,
       "social": 9,
-      "romance": 2,
+      "nostalgia": 6,
       "drama": 6
     },
     "tags": [
-      "Girls' night",
-      "Self-respect",
-      "Group mood"
+      "Friend rules",
+      "Group mood",
+      "Throwback"
     ],
-    "why": "Your friends wrote you a list of rules and you are, mostly, sticking to it. Strong, a bit tipsy and backed by the whole squad."
+    "why": "Your friends wrote you a list of rules and you are, mostly, sticking to them. Strong, a bit chaotic and backed by the whole squad."
   },
   {
     "id": "1714502827",
@@ -304,15 +304,15 @@
       "energy": 9,
       "happiness": 9,
       "social": 7,
-      "romance": 6,
+      "nostalgia": 2,
       "drama": 4
     },
     "tags": [
       "Dance floor",
-      "Flirty",
-      "Hard to catch"
+      "Hard to catch",
+      "Fresh"
     ],
-    "why": "Everyone wants to get to know you, but you might vanish before midnight. Fun, flirty and impossible to pin down."
+    "why": "Everyone wants to talk to you, but you might vanish before midnight. Fun, fast and impossible to pin down."
   },
   {
     "id": "1228739603",
@@ -325,15 +325,15 @@
       "energy": 5,
       "happiness": 6,
       "social": 3,
-      "romance": 9,
+      "nostalgia": 6,
       "drama": 5
     },
     "tags": [
       "Hopeful",
-      "Romantic",
-      "Mid tempo"
+      "Mid tempo",
+      "Big voice"
     ],
-    "why": "You're quietly making a case for yourself to someone special. Hopeful, warm and a little lovesick."
+    "why": "You're quietly making a case for yourself and it's working. Hopeful, warm and a little bit epic."
   },
   {
     "id": "1538004007",
@@ -346,15 +346,15 @@
       "energy": 7,
       "happiness": 9,
       "social": 6,
-      "romance": 9,
+      "nostalgia": 5,
       "drama": 4
     },
     "tags": [
-      "Healed era",
       "Disco strings",
-      "Falling again"
+      "Fresh start",
+      "Groovy"
     ],
-    "why": "You thought you were done with love, and then it walked in anyway. A healed heart with a disco ball spinning above it."
+    "why": "New season, new you. A disco ball is spinning over your head and you're ready for whatever comes."
   },
   {
     "id": "1689238922",
@@ -367,7 +367,7 @@
       "energy": 9,
       "happiness": 9,
       "social": 9,
-      "romance": 4,
+      "nostalgia": 5,
       "drama": 4
     },
     "tags": [
@@ -388,13 +388,13 @@
       "energy": 10,
       "happiness": 9,
       "social": 9,
-      "romance": 6,
+      "nostalgia": 6,
       "drama": 5
     },
     "tags": [
       "Full speed",
       "Workout mood",
-      "Sweaty dance"
+      "Retro synths"
     ],
     "why": "You have way too much energy and you need to use all of it right now. This is cardio with eighties synths."
   },
@@ -409,13 +409,13 @@
       "energy": 7,
       "happiness": 7,
       "social": 6,
-      "romance": 7,
+      "nostalgia": 2,
       "drama": 5
     },
     "tags": [
       "High standards",
-      "Dating era",
-      "Confident"
+      "Confident",
+      "Fresh"
     ],
     "why": "You're done with people who still need training wheels. Your standards are high and you're dancing while you explain them."
   },
@@ -430,15 +430,15 @@
       "energy": 9,
       "happiness": 10,
       "social": 7,
-      "romance": 7,
+      "nostalgia": 5,
       "drama": 2
     },
     "tags": [
       "Dance floor",
       "On a high",
-      "Flirty"
+      "Retro shine"
     ],
-    "why": "You're glowing and everyone can tell. Light on your feet, a little flirty, and the night is only getting better."
+    "why": "You're glowing and everyone can tell. Light on your feet, a bit retro, and the night is only getting better."
   },
   {
     "id": "1538003635",
@@ -451,15 +451,15 @@
       "energy": 9,
       "happiness": 9,
       "social": 9,
-      "romance": 2,
+      "nostalgia": 5,
       "drama": 6
     },
     "tags": [
-      "Moved on",
+      "Moving on",
       "Strut",
       "Dance floor"
     ],
-    "why": "Your ex suddenly wants to talk and you're already out the door. Walking away never sounded this groovy."
+    "why": "You're already out the door and onto the next thing. Walking away never sounded this groovy."
   },
   {
     "id": "1228739602",
@@ -472,7 +472,7 @@
       "energy": 7,
       "happiness": 6,
       "social": 6,
-      "romance": 6,
+      "nostalgia": 6,
       "drama": 7
     },
     "tags": [
@@ -493,15 +493,15 @@
       "energy": 1,
       "happiness": 2,
       "social": 1,
-      "romance": 7,
+      "nostalgia": 6,
       "drama": 5
     },
     "tags": [
-      "Missing someone",
+      "Far from home",
       "Slow piano",
-      "Soft heart"
+      "Soft"
     ],
-    "why": "You're far away from someone you love and everything feels a bit too quiet. A lonely night with a warm, aching heart."
+    "why": "You're far from home and everything feels a bit too quiet. A warm, slow song for a long train ride back."
   },
   {
     "id": "1739659144",
@@ -514,15 +514,15 @@
       "energy": 2,
       "happiness": 2,
       "social": 2,
-      "romance": 9,
+      "nostalgia": 2,
       "drama": 7
     },
     "tags": [
-      "Guilty feelings",
       "Soft guitar",
-      "Bittersweet"
+      "Bittersweet",
+      "Quiet"
     ],
-    "why": "You're happy with someone, but there's a quiet guilt about how it started. Soft guitar, heavy thoughts."
+    "why": "Soft guitar and a lot on your mind. You're taking a slow walk through your own thoughts."
   },
   {
     "id": "1739659142",
@@ -535,15 +535,15 @@
       "energy": 6,
       "happiness": 10,
       "social": 6,
-      "romance": 10,
+      "nostalgia": 3,
       "drama": 2
     },
     "tags": [
-      "Forever love",
       "Warm",
-      "Sing-along"
+      "Sing-along",
+      "Best friends"
     ],
-    "why": "You found your person and you're not letting go, ever. Sunny, cozy and a tiny bit dramatic about forever."
+    "why": "You found your people and you're not letting go, ever. Sunny, cozy and a tiny bit dramatic about forever."
   },
   {
     "id": "1450695739",
@@ -556,7 +556,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 1,
+      "nostalgia": 7,
       "drama": 9
     },
     "tags": [
@@ -564,7 +564,7 @@
       "Weird and cool",
       "Bass drop"
     ],
-    "why": "You're the one people underestimate, and you love that. Smirking in the corner, about to flip the whole room."
+    "why": "You're the one people underestimate, and you secretly enjoy it. Smirking in the corner, about to flip the whole room."
   },
   {
     "id": "1369380479",
@@ -577,15 +577,15 @@
       "energy": 1,
       "happiness": 0,
       "social": 1,
-      "romance": 4,
+      "nostalgia": 7,
       "drama": 9
     },
     "tags": [
-      "Heavy mood",
       "Haunting",
-      "Alone time"
+      "Slow",
+      "Heavy mood"
     ],
-    "why": "It's one of those nights where everything feels too heavy. Quiet, beautiful and a little lost."
+    "why": "It's one of those grey evenings where everything feels big. Quiet, beautiful and a little lost."
   },
   {
     "id": "1440899467",
@@ -598,15 +598,15 @@
       "energy": 1,
       "happiness": 3,
       "social": 1,
-      "romance": 10,
+      "nostalgia": 8,
       "drama": 4
     },
     "tags": [
       "Dreamy",
-      "Crush",
-      "Floaty"
+      "Floaty",
+      "Early Billie"
     ],
-    "why": "You're completely mesmerised by someone and you can't look away. Soft, floaty and very in your feelings."
+    "why": "Instant flashback to your first headphones phase. Soft, floaty and very in your feelings."
   },
   {
     "id": "1696819855",
@@ -619,7 +619,7 @@
       "energy": 0,
       "happiness": 1,
       "social": 0,
-      "romance": 1,
+      "nostalgia": 4,
       "drama": 5
     },
     "tags": [
@@ -627,7 +627,7 @@
       "Quiet",
       "Reflective"
     ],
-    "why": "You're questioning who you're supposed to be. Gentle, honest and a little fragile."
+    "why": "You're wondering what you're supposed to be doing with your life. Gentle, honest and a little fragile."
   },
   {
     "id": "1487502476",
@@ -640,7 +640,7 @@
       "energy": 2,
       "happiness": 2,
       "social": 2,
-      "romance": 2,
+      "nostalgia": 5,
       "drama": 6
     },
     "tags": [
@@ -648,7 +648,7 @@
       "Comforting",
       "Dark dreams"
     ],
-    "why": "Things look fine from the outside, but your head is busy. Luckily someone has your back, always."
+    "why": "Things look fine from the outside, but your head is busy. Luckily your people have your back, always."
   },
   {
     "id": "1498647654",
@@ -661,15 +661,15 @@
       "energy": 2,
       "happiness": 1,
       "social": 1,
-      "romance": 6,
+      "nostalgia": 5,
       "drama": 10
     },
     "tags": [
       "Cinematic",
-      "Betrayal",
+      "Spy film",
       "Epic"
     ],
-    "why": "You're the star of a spy film and someone just broke your trust. Slow, epic and seriously dramatic."
+    "why": "You're the star of a spy film and the plot just twisted. Slow, epic and seriously dramatic."
   },
   {
     "id": "1450695895",
@@ -682,15 +682,15 @@
       "energy": 0,
       "happiness": 1,
       "social": 0,
-      "romance": 10,
+      "nostalgia": 4,
       "drama": 6
     },
     "tags": [
       "Whisper quiet",
-      "Scary feelings",
-      "Alone"
+      "Big feelings",
+      "Alone time"
     ],
-    "why": "You just realised how deep you're in, and it's terrifying. Whispered, raw and very close to your heart."
+    "why": "Whispered, raw and very close to your chest. A song for headphones and a dark train window."
   },
   {
     "id": "1739659141",
@@ -703,7 +703,7 @@
       "energy": 5,
       "happiness": 3,
       "social": 2,
-      "romance": 7,
+      "nostalgia": 2,
       "drama": 7
     },
     "tags": [
@@ -711,7 +711,7 @@
       "Slow build",
       "Moody"
     ],
-    "why": "You're drifting through a strange, dreamy night, trying to remember someone. It builds slowly until it pulls you under."
+    "why": "You're drifting through a strange, dreamy night, trying to remember something. It builds slowly until it pulls you under."
   },
   {
     "id": "1440899447",
@@ -724,7 +724,7 @@
       "energy": 5,
       "happiness": 3,
       "social": 2,
-      "romance": 0,
+      "nostalgia": 7,
       "drama": 9
     },
     "tags": [
@@ -745,15 +745,15 @@
       "energy": 0,
       "happiness": 1,
       "social": 0,
-      "romance": 7,
+      "nostalgia": 6,
       "drama": 6
     },
     "tags": [
-      "Quiet goodbye",
+      "Leaving early",
       "Alone time",
       "Heavy"
     ],
-    "why": "Everyone else is still out, but you're going home alone to think. Calm on the surface, heavy underneath."
+    "why": "Everyone else is still out, but you're going home to think. Calm on the surface, a lot going on underneath."
   },
   {
     "id": "1750307079",
@@ -766,7 +766,7 @@
       "energy": 7,
       "happiness": 9,
       "social": 7,
-      "romance": 5,
+      "nostalgia": 2,
       "drama": 7
     },
     "tags": [
@@ -774,7 +774,7 @@
       "Cheeky",
       "Bubbly"
     ],
-    "why": "Your ex's new person is going to think about you a lot. Sweet smile, sharp tongue, zero regrets."
+    "why": "Sweet smile, sharp tongue, zero regrets. You're the main character and you know it."
   },
   {
     "id": "1819861157",
@@ -787,15 +787,15 @@
       "energy": 7,
       "happiness": 7,
       "social": 6,
-      "romance": 7,
+      "nostalgia": 1,
       "drama": 6
     },
     "tags": [
       "Cheeky",
       "Over the top",
-      "Flirty"
+      "Fresh drop"
     ],
-    "why": "Flirty, a bit over the top and fully aware of the effect you have on people."
+    "why": "A bit over the top and fully aware of the effect you have on people. Brand new and already iconic."
   },
   {
     "id": "1819861170",
@@ -808,15 +808,15 @@
       "energy": 7,
       "happiness": 9,
       "social": 6,
-      "romance": 7,
+      "nostalgia": 1,
       "drama": 4
     },
     "tags": [
-      "Flirty",
       "Playful",
-      "Disco pop"
+      "Disco pop",
+      "Fresh drop"
     ],
-    "why": "You're inviting someone over and making it sound like the most innocent thing in the world. It isn't."
+    "why": "You're giving the grand tour of your life and making it sound very innocent. It isn't."
   },
   {
     "id": "1862550868",
@@ -829,15 +829,15 @@
       "energy": 3,
       "happiness": 5,
       "social": 3,
-      "romance": 7,
+      "nostalgia": 1,
       "drama": 5
     },
     "tags": [
       "Bittersweet",
       "Soft",
-      "Love is confusing"
+      "Laughing it off"
     ],
-    "why": "Love is confusing you in all the usual ways. You're laughing about it so you don't have to cry."
+    "why": "Life is confusing you in all the usual ways. You're laughing about it so you don't have to overthink it."
   },
   {
     "id": "1750307088",
@@ -850,15 +850,15 @@
       "energy": 6,
       "happiness": 9,
       "social": 6,
-      "romance": 9,
+      "nostalgia": 2,
       "drama": 4
     },
     "tags": [
-      "Flirty",
       "Smooth",
-      "Obvious chemistry"
+      "Cheeky",
+      "Confident"
     ],
-    "why": "There's chemistry and absolutely everyone can see it. Smooth, a bit cheeky and very sure of yourself."
+    "why": "Smooth, a bit cheeky and very sure of yourself. Everyone in the room can feel it."
   },
   {
     "id": "1819861167",
@@ -871,15 +871,15 @@
       "energy": 7,
       "happiness": 10,
       "social": 7,
-      "romance": 7,
+      "nostalgia": 1,
       "drama": 4
     },
     "tags": [
       "Glow-up",
-      "Flirty",
-      "Funny"
+      "Funny",
+      "Flustered"
     ],
-    "why": "Someone from your past just glowed up and you are shocked. Funny, flirty and a little flustered."
+    "why": "Someone from your old class just glowed up and you're shocked. Funny and a little flustered."
   },
   {
     "id": "1438671365",
@@ -892,7 +892,7 @@
       "energy": 7,
       "happiness": 9,
       "social": 7,
-      "romance": 2,
+      "nostalgia": 6,
       "drama": 6
     },
     "tags": [
@@ -913,15 +913,15 @@
       "energy": 7,
       "happiness": 10,
       "social": 7,
-      "romance": 7,
+      "nostalgia": 3,
       "drama": 4
     },
     "tags": [
       "Silly",
-      "Flirty",
-      "Unfiltered"
+      "Unfiltered",
+      "Bubbly"
     ],
-    "why": "You're so into someone that your brain just stops working. Words come out wrong and it's adorable."
+    "why": "Your brain just stopped working and the words come out wrong. Silly, bubbly and honestly adorable."
   },
   {
     "id": "1550026144",
@@ -934,7 +934,7 @@
       "energy": 5,
       "happiness": 3,
       "social": 3,
-      "romance": 4,
+      "nostalgia": 4,
       "drama": 9
     },
     "tags": [
@@ -955,7 +955,7 @@
       "energy": 7,
       "happiness": 6,
       "social": 6,
-      "romance": 1,
+      "nostalgia": 7,
       "drama": 5
     },
     "tags": [
@@ -976,15 +976,15 @@
       "energy": 5,
       "happiness": 5,
       "social": 5,
-      "romance": 7,
+      "nostalgia": 7,
       "drama": 6
     },
     "tags": [
       "Mixed signals",
       "Confused",
-      "Crush"
+      "Upbeat"
     ],
-    "why": "They keep sending signals that make no sense, and you just want an answer. Upbeat, but quietly frustrated."
+    "why": "The signals make no sense and you just want a straight answer. Upbeat, but quietly frustrated."
   },
   {
     "id": "1750307379",
@@ -997,7 +997,7 @@
       "energy": 5,
       "happiness": 6,
       "social": 3,
-      "romance": 6,
+      "nostalgia": 2,
       "drama": 5
     },
     "tags": [
@@ -1005,7 +1005,7 @@
       "Gracious",
       "Bittersweet"
     ],
-    "why": "It's over and you're wishing them well, sort of. Smiling on the outside, slightly salty inside."
+    "why": "It's over and you're wishing everyone well, sort of. Smiling on the outside, slightly salty inside."
   },
   {
     "id": "1889992115",
@@ -1018,15 +1018,15 @@
       "energy": 3,
       "happiness": 3,
       "social": 3,
-      "romance": 7,
+      "nostalgia": 0,
       "drama": 7
     },
     "tags": [
       "Overthinking",
-      "Bittersweet",
-      "Guitar"
+      "Guitar",
+      "Fresh drop"
     ],
-    "why": "You can't stop thinking about someone and it's getting ridiculous. Annoyed at yourself, still in your feelings."
+    "why": "You can't stop thinking about something and it's getting ridiculous. Annoyed at yourself, still in your feelings."
   },
   {
     "id": "1889992113",
@@ -1039,13 +1039,13 @@
       "energy": 7,
       "happiness": 5,
       "social": 5,
-      "romance": 6,
+      "nostalgia": 0,
       "drama": 9
     },
     "tags": [
       "Big feelings",
       "Loud",
-      "Dramatic"
+      "Fresh drop"
     ],
     "why": "Your feelings are huge and you're not hiding them. Loud, bold and a little unhinged."
   },
@@ -1060,15 +1060,15 @@
       "energy": 1,
       "happiness": 0,
       "social": 1,
-      "romance": 9,
+      "nostalgia": 5,
       "drama": 9
     },
     "tags": [
-      "Betrayed",
       "Slow",
-      "Heartbreak"
+      "Hurt",
+      "Piecing it together"
     ],
-    "why": "They moved on suspiciously fast and you noticed. Quiet, hurt and still putting the pieces together."
+    "why": "Someone you trusted switched sides suspiciously fast. Quiet, a bit hurt and still putting the pieces together."
   },
   {
     "id": "1889992116",
@@ -1081,15 +1081,15 @@
       "energy": 5,
       "happiness": 7,
       "social": 3,
-      "romance": 9,
+      "nostalgia": 0,
       "drama": 4
     },
     "tags": [
       "Sweet",
-      "Crush",
-      "Soft"
+      "Soft",
+      "Buzzing"
     ],
-    "why": "Sweet, a little sticky and completely smitten. You're buzzing around one person."
+    "why": "Sweet, a little sticky and buzzing with good energy. Brand new and very soft."
   },
   {
     "id": "6822390426",
@@ -1102,13 +1102,13 @@
       "energy": 6,
       "happiness": 5,
       "social": 6,
-      "romance": 6,
+      "nostalgia": 0,
       "drama": 7
     },
     "tags": [
-      "Duet",
       "Theatrical",
-      "Big chorus"
+      "Big chorus",
+      "Two voices"
     ],
     "why": "Two big personalities, one dramatic chorus. You're holding people to high standards and they keep missing them."
   },
@@ -1123,15 +1123,15 @@
       "energy": 6,
       "happiness": 2,
       "social": 3,
-      "romance": 2,
+      "nostalgia": 5,
       "drama": 9
     },
     "tags": [
       "Scrolling",
-      "Insecure",
+      "Restless",
       "Fuzzy guitars"
     ],
-    "why": "You're scrolling and comparing yourself to everyone. Restless, annoyed and very relatable."
+    "why": "You're scrolling and comparing yourself to everyone online. Restless, annoyed and very relatable."
   },
   {
     "id": "1889992127",
@@ -1144,7 +1144,7 @@
       "energy": 2,
       "happiness": 2,
       "social": 2,
-      "romance": 6,
+      "nostalgia": 0,
       "drama": 6
     },
     "tags": [
@@ -1152,7 +1152,7 @@
       "Wanting more",
       "Bittersweet"
     ],
-    "why": "You're getting less than you deserve and you're starting to notice. Quiet, a little sad, slowly waking up."
+    "why": "You're starting to notice you deserve more. Quiet, a little moody, slowly waking up."
   },
   {
     "id": "1560735555",
@@ -1165,15 +1165,15 @@
       "energy": 0,
       "happiness": 0,
       "social": 1,
-      "romance": 9,
+      "nostalgia": 5,
       "drama": 7
     },
     "tags": [
       "Acoustic",
-      "Not enough",
-      "Soft heart"
+      "Soft",
+      "Long sigh"
     ],
-    "why": "You did everything to be what someone wanted, and it still wasn't it. Just you, a guitar and a long sigh."
+    "why": "You did everything you could and it still wasn't it. Just you, a guitar and a long sigh."
   },
   {
     "id": "1485659134",
@@ -1186,15 +1186,15 @@
       "energy": 2,
       "happiness": 2,
       "social": 2,
-      "romance": 10,
+      "nostalgia": 8,
       "drama": 6
     },
     "tags": [
-      "Longing",
       "Ballad",
+      "Teen series",
       "Hopeful"
     ],
-    "why": "You just want someone who actually wants you back. Simple, honest and a little heartbroken."
+    "why": "Instant flashback to Disney+ binges. Simple, honest and a little bit dramatic."
   },
   {
     "id": "1714727613",
@@ -1207,7 +1207,7 @@
       "energy": 3,
       "happiness": 2,
       "social": 2,
-      "romance": 4,
+      "nostalgia": 3,
       "drama": 9
     },
     "tags": [
@@ -1228,7 +1228,7 @@
       "energy": 7,
       "happiness": 3,
       "social": 3,
-      "romance": 2,
+      "nostalgia": 0,
       "drama": 9
     },
     "tags": [
@@ -1249,15 +1249,15 @@
       "energy": 10,
       "happiness": 3,
       "social": 7,
-      "romance": 6,
+      "nostalgia": 6,
       "drama": 10
     },
     "tags": [
-      "Angry",
       "Shout-along",
-      "Pop punk"
+      "Pop punk",
+      "Angry fun"
     ],
-    "why": "Your ex is apparently doing great and you are absolutely screaming about it. Pure pop-punk rage, best with friends."
+    "why": "You're absolutely screaming about it with your friends. Pure pop-punk rage, best in a car full of people."
   },
   {
     "id": "1226034393",
@@ -1270,7 +1270,7 @@
       "energy": 2,
       "happiness": 2,
       "social": 2,
-      "romance": 4,
+      "nostalgia": 7,
       "drama": 9
     },
     "tags": [
@@ -1291,15 +1291,15 @@
       "energy": 7,
       "happiness": 9,
       "social": 7,
-      "romance": 6,
+      "nostalgia": 0,
       "drama": 4
     },
     "tags": [
       "Road trip",
       "Catchy",
-      "Flirty"
+      "Fresh drop"
     ],
-    "why": "Sunny, catchy and a little flirty. You're in a windows-down road trip mood."
+    "why": "Sunny, catchy and brand new. You're in a windows-down road trip mood."
   },
   {
     "id": "1485802967",
@@ -1312,13 +1312,13 @@
       "energy": 7,
       "happiness": 10,
       "social": 9,
-      "romance": 7,
+      "nostalgia": 5,
       "drama": 1
     },
     "tags": [
       "Summer",
-      "Sweet",
-      "Feel good"
+      "Feel good",
+      "Festival memory"
     ],
     "why": "It's summer, it's warm and you're in a very good mood. Sticky fingers, sunglasses, zero worries."
   },
@@ -1333,7 +1333,7 @@
       "energy": 6,
       "happiness": 9,
       "social": 5,
-      "romance": 7,
+      "nostalgia": 0,
       "drama": 2
     },
     "tags": [
@@ -1354,13 +1354,13 @@
       "energy": 6,
       "happiness": 5,
       "social": 5,
-      "romance": 4,
+      "nostalgia": 7,
       "drama": 4
     },
     "tags": [
-      "Bittersweet",
+      "Remember when",
       "Easy groove",
-      "Nostalgic"
+      "Bittersweet"
     ],
     "why": "Things are fine, mostly. You're dancing in the kitchen but also missing how things used to be."
   },
@@ -1375,15 +1375,15 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 6,
+      "nostalgia": 0,
       "drama": 5
     },
     "tags": [
-      "Dreamy",
+      "New angle",
       "Groovy",
-      "New angle"
+      "Fresh drop"
     ],
-    "why": "You're seeing your life from a new angle and it feels exciting."
+    "why": "You're seeing your life from a new angle and it feels exciting. Fresh and a little mysterious."
   },
   {
     "id": "1485802970",
@@ -1396,15 +1396,15 @@
       "energy": 6,
       "happiness": 9,
       "social": 6,
-      "romance": 10,
+      "nostalgia": 4,
       "drama": 2
     },
     "tags": [
-      "Smitten",
       "Warm",
-      "Groovy"
+      "Groovy",
+      "Glowing"
     ],
-    "why": "You'd do anything for someone and you don't mind if they know. Warm, glowy and very in love."
+    "why": "Warm, glowy and in a great mood. You'd do anything for your people and they know it."
   },
   {
     "id": "1485802966",
@@ -1417,15 +1417,15 @@
       "energy": 7,
       "happiness": 10,
       "social": 6,
-      "romance": 9,
+      "nostalgia": 4,
       "drama": 2
     },
     "tags": [
       "Sunshine",
       "Road trip",
-      "Falling fast"
+      "Breezy"
     ],
-    "why": "Sunlight through the windscreen and a crush that's getting serious. Bright, breezy and a little scared to fall."
+    "why": "Sunlight through the windscreen and the whole day ahead of you. Bright, breezy and a bit giddy."
   },
   {
     "id": "1485802975",
@@ -1438,13 +1438,13 @@
       "energy": 0,
       "happiness": 1,
       "social": 0,
-      "romance": 6,
+      "nostalgia": 4,
       "drama": 7
     },
     "tags": [
       "Piano",
       "Self-reflection",
-      "Heavy heart"
+      "Fragile"
     ],
     "why": "Just you and a piano, admitting you messed up. Quiet, honest and a bit fragile."
   },
@@ -1459,15 +1459,15 @@
       "energy": 6,
       "happiness": 10,
       "social": 6,
-      "romance": 10,
+      "nostalgia": 3,
       "drama": 1
     },
     "tags": [
       "Cozy",
       "Late night",
-      "Sweet"
+      "Talking for hours"
     ],
-    "why": "Talking until the sun comes up with someone you really like. Easy, warm and very sweet."
+    "why": "Talking until the sun comes up and nobody wants to go home. Easy, warm and very sweet."
   },
   {
     "id": "1615585098",
@@ -1480,7 +1480,7 @@
       "energy": 6,
       "happiness": 9,
       "social": 6,
-      "romance": 7,
+      "nostalgia": 3,
       "drama": 2
     },
     "tags": [
@@ -1488,7 +1488,7 @@
       "Dreamy",
       "Feel good"
     ],
-    "why": "You're floating through the day thinking about someone. Bouncy, sunny and head in the clouds."
+    "why": "You're floating through the day with your head in the clouds. Bouncy, sunny and a bit distracted."
   },
   {
     "id": "1226034810",
@@ -1501,7 +1501,7 @@
       "energy": 10,
       "happiness": 7,
       "social": 9,
-      "romance": 4,
+      "nostalgia": 6,
       "drama": 9
     },
     "tags": [
@@ -1522,15 +1522,15 @@
       "energy": 7,
       "happiness": 9,
       "social": 9,
-      "romance": 6,
+      "nostalgia": 8,
       "drama": 2
     },
     "tags": [
       "Summer night",
       "Smooth",
-      "Dance"
+      "Throwback"
     ],
-    "why": "You're holding on for one more song before you leave. Warm night, smooth groove, everyone swaying."
+    "why": "Instant flashback to that summer everyone played this on repeat. Warm night, smooth groove, everyone swaying."
   },
   {
     "id": "1440873033",
@@ -1543,15 +1543,15 @@
       "energy": 5,
       "happiness": 7,
       "social": 6,
-      "romance": 10,
+      "nostalgia": 8,
       "drama": 2
     },
     "tags": [
+      "Night drive",
       "Smooth",
-      "Romantic",
-      "Late night"
+      "Throwback"
     ],
-    "why": "Smooth, soft and focused on one person. A late night drive home with your hand on theirs."
+    "why": "Smooth, soft and heading home after a long night. City lights, quiet car, good playlist."
   },
   {
     "id": "1440843974",
@@ -1564,15 +1564,15 @@
       "energy": 5,
       "happiness": 5,
       "social": 6,
-      "romance": 6,
+      "nostalgia": 9,
       "drama": 6
     },
     "tags": [
-      "Missing them",
       "Meme energy",
-      "Slow groove"
+      "Slow groove",
+      "Throwback"
     ],
-    "why": "You're wondering what your ex is up to these days. A bit nosy, a bit sad, still doing a little dance."
+    "why": "You're wondering what everyone from high school is up to now. A bit nosy, a bit nostalgic, still doing a little dance."
   },
   {
     "id": "1440892397",
@@ -1585,7 +1585,7 @@
       "energy": 5,
       "happiness": 7,
       "social": 6,
-      "romance": 5,
+      "nostalgia": 6,
       "drama": 4
     },
     "tags": [
@@ -1593,7 +1593,7 @@
       "Hazy",
       "Summer"
     ],
-    "why": "Hazy, relaxed and a little dreamy. You're taking it easy and saving your feelings for later."
+    "why": "Hazy, relaxed and a little dreamy. You're taking it easy and saving your thoughts for later."
   },
   {
     "id": "1630230657",
@@ -1606,7 +1606,7 @@
       "energy": 9,
       "happiness": 7,
       "social": 7,
-      "romance": 4,
+      "nostalgia": 3,
       "drama": 4
     },
     "tags": [
@@ -1627,15 +1627,15 @@
       "energy": 3,
       "happiness": 2,
       "social": 2,
-      "romance": 7,
+      "nostalgia": 6,
       "drama": 7
     },
     "tags": [
-      "Heartbreak",
       "Smooth",
-      "Pretending"
+      "Pretending",
+      "Retro sample"
     ],
-    "why": "You're telling everyone you're over it. Smooth on the outside, totally not over it."
+    "why": "You're telling everyone you're fine. Smooth on the outside, a lot going on inside."
   },
   {
     "id": "1444620510",
@@ -1648,7 +1648,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 6,
+      "nostalgia": 6,
       "drama": 4
     },
     "tags": [
@@ -1656,7 +1656,7 @@
       "Late night",
       "Easy groove"
     ],
-    "why": "You're watching for signs from someone and reading way too much into everything."
+    "why": "You're watching for signs and reading way too much into everything."
   },
   {
     "id": "1418213392",
@@ -1669,15 +1669,15 @@
       "energy": 5,
       "happiness": 7,
       "social": 5,
-      "romance": 7,
+      "nostalgia": 6,
       "drama": 2
     },
     "tags": [
       "Smooth",
-      "Admiring",
-      "Laid-back"
+      "Laid-back",
+      "Admiring"
     ],
-    "why": "You're admiring someone from across the room. Totally cool, totally obvious."
+    "why": "You're watching the room from the corner. Totally cool, totally relaxed."
   },
   {
     "id": "1440892261",
@@ -1690,7 +1690,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 4,
+      "nostalgia": 6,
       "drama": 5
     },
     "tags": [
@@ -1711,15 +1711,15 @@
       "energy": 7,
       "happiness": 7,
       "social": 6,
-      "romance": 7,
+      "nostalgia": 3,
       "drama": 4
     },
     "tags": [
       "House",
       "Impulsive",
-      "Romantic"
+      "Travel mood"
     ],
-    "why": "You'd hop on a plane tonight for the right person. Smooth, groovy and a bit impulsive."
+    "why": "You'd book a last-minute flight tonight if someone dared you. Smooth, groovy and a bit impulsive."
   },
   {
     "id": "1630230060",
@@ -1732,7 +1732,7 @@
       "energy": 7,
       "happiness": 3,
       "social": 5,
-      "romance": 7,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
@@ -1740,7 +1740,7 @@
       "Mixed feelings",
       "Moody"
     ],
-    "why": "You're dancing it off, but something keeps pulling you back to one person."
+    "why": "You're dancing it off, but your head keeps wandering somewhere else."
   },
   {
     "id": "1418213381",
@@ -1753,15 +1753,15 @@
       "energy": 6,
       "happiness": 3,
       "social": 5,
-      "romance": 6,
+      "nostalgia": 6,
       "drama": 6
     },
     "tags": [
-      "Summer fling",
+      "Summer",
       "Bittersweet",
       "Mind games"
     ],
-    "why": "A summer romance full of mind games, and you're not even sure who's winning."
+    "why": "A summer full of mind games, and you're not even sure who's winning."
   },
   {
     "id": "1781270323",
@@ -1774,15 +1774,15 @@
       "energy": 5,
       "happiness": 9,
       "social": 5,
-      "romance": 10,
+      "nostalgia": 1,
       "drama": 2
     },
     "tags": [
       "Dreamy",
-      "Romantic",
-      "Smooth"
+      "Smooth",
+      "Soft"
     ],
-    "why": "Soft, warm and genuinely sweet. You'd change the world for someone and mean it."
+    "why": "Soft, warm and genuinely sweet. You'd change the world for your people and mean it."
   },
   {
     "id": "1440844982",
@@ -1795,7 +1795,7 @@
       "energy": 3,
       "happiness": 6,
       "social": 3,
-      "romance": 4,
+      "nostalgia": 5,
       "drama": 4
     },
     "tags": [
@@ -1816,7 +1816,7 @@
       "energy": 6,
       "happiness": 7,
       "social": 6,
-      "romance": 7,
+      "nostalgia": 6,
       "drama": 6
     },
     "tags": [
@@ -1824,7 +1824,7 @@
       "Hopeful",
       "Cinematic"
     ],
-    "why": "You're aiming high and taking someone with you. Big, starry and a little heroic."
+    "why": "You're aiming high and taking your whole crew with you. Big, starry and a little heroic."
   },
   {
     "id": "1440873683",
@@ -1837,7 +1837,7 @@
       "energy": 6,
       "happiness": 7,
       "social": 5,
-      "romance": 2,
+      "nostalgia": 7,
       "drama": 6
     },
     "tags": [
@@ -1858,15 +1858,15 @@
       "energy": 3,
       "happiness": 9,
       "social": 3,
-      "romance": 10,
+      "nostalgia": 6,
       "drama": 1
     },
     "tags": [
-      "Loyal love",
       "Smooth",
-      "Sweet"
+      "Gentle",
+      "Keep it real"
     ],
-    "why": "You just want someone real. Gentle, smooth and genuinely romantic."
+    "why": "You just want people who are real. Gentle, smooth and honest."
   },
   {
     "id": "1781353929",
@@ -1879,7 +1879,7 @@
       "energy": 10,
       "happiness": 7,
       "social": 10,
-      "romance": 0,
+      "nostalgia": 2,
       "drama": 10
     },
     "tags": [
@@ -1900,15 +1900,15 @@
       "energy": 9,
       "happiness": 6,
       "social": 6,
-      "romance": 0,
+      "nostalgia": 6,
       "drama": 7
     },
     "tags": [
       "Confident",
-      "No love songs",
-      "Hard hitting"
+      "Hard hitting",
+      "Main event"
     ],
-    "why": "You walked in and the room noticed. No time for romance today, you're too busy being the main event."
+    "why": "You walked in and the room noticed. You're too busy being the main event today."
   },
   {
     "id": "1440871882",
@@ -1921,7 +1921,7 @@
       "energy": 7,
       "happiness": 7,
       "social": 7,
-      "romance": 0,
+      "nostalgia": 6,
       "drama": 7
     },
     "tags": [
@@ -1942,7 +1942,7 @@
       "energy": 7,
       "happiness": 9,
       "social": 10,
-      "romance": 0,
+      "nostalgia": 7,
       "drama": 6
     },
     "tags": [
@@ -1963,7 +1963,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 6,
-      "romance": 6,
+      "nostalgia": 6,
       "drama": 5
     },
     "tags": [
@@ -1984,7 +1984,7 @@
       "energy": 10,
       "happiness": 7,
       "social": 9,
-      "romance": 0,
+      "nostalgia": 1,
       "drama": 9
     },
     "tags": [
@@ -2005,7 +2005,7 @@
       "energy": 1,
       "happiness": 3,
       "social": 1,
-      "romance": 2,
+      "nostalgia": 6,
       "drama": 5
     },
     "tags": [
@@ -2026,7 +2026,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 6,
-      "romance": 2,
+      "nostalgia": 7,
       "drama": 6
     },
     "tags": [
@@ -2047,7 +2047,7 @@
       "energy": 6,
       "happiness": 7,
       "social": 6,
-      "romance": 2,
+      "nostalgia": 7,
       "drama": 5
     },
     "tags": [
@@ -2068,15 +2068,15 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 7,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
       "Dreamy",
       "Moody",
-      "Romantic"
+      "Late night"
     ],
-    "why": "A moody, dreamy late night with someone who keeps you guessing."
+    "why": "A moody, dreamy late night that keeps you guessing."
   },
   {
     "id": "1699712657",
@@ -2089,7 +2089,7 @@
       "energy": 2,
       "happiness": 5,
       "social": 2,
-      "romance": 2,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
@@ -2110,15 +2110,15 @@
       "energy": 7,
       "happiness": 5,
       "social": 7,
-      "romance": 6,
+      "nostalgia": 8,
       "drama": 7
     },
     "tags": [
       "Dark",
       "Hype",
-      "Late night"
+      "Throwback"
     ],
-    "why": "Dark, intense and totally addictive. The kind of night that gives you chills."
+    "why": "Instant flashback to the first parties where this came on. Dark, intense and totally addictive."
   },
   {
     "id": "1533186580",
@@ -2131,7 +2131,7 @@
       "energy": 9,
       "happiness": 6,
       "social": 7,
-      "romance": 0,
+      "nostalgia": 5,
       "drama": 7
     },
     "tags": [
@@ -2152,7 +2152,7 @@
       "energy": 10,
       "happiness": 6,
       "social": 10,
-      "romance": 0,
+      "nostalgia": 2,
       "drama": 10
     },
     "tags": [
@@ -2173,7 +2173,7 @@
       "energy": 5,
       "happiness": 5,
       "social": 5,
-      "romance": 5,
+      "nostalgia": 2,
       "drama": 7
     },
     "tags": [
@@ -2194,7 +2194,7 @@
       "energy": 5,
       "happiness": 3,
       "social": 3,
-      "romance": 6,
+      "nostalgia": 3,
       "drama": 10
     },
     "tags": [
@@ -2202,7 +2202,7 @@
       "Chaotic",
       "Smooth on the outside"
     ],
-    "why": "You seem calm, but there's a whole plot twist going on in your head. Smiling sweetly, thinking about your ex a bit too much."
+    "why": "You seem calm, but there's a whole plot twist going on in your head. Smiling sweetly, scheming a little."
   },
   {
     "id": "1657869546",
@@ -2215,15 +2215,15 @@
       "energy": 2,
       "happiness": 5,
       "social": 2,
-      "romance": 10,
+      "nostalgia": 3,
       "drama": 5
     },
     "tags": [
-      "Soft love",
       "Acoustic",
-      "Vulnerable"
+      "Soft",
+      "Open-hearted"
     ],
-    "why": "You're letting someone in, even though it's scary. Gentle, honest and open-hearted."
+    "why": "You're letting people in, even though it's a bit scary. Gentle, honest and open."
   },
   {
     "id": "1732348414",
@@ -2236,7 +2236,7 @@
       "energy": 3,
       "happiness": 5,
       "social": 2,
-      "romance": 4,
+      "nostalgia": 1,
       "drama": 5
     },
     "tags": [
@@ -2257,7 +2257,7 @@
       "energy": 2,
       "happiness": 6,
       "social": 2,
-      "romance": 5,
+      "nostalgia": 4,
       "drama": 2
     },
     "tags": [
@@ -2278,15 +2278,15 @@
       "energy": 9,
       "happiness": 10,
       "social": 9,
-      "romance": 6,
+      "nostalgia": 6,
       "drama": 1
     },
     "tags": [
       "Disco",
       "Fun",
-      "Duet"
+      "Movie montage"
     ],
-    "why": "Bright, bouncy and ready for a good time. You're dancing with friends like it's a movie montage."
+    "why": "Bright, bouncy and ready for a good time. You're dancing with friends like it's a kids' movie montage."
   },
   {
     "id": "1657869488",
@@ -2299,7 +2299,7 @@
       "energy": 3,
       "happiness": 3,
       "social": 3,
-      "romance": 6,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
@@ -2320,15 +2320,15 @@
       "energy": 3,
       "happiness": 5,
       "social": 3,
-      "romance": 7,
+      "nostalgia": 8,
       "drama": 5
     },
     "tags": [
       "Playful",
-      "Love games",
-      "Mellow"
+      "Mellow",
+      "Old school"
     ],
-    "why": "Love feels like a game and you're not sure about the rules. Mellow and a bit playful."
+    "why": "Mellow and a bit playful. Life feels like a game and you're still learning the rules."
   },
   {
     "id": "1458925223",
@@ -2341,7 +2341,7 @@
       "energy": 6,
       "happiness": 5,
       "social": 5,
-      "romance": 1,
+      "nostalgia": 7,
       "drama": 9
     },
     "tags": [
@@ -2362,7 +2362,7 @@
       "energy": 7,
       "happiness": 5,
       "social": 6,
-      "romance": 7,
+      "nostalgia": 3,
       "drama": 7
     },
     "tags": [
@@ -2383,15 +2383,15 @@
       "energy": 3,
       "happiness": 7,
       "social": 3,
-      "romance": 10,
+      "nostalgia": 3,
       "drama": 2
     },
     "tags": [
-      "Devoted",
       "Smooth",
-      "R&B love"
+      "Warm",
+      "Snooze button"
     ],
-    "why": "You'd cancel anything for your person. Smooth, warm and totally devoted."
+    "why": "Smooth, warm and very cozy. You'd snooze the whole world away for a slow morning."
   },
   {
     "id": "1786643055",
@@ -2404,7 +2404,7 @@
       "energy": 5,
       "happiness": 6,
       "social": 5,
-      "romance": 4,
+      "nostalgia": 1,
       "drama": 6
     },
     "tags": [
@@ -2425,7 +2425,7 @@
       "energy": 2,
       "happiness": 5,
       "social": 2,
-      "romance": 6,
+      "nostalgia": 7,
       "drama": 5
     },
     "tags": [
@@ -2446,13 +2446,13 @@
       "energy": 2,
       "happiness": 1,
       "social": 2,
-      "romance": 9,
+      "nostalgia": 7,
       "drama": 9
     },
     "tags": [
-      "Heartbreak",
       "Slow burn",
-      "Aching"
+      "Aching",
+      "Big voice"
     ],
     "why": "You gave everything and got very little back. Slow, aching and very dramatic."
   },
@@ -2467,15 +2467,15 @@
       "energy": 6,
       "happiness": 9,
       "social": 6,
-      "romance": 10,
+      "nostalgia": 6,
       "drama": 1
     },
     "tags": [
       "Smooth",
-      "Falling in love",
+      "Retro funk",
       "Groovy"
     ],
-    "why": "Something new is starting and you can feel it. Smooth, warm and a little magical."
+    "why": "Something good is coming and you can feel it. Smooth, warm and a little bit magical."
   },
   {
     "id": "1693891139",
@@ -2488,13 +2488,13 @@
       "energy": 5,
       "happiness": 5,
       "social": 5,
-      "romance": 7,
+      "nostalgia": 2,
       "drama": 7
     },
     "tags": [
       "Dark",
-      "Seductive",
-      "Moody"
+      "Slick",
+      "Mysterious"
     ],
     "why": "Dark, slick and a bit dangerous. You're in a mysterious mood tonight."
   },
@@ -2509,7 +2509,7 @@
       "energy": 10,
       "happiness": 9,
       "social": 9,
-      "romance": 6,
+      "nostalgia": 7,
       "drama": 6
     },
     "tags": [
@@ -2530,7 +2530,7 @@
       "energy": 3,
       "happiness": 1,
       "social": 2,
-      "romance": 5,
+      "nostalgia": 6,
       "drama": 9
     },
     "tags": [
@@ -2551,15 +2551,15 @@
       "energy": 2,
       "happiness": 6,
       "social": 2,
-      "romance": 10,
+      "nostalgia": 7,
       "drama": 6
     },
     "tags": [
-      "Slow dance",
-      "Seductive",
-      "Strings"
+      "Strings",
+      "Elegant",
+      "Slow"
     ],
-    "why": "Slow strings, low lights and someone special. Elegant and very romantic."
+    "why": "Slow strings and low lights. Elegant, smooth and a little bit mysterious."
   },
   {
     "id": "1440872304",
@@ -2572,15 +2572,15 @@
       "energy": 3,
       "happiness": 5,
       "social": 3,
-      "romance": 10,
+      "nostalgia": 6,
       "drama": 6
     },
     "tags": [
-      "Devoted",
-      "Moody love",
-      "Smooth"
+      "Moody",
+      "Smooth",
+      "All in"
     ],
-    "why": "You'd go all the way for someone, no matter what. Moody, smooth and very devoted."
+    "why": "You'd go all the way for your people, no matter what. Moody and smooth."
   },
   {
     "id": "1499378607",
@@ -2593,15 +2593,15 @@
       "energy": 9,
       "happiness": 6,
       "social": 7,
-      "romance": 6,
+      "nostalgia": 5,
       "drama": 6
     },
     "tags": [
       "Night drive",
-      "Fast pace",
-      "A bit of longing"
+      "Retro synths",
+      "Fast pace"
     ],
-    "why": "Windows down, city lights flying past. You've got places to be and somebody on your mind, and you're enjoying both."
+    "why": "Windows down, city lights flying past. Eighties synths and places to be."
   },
   {
     "id": "1579408008",
@@ -2614,7 +2614,7 @@
       "energy": 10,
       "happiness": 7,
       "social": 9,
-      "romance": 7,
+      "nostalgia": 4,
       "drama": 6
     },
     "tags": [
@@ -2635,15 +2635,15 @@
       "energy": 3,
       "happiness": 5,
       "social": 3,
-      "romance": 9,
+      "nostalgia": 6,
       "drama": 5
     },
     "tags": [
-      "Seductive",
       "Slow",
-      "Smooth"
+      "Smooth",
+      "Bold"
     ],
-    "why": "Slow, smooth and a little bold. You're making a move."
+    "why": "Slow, smooth and a little bold. You're making a move tonight."
   },
   {
     "id": "1499386375",
@@ -2656,15 +2656,15 @@
       "energy": 5,
       "happiness": 2,
       "social": 2,
-      "romance": 7,
+      "nostalgia": 4,
       "drama": 7
     },
     "tags": [
       "Long night",
-      "Regret",
-      "Atmospheric"
+      "Atmospheric",
+      "Moody"
     ],
-    "why": "It's way past midnight and you're thinking about someone you let go. Long, moody and atmospheric."
+    "why": "It's way past midnight and your thoughts are taking the long way home. Moody and atmospheric."
   },
   {
     "id": "1440871932",
@@ -2677,7 +2677,7 @@
       "energy": 1,
       "happiness": 5,
       "social": 1,
-      "romance": 7,
+      "nostalgia": 6,
       "drama": 4
     },
     "tags": [
@@ -2698,15 +2698,15 @@
       "energy": 9,
       "happiness": 9,
       "social": 9,
-      "romance": 9,
+      "nostalgia": 9,
       "drama": 5
     },
     "tags": [
       "Dance pop",
       "Confident",
-      "Big chorus"
+      "Throwback"
     ],
-    "why": "You want to be someone's number one and you're not shy about it. Loud, bright and dance floor ready."
+    "why": "Instant flashback to school discos and big choruses. Loud, bright and dance floor ready."
   },
   {
     "id": "1441154439",
@@ -2719,15 +2719,15 @@
       "energy": 10,
       "happiness": 9,
       "social": 10,
-      "romance": 5,
+      "nostalgia": 9,
       "drama": 5
     },
     "tags": [
       "Club",
       "Non-stop",
-      "Group mood"
+      "Throwback"
     ],
-    "why": "The music is loud and nobody is allowed to turn it off. Pure club energy."
+    "why": "The music is loud and nobody is allowed to turn it off. Pure throwback club energy."
   },
   {
     "id": "1443062143",
@@ -2740,15 +2740,15 @@
       "energy": 10,
       "happiness": 7,
       "social": 10,
-      "romance": 9,
+      "nostalgia": 9,
       "drama": 7
     },
     "tags": [
       "Rave",
       "Euphoric",
-      "Chaotic love"
+      "Throwback"
     ],
-    "why": "Love in the middle of chaos, with strobe lights. Euphoric, messy and very loud."
+    "why": "Strobe lights, sweaty hands in the air and a chorus everyone knows. Euphoric, messy and very loud."
   },
   {
     "id": "1441154437",
@@ -2761,15 +2761,15 @@
       "energy": 6,
       "happiness": 7,
       "social": 7,
-      "romance": 7,
+      "nostalgia": 10,
       "drama": 4
     },
     "tags": [
       "Loyal",
-      "Catchy",
-      "Iconic"
+      "Iconic",
+      "Childhood anthem"
     ],
-    "why": "You've got someone's back no matter what the weather does. Loyal, catchy and iconic."
+    "why": "You've got your friends' backs no matter what the Dutch weather does. A childhood classic that never gets old."
   },
   {
     "id": "1443061990",
@@ -2782,15 +2782,15 @@
       "energy": 10,
       "happiness": 6,
       "social": 9,
-      "romance": 7,
+      "nostalgia": 9,
       "drama": 6
     },
     "tags": [
       "Searching",
       "Rave",
-      "Fast"
+      "Throwback"
     ],
-    "why": "You're looking for someone everywhere, on every dance floor. Fast, restless and euphoric."
+    "why": "You're looking for your friends on every dance floor. Fast, restless and euphoric."
   },
   {
     "id": "1417177313",
@@ -2803,7 +2803,7 @@
       "energy": 0,
       "happiness": 1,
       "social": 0,
-      "romance": 9,
+      "nostalgia": 8,
       "drama": 7
     },
     "tags": [
@@ -2811,7 +2811,7 @@
       "Vulnerable",
       "Ballad"
     ],
-    "why": "Just a piano and a very honest heart. You're asking someone not to go."
+    "why": "Just a piano and a very honest voice. Quiet, raw and a little fragile."
   },
   {
     "id": "1417177301",
@@ -2824,15 +2824,15 @@
       "energy": 5,
       "happiness": 9,
       "social": 5,
-      "romance": 7,
+      "nostalgia": 8,
       "drama": 4
     },
     "tags": [
       "Shining",
       "Glowy",
-      "Confident"
+      "Throwback"
     ],
-    "why": "You feel bright and beautiful, and so does everything around you. Glowy, big and confident."
+    "why": "You feel bright and sparkly, and so does everything around you. Glowy, big and confident."
   },
   {
     "id": "1651763192",
@@ -2845,7 +2845,7 @@
       "energy": 1,
       "happiness": 2,
       "social": 1,
-      "romance": 4,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
@@ -2866,7 +2866,7 @@
       "energy": 5,
       "happiness": 3,
       "social": 5,
-      "romance": 2,
+      "nostalgia": 7,
       "drama": 7
     },
     "tags": [
@@ -2887,15 +2887,15 @@
       "energy": 9,
       "happiness": 10,
       "social": 10,
-      "romance": 4,
+      "nostalgia": 10,
       "drama": 2
     },
     "tags": [
       "Party starter",
       "Carefree",
-      "Fun"
+      "Childhood anthem"
     ],
-    "why": "You're asking the DJ to play it again, and again. Carefree, sunny party energy."
+    "why": "You're asking the DJ to play it again, and again. Carefree, sunny and straight out of your childhood."
   },
   {
     "id": "1441154571",
@@ -2908,13 +2908,13 @@
       "energy": 9,
       "happiness": 3,
       "social": 7,
-      "romance": 1,
+      "nostalgia": 9,
       "drama": 10
     },
     "tags": [
       "Dark pop",
       "Restless",
-      "Spooky"
+      "Throwback"
     ],
     "why": "Your head is spinning and you can't shake it. Dark, restless and very catchy."
   },
@@ -2929,7 +2929,7 @@
       "energy": 7,
       "happiness": 3,
       "social": 5,
-      "romance": 5,
+      "nostalgia": 9,
       "drama": 10
     },
     "tags": [
@@ -2950,15 +2950,15 @@
       "energy": 10,
       "happiness": 3,
       "social": 10,
-      "romance": 6,
+      "nostalgia": 9,
       "drama": 10
     },
     "tags": [
-      "High energy",
+      "Throwback",
       "Group mood",
       "Very dramatic"
     ],
-    "why": "It's 1am, everyone is arm in arm and screaming at the ceiling. You feel everything at full volume and you want company while you do it."
+    "why": "It's 1am, everyone is arm in arm and screaming at the ceiling. The song that never left the party."
   },
   {
     "id": "1526194195",
@@ -2971,15 +2971,15 @@
       "energy": 10,
       "happiness": 6,
       "social": 10,
-      "romance": 5,
+      "nostalgia": 9,
       "drama": 7
     },
     "tags": [
       "Indie disco",
       "Shout-along",
-      "Jealous"
+      "Throwback"
     ],
-    "why": "You heard a rumour and now you're dancing about it. Fast, catchy indie disco."
+    "why": "You heard a rumour and now you're dancing about it. Fast, catchy indie disco from another era."
   },
   {
     "id": "1440864350",
@@ -2992,7 +2992,7 @@
       "energy": 7,
       "happiness": 5,
       "social": 7,
-      "romance": 4,
+      "nostalgia": 8,
       "drama": 6
     },
     "tags": [
@@ -3013,7 +3013,7 @@
       "energy": 10,
       "happiness": 5,
       "social": 9,
-      "romance": 6,
+      "nostalgia": 9,
       "drama": 9
     },
     "tags": [
@@ -3034,7 +3034,7 @@
       "energy": 9,
       "happiness": 7,
       "social": 10,
-      "romance": 1,
+      "nostalgia": 9,
       "drama": 7
     },
     "tags": [
@@ -3055,15 +3055,15 @@
       "energy": 9,
       "happiness": 6,
       "social": 7,
-      "romance": 7,
+      "nostalgia": 8,
       "drama": 7
     },
     "tags": [
       "Run away",
       "Big chorus",
-      "Rock"
+      "Road trip"
     ],
-    "why": "You want to run off with someone and never come back. Huge chorus, open road."
+    "why": "You want to run off on a road trip and never come back. Huge chorus, open road."
   },
   {
     "id": "1440853098",
@@ -3076,15 +3076,15 @@
       "energy": 7,
       "happiness": 3,
       "social": 6,
-      "romance": 7,
+      "nostalgia": 9,
       "drama": 9
     },
     "tags": [
-      "Nostalgic",
+      "Remember when",
       "Epic",
-      "Heartache"
+      "Dramatic"
     ],
-    "why": "Remembering someone who blew your world apart. Epic, nostalgic and dramatic."
+    "why": "Remembering a wild time that blew your world apart. Epic, nostalgic and dramatic."
   },
   {
     "id": "1440891570",
@@ -3097,7 +3097,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 7,
-      "romance": 6,
+      "nostalgia": 9,
       "drama": 5
     },
     "tags": [
@@ -3105,7 +3105,7 @@
       "Small town",
       "Anthem"
     ],
-    "why": "You're dreaming of bigger places with someone who gets you. Hopeful and a bit wistful."
+    "why": "You're dreaming of bigger places than your hometown. Hopeful and a bit wistful."
   },
   {
     "id": "1440900418",
@@ -3118,7 +3118,7 @@
       "energy": 10,
       "happiness": 5,
       "social": 7,
-      "romance": 2,
+      "nostalgia": 7,
       "drama": 7
     },
     "tags": [
@@ -3126,7 +3126,7 @@
       "Urgent",
       "Rock"
     ],
-    "why": "Something's off and you're telling a friend to get out. Fast, urgent rock."
+    "why": "Something's off and you're telling your friend to get out. Fast, urgent rock."
   },
   {
     "id": "1440852929",
@@ -3139,15 +3139,15 @@
       "energy": 2,
       "happiness": 2,
       "social": 2,
-      "romance": 10,
+      "nostalgia": 8,
       "drama": 5
     },
     "tags": [
       "Ballad",
-      "Longing",
-      "Soft rock"
+      "Soft rock",
+      "Wistful"
     ],
-    "why": "You'd trade anything to have someone back here with you. Slow, warm and longing."
+    "why": "Slow, warm and a little wistful. You're thinking about the good old days."
   },
   {
     "id": "1440864356",
@@ -3160,7 +3160,7 @@
       "energy": 9,
       "happiness": 6,
       "social": 7,
-      "romance": 2,
+      "nostalgia": 8,
       "drama": 7
     },
     "tags": [
@@ -3181,7 +3181,7 @@
       "energy": 7,
       "happiness": 3,
       "social": 5,
-      "romance": 2,
+      "nostalgia": 9,
       "drama": 9
     },
     "tags": [
@@ -3202,15 +3202,15 @@
       "energy": 5,
       "happiness": 2,
       "social": 3,
-      "romance": 9,
+      "nostalgia": 8,
       "drama": 7
     },
     "tags": [
       "Slow burn",
       "Moody",
-      "Late night text"
+      "Late night"
     ],
-    "why": "It's late and you're thinking about texting them. Moody, heavy and very tempting."
+    "why": "It's late and you're thinking about sending that text. Moody, heavy and very tempting."
   },
   {
     "id": "251127052",
@@ -3223,15 +3223,15 @@
       "energy": 6,
       "happiness": 3,
       "social": 3,
-      "romance": 10,
+      "nostalgia": 9,
       "drama": 9
     },
     "tags": [
       "Slow build",
-      "Longing",
-      "Explodes"
+      "Explodes",
+      "Throwback"
     ],
-    "why": "You're on your way to someone and your heart is racing. It starts slow, then everything explodes."
+    "why": "Your heart is racing and you don't even know why. It starts slow, then everything explodes."
   },
   {
     "id": "663097966",
@@ -3244,7 +3244,7 @@
       "energy": 10,
       "happiness": 5,
       "social": 7,
-      "romance": 7,
+      "nostalgia": 8,
       "drama": 7
     },
     "tags": [
@@ -3265,15 +3265,15 @@
       "energy": 2,
       "happiness": 5,
       "social": 2,
-      "romance": 10,
+      "nostalgia": 8,
       "drama": 4
     },
     "tags": [
-      "Devoted",
       "Slow",
-      "Dreamy"
+      "Dreamy",
+      "Soft"
     ],
-    "why": "You just want to be someone's, simply and completely. Slow, dreamy and soft."
+    "why": "Slow, dreamy and soft. The perfect song for a rainy window and a cup of tea."
   },
   {
     "id": "663098056",
@@ -3286,7 +3286,7 @@
       "energy": 5,
       "happiness": 3,
       "social": 5,
-      "romance": 6,
+      "nostalgia": 8,
       "drama": 7
     },
     "tags": [
@@ -3294,7 +3294,7 @@
       "Moody",
       "Groovy"
     ],
-    "why": "They only call you at 3am and you've noticed. Moody, groovy and a bit annoyed."
+    "why": "Your phone only lights up at 3am and you've noticed. Moody, groovy and a bit annoyed."
   },
   {
     "id": "663098063",
@@ -3307,7 +3307,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 7,
+      "nostalgia": 7,
       "drama": 5
     },
     "tags": [
@@ -3315,7 +3315,7 @@
       "Wake up",
       "Cheeky"
     ],
-    "why": "You want someone to finally see what's right in front of them. Catchy and a bit cheeky."
+    "why": "You want everyone to finally see what's right in front of them. Catchy and a bit cheeky."
   },
   {
     "id": "111153391",
@@ -3328,7 +3328,7 @@
       "energy": 10,
       "happiness": 7,
       "social": 10,
-      "romance": 5,
+      "nostalgia": 10,
       "drama": 7
     },
     "tags": [
@@ -3336,7 +3336,7 @@
       "Indie disco",
       "Messy"
     ],
-    "why": "Fast guitars, sticky floor, everyone jumping. A messy indie night out."
+    "why": "Fast guitars, sticky floor, everyone jumping. A messy indie night out from another decade."
   },
   {
     "id": "663098064",
@@ -3349,15 +3349,15 @@
       "energy": 5,
       "happiness": 5,
       "social": 3,
-      "romance": 7,
+      "nostalgia": 8,
       "drama": 5
     },
     "tags": [
-      "Nostalgic",
+      "Remember when",
       "Groovy",
-      "Mysterious"
+      "Grainy"
     ],
-    "why": "Remembering a short romance in grainy colours. Groovy and nostalgic."
+    "why": "Remembering a short summer in grainy colours. Groovy and nostalgic."
   },
   {
     "id": "251126924",
@@ -3370,7 +3370,7 @@
       "energy": 10,
       "happiness": 5,
       "social": 7,
-      "romance": 0,
+      "nostalgia": 9,
       "drama": 9
     },
     "tags": [
@@ -3391,15 +3391,15 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 9,
+      "nostalgia": 10,
       "drama": 5
     },
     "tags": [
       "Cheeky",
-      "Relationship",
-      "Indie"
+      "Indie",
+      "Old school"
     ],
-    "why": "You love someone even when they're in a mood. Cheeky, warm and very British."
+    "why": "Cheeky, warm and very British. Like an old photo album with too many fringes."
   },
   {
     "id": "663097968",
@@ -3412,13 +3412,13 @@
       "energy": 7,
       "happiness": 6,
       "social": 5,
-      "romance": 7,
+      "nostalgia": 8,
       "drama": 6
     },
     "tags": [
       "Heavy riff",
       "Cool",
-      "Admiring"
+      "Glamorous"
     ],
     "why": "Someone mesmerising just walked in. Cool, heavy and a bit glamorous."
   },
@@ -3433,7 +3433,7 @@
       "energy": 2,
       "happiness": 3,
       "social": 3,
-      "romance": 6,
+      "nostalgia": 8,
       "drama": 4
     },
     "tags": [
@@ -3441,7 +3441,7 @@
       "Last song",
       "Smoky"
     ],
-    "why": "A slow, smoky song for the end of the party. You're watching someone across the room."
+    "why": "A slow, smoky song for the end of the party. You're watching the room from the corner."
   },
   {
     "id": "1320781379",
@@ -3454,15 +3454,15 @@
       "energy": 9,
       "happiness": 6,
       "social": 9,
-      "romance": 6,
+      "nostalgia": 8,
       "drama": 7
     },
     "tags": [
-      "Desperate",
+      "Old-school cover",
       "Rock",
       "Loud"
     ],
-    "why": "You want someone back and you're not ashamed to say it. Raw, loud and catchy."
+    "why": "A sixties classic played loud and raw. You're asking for one more chance and you're not ashamed of it."
   },
   {
     "id": "1647221210",
@@ -3475,15 +3475,15 @@
       "energy": 2,
       "happiness": 1,
       "social": 1,
-      "romance": 9,
+      "nostalgia": 3,
       "drama": 9
     },
     "tags": [
       "Power ballad",
-      "Goodbye",
-      "Heartbreak"
+      "Guitar solo",
+      "Big goodbye"
     ],
-    "why": "A huge, sad goodbye with a guitar solo. Dramatic in the best way."
+    "why": "A huge goodbye with a guitar solo. Dramatic in the best way."
   },
   {
     "id": "1621311709",
@@ -3496,7 +3496,7 @@
       "energy": 9,
       "happiness": 6,
       "social": 7,
-      "romance": 4,
+      "nostalgia": 4,
       "drama": 9
     },
     "tags": [
@@ -3504,7 +3504,7 @@
       "Wild",
       "Party"
     ],
-    "why": "Glam, wild and a little dangerous. Someone is causing chaos and you love it."
+    "why": "Glam, wild and a little dangerous. Someone is causing chaos and you are absolutely here for it."
   },
   {
     "id": "1556035500",
@@ -3517,7 +3517,7 @@
       "energy": 3,
       "happiness": 2,
       "social": 2,
-      "romance": 5,
+      "nostalgia": 5,
       "drama": 9
     },
     "tags": [
@@ -3538,15 +3538,15 @@
       "energy": 9,
       "happiness": 6,
       "social": 7,
-      "romance": 6,
+      "nostalgia": 3,
       "drama": 7
     },
     "tags": [
       "Rock",
-      "Flirty",
-      "Attitude"
+      "Attitude",
+      "Loud"
     ],
-    "why": "Loud, flirty rock with a lot of attitude."
+    "why": "Loud rock with a lot of attitude."
   },
   {
     "id": "1437899537",
@@ -3559,7 +3559,7 @@
       "energy": 10,
       "happiness": 7,
       "social": 7,
-      "romance": 2,
+      "nostalgia": 6,
       "drama": 7
     },
     "tags": [
@@ -3580,7 +3580,7 @@
       "energy": 9,
       "happiness": 6,
       "social": 9,
-      "romance": 1,
+      "nostalgia": 6,
       "drama": 7
     },
     "tags": [
@@ -3601,15 +3601,15 @@
       "energy": 3,
       "happiness": 3,
       "social": 2,
-      "romance": 9,
+      "nostalgia": 7,
       "drama": 6
     },
     "tags": [
       "Italian ballad",
-      "Longing",
+      "Homesick",
       "Warm"
     ],
-    "why": "A warm Italian ballad about coming home to someone. Soft and passionate."
+    "why": "A warm Italian ballad about coming home. Soft and passionate."
   },
   {
     "id": "1558504599",
@@ -3622,7 +3622,7 @@
       "energy": 10,
       "happiness": 6,
       "social": 9,
-      "romance": 0,
+      "nostalgia": 7,
       "drama": 10
     },
     "tags": [
@@ -3643,15 +3643,15 @@
       "energy": 7,
       "happiness": 6,
       "social": 6,
-      "romance": 9,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
-      "Romantic",
       "Urgent",
-      "Rock"
+      "Rock",
+      "Impatient"
     ],
-    "why": "You're waiting for someone and getting impatient. Romantic, urgent rock."
+    "why": "You're waiting and getting very impatient. Urgent, loud rock."
   },
   {
     "id": "1320781381",
@@ -3664,7 +3664,7 @@
       "energy": 10,
       "happiness": 6,
       "social": 9,
-      "romance": 5,
+      "nostalgia": 7,
       "drama": 7
     },
     "tags": [
@@ -3672,7 +3672,7 @@
       "Swagger",
       "Fast"
     ],
-    "why": "A rock cover full of swagger. Fast, sweaty and ready for the stage."
+    "why": "A rock cover of an old favourite, full of swagger. Fast, sweaty and ready for the stage."
   },
   {
     "id": "1556035866",
@@ -3685,7 +3685,7 @@
       "energy": 2,
       "happiness": 3,
       "social": 2,
-      "romance": 4,
+      "nostalgia": 6,
       "drama": 6
     },
     "tags": [
@@ -3706,15 +3706,15 @@
       "energy": 9,
       "happiness": 9,
       "social": 9,
-      "romance": 7,
+      "nostalgia": 9,
       "drama": 4
     },
     "tags": [
       "Euphoric",
       "Festival",
-      "Hands up"
+      "Throwback"
     ],
-    "why": "Hands in the air, eyes closed, someone special on your mind. Pure festival feeling."
+    "why": "Hands in the air, eyes closed, back at your first festival. Pure euphoric throwback."
   },
   {
     "id": "1001677305",
@@ -3727,7 +3727,7 @@
       "energy": 7,
       "happiness": 6,
       "social": 6,
-      "romance": 9,
+      "nostalgia": 7,
       "drama": 5
     },
     "tags": [
@@ -3735,7 +3735,7 @@
       "Late night",
       "Hypnotic"
     ],
-    "why": "Deep bass, late night, someone close. Cool and a little hypnotic."
+    "why": "Deep bass, late night, dark room. Cool and a little hypnotic."
   },
   {
     "id": "1811333176",
@@ -3748,7 +3748,7 @@
       "energy": 7,
       "happiness": 9,
       "social": 7,
-      "romance": 5,
+      "nostalgia": 0,
       "drama": 2
     },
     "tags": [
@@ -3769,7 +3769,7 @@
       "energy": 9,
       "happiness": 7,
       "social": 9,
-      "romance": 7,
+      "nostalgia": 7,
       "drama": 4
     },
     "tags": [
@@ -3790,15 +3790,15 @@
       "energy": 9,
       "happiness": 9,
       "social": 9,
-      "romance": 9,
+      "nostalgia": 6,
       "drama": 4
     },
     "tags": [
       "Summer house",
-      "Flirty",
+      "Warm night",
       "Dance"
     ],
-    "why": "Summer house, warm night, and one kiss is all it takes. Flirty and danceable."
+    "why": "Summer house, warm night, and everyone's dancing on the terrace."
   },
   {
     "id": "922876187",
@@ -3811,7 +3811,7 @@
       "energy": 9,
       "happiness": 7,
       "social": 7,
-      "romance": 4,
+      "nostalgia": 8,
       "drama": 6
     },
     "tags": [
@@ -3832,15 +3832,15 @@
       "energy": 10,
       "happiness": 6,
       "social": 9,
-      "romance": 1,
+      "nostalgia": 10,
       "drama": 6
     },
     "tags": [
       "Classic rave",
       "Big drop",
-      "Together"
+      "Throwback"
     ],
-    "why": "A huge rave build-up, and you're definitely not alone in this crowd."
+    "why": "A huge rave build-up straight out of your older cousin's playlist. You're definitely not alone in this crowd."
   },
   {
     "id": "563923521",
@@ -3853,15 +3853,15 @@
       "energy": 9,
       "happiness": 7,
       "social": 7,
-      "romance": 9,
+      "nostalgia": 9,
       "drama": 4
     },
     "tags": [
       "Dance",
-      "Love",
-      "Upbeat"
+      "Upbeat",
+      "Throwback"
     ],
-    "why": "You're out dancing but your mind is with someone else."
+    "why": "You're out dancing but your mind keeps drifting to old memories. Upbeat and a little wistful."
   },
   {
     "id": "1153704956",
@@ -3874,7 +3874,7 @@
       "energy": 7,
       "happiness": 7,
       "social": 6,
-      "romance": 6,
+      "nostalgia": 7,
       "drama": 4
     },
     "tags": [
@@ -3895,7 +3895,7 @@
       "energy": 10,
       "happiness": 10,
       "social": 10,
-      "romance": 6,
+      "nostalgia": 8,
       "drama": 2
     },
     "tags": [
@@ -3916,15 +3916,15 @@
       "energy": 9,
       "happiness": 3,
       "social": 6,
-      "romance": 7,
+      "nostalgia": 9,
       "drama": 9
     },
     "tags": [
       "Euphoric",
-      "Heartbreak",
-      "Big drop"
+      "Big drop",
+      "Throwback"
     ],
-    "why": "You're giving everything and getting nothing back, but the drop still hits. Euphoric and heartbroken."
+    "why": "You're giving everything and the drop still hits like the first time. Euphoric and a little bittersweet."
   },
   {
     "id": "1424362622",
@@ -3937,7 +3937,7 @@
       "energy": 9,
       "happiness": 9,
       "social": 9,
-      "romance": 5,
+      "nostalgia": 5,
       "drama": 4
     },
     "tags": [
@@ -3958,7 +3958,7 @@
       "energy": 9,
       "happiness": 7,
       "social": 9,
-      "romance": 5,
+      "nostalgia": 3,
       "drama": 5
     },
     "tags": [
@@ -3979,7 +3979,7 @@
       "energy": 10,
       "happiness": 7,
       "social": 10,
-      "romance": 1,
+      "nostalgia": 4,
       "drama": 7
     },
     "tags": [
@@ -4000,7 +4000,7 @@
       "energy": 10,
       "happiness": 7,
       "social": 9,
-      "romance": 1,
+      "nostalgia": 1,
       "drama": 6
     },
     "tags": [
@@ -4021,15 +4021,15 @@
       "energy": 9,
       "happiness": 10,
       "social": 9,
-      "romance": 9,
+      "nostalgia": 2,
       "drama": 4
     },
     "tags": [
       "Euphoric",
-      "Love",
+      "Group hug",
       "Rave"
     ],
-    "why": "You love your friends, the music and everyone in the room. Euphoric and huggy."
+    "why": "Your friends, the music, everyone in the room: it all feels amazing. Euphoric and huggy."
   },
   {
     "id": "1560355914",
@@ -4042,15 +4042,15 @@
       "energy": 7,
       "happiness": 5,
       "social": 7,
-      "romance": 4,
+      "nostalgia": 7,
       "drama": 6
     },
     "tags": [
+      "Remember when",
       "Emotional rave",
-      "Missing dancing",
       "Build-up"
     ],
-    "why": "You're missing something and dancing it out. Emotional and euphoric at the same time."
+    "why": "Remember when nobody could go dancing? This is that feeling finally letting go."
   },
   {
     "id": "1640464474",
@@ -4063,7 +4063,7 @@
       "energy": 10,
       "happiness": 5,
       "social": 7,
-      "romance": 2,
+      "nostalgia": 4,
       "drama": 7
     },
     "tags": [
@@ -4084,7 +4084,7 @@
       "energy": 9,
       "happiness": 5,
       "social": 6,
-      "romance": 5,
+      "nostalgia": 4,
       "drama": 9
     },
     "tags": [
@@ -4092,7 +4092,7 @@
       "Build-up",
       "Intense"
     ],
-    "why": "You need someone to pull you out of your head, and the beat does it. Emotional and intense."
+    "why": "You need something to pull you out of your head, and the beat does it. Emotional and intense."
   },
   {
     "id": "1533429292",
@@ -4105,15 +4105,15 @@
       "energy": 6,
       "happiness": 3,
       "social": 5,
-      "romance": 6,
+      "nostalgia": 6,
       "drama": 6
     },
     "tags": [
       "Bittersweet",
-      "Missing someone",
-      "Dance"
+      "Dance",
+      "Remember when"
     ],
-    "why": "Missing someone, but on a dance floor. Bittersweet and moving."
+    "why": "A bittersweet beat that feels like an old voice note. Moving and danceable."
   },
   {
     "id": "1760179415",
@@ -4126,7 +4126,7 @@
       "energy": 6,
       "happiness": 7,
       "social": 6,
-      "romance": 4,
+      "nostalgia": 1,
       "drama": 4
     },
     "tags": [
@@ -4147,7 +4147,7 @@
       "energy": 7,
       "happiness": 9,
       "social": 7,
-      "romance": 6,
+      "nostalgia": 5,
       "drama": 4
     },
     "tags": [
@@ -4168,7 +4168,7 @@
       "energy": 9,
       "happiness": 6,
       "social": 9,
-      "romance": 4,
+      "nostalgia": 4,
       "drama": 5
     },
     "tags": [
@@ -4189,7 +4189,7 @@
       "energy": 9,
       "happiness": 7,
       "social": 7,
-      "romance": 5,
+      "nostalgia": 4,
       "drama": 6
     },
     "tags": [
@@ -4210,15 +4210,15 @@
       "energy": 7,
       "happiness": 6,
       "social": 6,
-      "romance": 9,
+      "nostalgia": 0,
       "drama": 5
     },
     "tags": [
-      "Romantic",
       "Festival",
-      "Hopeful"
+      "Hopeful",
+      "Big drop"
     ],
-    "why": "You're not giving up on someone, even when it's hard. Big drop, big heart."
+    "why": "You're not giving up, even when it's hard. Big drop, big heart, brand new."
   },
   {
     "id": "1670593167",
@@ -4231,15 +4231,15 @@
       "energy": 10,
       "happiness": 6,
       "social": 10,
-      "romance": 0,
+      "nostalgia": 10,
       "drama": 7
     },
     "tags": [
       "Festival",
       "Rave",
-      "Wild"
+      "Dutch classic"
     ],
-    "why": "Pure festival chaos. The drop hits and everyone goes wild."
+    "why": "Pure festival chaos from back when everyone had this as their ringtone. The drop hits and everyone goes wild."
   },
   {
     "id": "6764277864",
@@ -4252,15 +4252,15 @@
       "energy": 7,
       "happiness": 7,
       "social": 7,
-      "romance": 7,
+      "nostalgia": 0,
       "drama": 2
     },
     "tags": [
       "Catchy",
       "Feel good",
-      "Love"
+      "Repeat button"
     ],
-    "why": "Catchy, sunny and a little bit in love. The kind of song you play twice in a row."
+    "why": "Catchy, sunny and brand new. The kind of song you play twice in a row."
   },
   {
     "id": "1196786344",
@@ -4273,15 +4273,15 @@
       "energy": 6,
       "happiness": 3,
       "social": 5,
-      "romance": 9,
+      "nostalgia": 8,
       "drama": 7
     },
     "tags": [
       "Bittersweet",
       "Dance",
-      "Clingy"
+      "Throwback"
     ],
-    "why": "You know it's not right, but being alone feels worse. Bittersweet and danceable."
+    "why": "Bittersweet and danceable, straight from your first summer of going out."
   },
   {
     "id": "1416740913",
@@ -4294,7 +4294,7 @@
       "energy": 10,
       "happiness": 10,
       "social": 9,
-      "romance": 4,
+      "nostalgia": 7,
       "drama": 2
     },
     "tags": [
@@ -4315,7 +4315,7 @@
       "energy": 10,
       "happiness": 9,
       "social": 9,
-      "romance": 5,
+      "nostalgia": 6,
       "drama": 4
     },
     "tags": [
@@ -4336,15 +4336,15 @@
       "energy": 6,
       "happiness": 6,
       "social": 6,
-      "romance": 9,
+      "nostalgia": 8,
       "drama": 6
     },
     "tags": [
       "Big chorus",
-      "Romantic",
-      "Emotional"
+      "Emotional",
+      "Throwback"
     ],
-    "why": "You'd do anything for love, even something a little crazy."
+    "why": "A big, emotional chorus that every school party played. You'd do anything for your friends."
   },
   {
     "id": "1484631112",
@@ -4357,7 +4357,7 @@
       "energy": 7,
       "happiness": 3,
       "social": 6,
-      "romance": 6,
+      "nostalgia": 5,
       "drama": 6
     },
     "tags": [
@@ -4365,7 +4365,7 @@
       "Bittersweet",
       "Upbeat"
     ],
-    "why": "You used to love someone, and now you're dancing past it. Bittersweet, but moving on."
+    "why": "You used to be obsessed with something, and now you are dancing past it. Bittersweet, but moving on."
   },
   {
     "id": "1238673347",
@@ -4378,7 +4378,7 @@
       "energy": 7,
       "happiness": 6,
       "social": 7,
-      "romance": 6,
+      "nostalgia": 8,
       "drama": 5
     },
     "tags": [
@@ -4386,7 +4386,7 @@
       "Friendship",
       "Dance"
     ],
-    "why": "You've got someone's back, always. Warm, loyal and danceable."
+    "why": "You've got your friends' backs, always. Warm, loyal and danceable."
   },
   {
     "id": "1495990379",
@@ -4399,7 +4399,7 @@
       "energy": 6,
       "happiness": 3,
       "social": 5,
-      "romance": 7,
+      "nostalgia": 5,
       "drama": 7
     },
     "tags": [
@@ -4420,15 +4420,15 @@
       "energy": 7,
       "happiness": 3,
       "social": 6,
-      "romance": 7,
+      "nostalgia": 7,
       "drama": 6
     },
     "tags": [
-      "Missing someone",
-      "Long distance",
+      "Far away",
+      "Bittersweet",
       "Dance"
     ],
-    "why": "Someone's far away and you miss them. Emotional, but still danceable."
+    "why": "Your best friend moved to another city and you miss them. Emotional, but still danceable."
   },
   {
     "id": "1548278285",
@@ -4441,7 +4441,7 @@
       "energy": 9,
       "happiness": 6,
       "social": 7,
-      "romance": 5,
+      "nostalgia": 5,
       "drama": 6
     },
     "tags": [
@@ -4462,15 +4462,15 @@
       "energy": 6,
       "happiness": 9,
       "social": 6,
-      "romance": 10,
+      "nostalgia": 0,
       "drama": 2
     },
     "tags": [
-      "Head over heels",
-      "Sweet",
-      "Sing-along"
+      "Giddy",
+      "Sing-along",
+      "Fresh drop"
     ],
-    "why": "You're completely, hopelessly in love and you want everyone to know. Sweet and a bit silly."
+    "why": "You're giddy about something and you can't hide it. Sweet, silly and brand new."
   },
   {
     "id": "1842494190",
@@ -4483,15 +4483,15 @@
       "energy": 5,
       "happiness": 6,
       "social": 7,
-      "romance": 5,
+      "nostalgia": 10,
       "drama": 5
     },
     "tags": [
-      "Nostalgic",
+      "Reunion",
       "Old friends",
-      "Bittersweet"
+      "Remember when"
     ],
-    "why": "Old faces, old stories, a bit of nostalgia. You're catching up and remembering who you were."
+    "why": "Old classmates, old stories, a lot of \"remember when\". You're catching up and laughing about who you used to be."
   },
   {
     "id": "1841947615",
@@ -4504,7 +4504,7 @@
       "energy": 7,
       "happiness": 7,
       "social": 7,
-      "romance": 4,
+      "nostalgia": 0,
       "drama": 5
     },
     "tags": [
@@ -4512,7 +4512,7 @@
       "Catchy",
       "Dutch hip-hop"
     ],
-    "why": "Two voices, one catchy hook. You're hanging out with the crew and having a good time."
+    "why": "Two voices, one catchy hook. You're hanging out with the crew in someone's shed."
   },
   {
     "id": "1841967748",
@@ -4525,15 +4525,15 @@
       "energy": 3,
       "happiness": 7,
       "social": 3,
-      "romance": 10,
+      "nostalgia": 0,
       "drama": 2
     },
     "tags": [
       "Stay over",
       "Cozy",
-      "Soft love"
+      "Sleepover"
     ],
-    "why": "You don't want the night to end, so you just stay. Cozy, warm and a little bit in love."
+    "why": "You don't want the night to end, so you just crash on the couch. Cozy and warm."
   },
   {
     "id": "1842496332",
@@ -4546,13 +4546,13 @@
       "energy": 3,
       "happiness": 5,
       "social": 3,
-      "romance": 9,
+      "nostalgia": 1,
       "drama": 5
     },
     "tags": [
-      "Duet",
       "Being known",
-      "Soft"
+      "Soft",
+      "Honest"
     ],
     "why": "Someone actually gets you, and that's a big deal. Soft and honest."
   },
@@ -4567,15 +4567,15 @@
       "energy": 2,
       "happiness": 2,
       "social": 2,
-      "romance": 6,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
-      "Healing",
       "Honest",
-      "Heavy"
+      "Heavy",
+      "Looking back"
     ],
-    "why": "You're carrying some old wounds and finally talking about them. Honest and a little heavy."
+    "why": "You're looking back at old wounds and finally talking about them. Honest and a little heavy."
   },
   {
     "id": "1842500097",
@@ -4588,7 +4588,7 @@
       "energy": 5,
       "happiness": 7,
       "social": 5,
-      "romance": 5,
+      "nostalgia": 0,
       "drama": 2
     },
     "tags": [
@@ -4609,7 +4609,7 @@
       "energy": 10,
       "happiness": 7,
       "social": 9,
-      "romance": 1,
+      "nostalgia": 0,
       "drama": 6
     },
     "tags": [
@@ -4630,7 +4630,7 @@
       "energy": 5,
       "happiness": 5,
       "social": 5,
-      "romance": 6,
+      "nostalgia": 2,
       "drama": 5
     },
     "tags": [
@@ -4651,7 +4651,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 6,
-      "romance": 4,
+      "nostalgia": 2,
       "drama": 5
     },
     "tags": [
@@ -4659,7 +4659,7 @@
       "Freedom",
       "Bit reckless"
     ],
-    "why": "Out the door without a coat, no plan, no regrets. A little reckless, a little free."
+    "why": "Out the door without a coat on the first sunny day. A little reckless, a little free."
   },
   {
     "id": "1842488561",
@@ -4672,13 +4672,13 @@
       "energy": 7,
       "happiness": 7,
       "social": 9,
-      "romance": 1,
+      "nostalgia": 2,
       "drama": 4
     },
     "tags": [
       "Big league",
       "Confident",
-      "Group mood"
+      "Football vibes"
     ],
     "why": "You're playing in the top league now. Confident and surrounded by your people."
   },
@@ -4693,15 +4693,15 @@
       "energy": 3,
       "happiness": 3,
       "social": 3,
-      "romance": 10,
+      "nostalgia": 1,
       "drama": 7
     },
     "tags": [
       "At your door",
-      "Longing",
-      "Brave"
+      "Brave",
+      "Bit dramatic"
     ],
-    "why": "You're standing at someone's door, heart pounding. Brave, romantic and a bit dramatic."
+    "why": "You're standing at someone's door with a big announcement. Brave and a bit dramatic."
   },
   {
     "id": "1512937676",
@@ -4714,7 +4714,7 @@
       "energy": 9,
       "happiness": 6,
       "social": 9,
-      "romance": 1,
+      "nostalgia": 4,
       "drama": 6
     },
     "tags": [
@@ -4735,7 +4735,7 @@
       "energy": 5,
       "happiness": 5,
       "social": 5,
-      "romance": 4,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
@@ -4756,15 +4756,15 @@
       "energy": 3,
       "happiness": 2,
       "social": 3,
-      "romance": 7,
+      "nostalgia": 1,
       "drama": 7
     },
     "tags": [
       "Loyal friend",
-      "Angry for you",
-      "Duet"
+      "Protective",
+      "Fierce"
     ],
-    "why": "Someone hurt your friend and now you can't stand them either. Loyal, protective and a bit fierce."
+    "why": "Someone was mean to your friend and now you can't stand them either. Loyal, protective and a bit fierce."
   },
   {
     "id": "1578840049",
@@ -4777,15 +4777,15 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 9,
+      "nostalgia": 2,
       "drama": 4
     },
     "tags": [
       "Close",
-      "Romantic",
-      "Pop"
+      "Warm",
+      "Giddy"
     ],
-    "why": "Nothing between you and someone special. Close, warm and a bit giddy."
+    "why": "Nothing between you and a really good day. Close, warm and a bit giddy."
   },
   {
     "id": "1546252407",
@@ -4798,7 +4798,7 @@
       "energy": 7,
       "happiness": 7,
       "social": 7,
-      "romance": 4,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
@@ -4819,7 +4819,7 @@
       "energy": 5,
       "happiness": 5,
       "social": 5,
-      "romance": 5,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
@@ -4840,15 +4840,15 @@
       "energy": 2,
       "happiness": 2,
       "social": 2,
-      "romance": 6,
+      "nostalgia": 2,
       "drama": 6
     },
     "tags": [
-      "Lost",
-      "Sad",
-      "Quiet"
+      "Searching",
+      "Quiet",
+      "Soft"
     ],
-    "why": "Something or someone slipped away and you're still looking. Quiet and a bit sad."
+    "why": "You lost your keys, your train and your train of thought. Quiet and a bit dreamy."
   },
   {
     "id": "1612725605",
@@ -4861,15 +4861,15 @@
       "energy": 3,
       "happiness": 3,
       "social": 3,
-      "romance": 4,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
-      "Duet",
       "Identity",
-      "Moody"
+      "Moody",
+      "Two voices"
     ],
-    "why": "You feel invisible and you're figuring out who you are. Moody and thoughtful."
+    "why": "You're figuring out who you are. Moody and thoughtful."
   },
   {
     "id": "1546252388",
@@ -4882,7 +4882,7 @@
       "energy": 5,
       "happiness": 7,
       "social": 5,
-      "romance": 6,
+      "nostalgia": 3,
       "drama": 2
     },
     "tags": [
@@ -4903,7 +4903,7 @@
       "energy": 2,
       "happiness": 3,
       "social": 2,
-      "romance": 1,
+      "nostalgia": 2,
       "drama": 6
     },
     "tags": [
@@ -4924,7 +4924,7 @@
       "energy": 3,
       "happiness": 5,
       "social": 3,
-      "romance": 6,
+      "nostalgia": 3,
       "drama": 5
     },
     "tags": [
@@ -4932,7 +4932,7 @@
       "Hopeful",
       "Soft"
     ],
-    "why": "You're waiting for a sign from someone, anything. Hopeful and soft."
+    "why": "You're waiting for a sign, any sign. Hopeful and soft."
   },
   {
     "id": "1612725603",
@@ -4945,7 +4945,7 @@
       "energy": 9,
       "happiness": 7,
       "social": 9,
-      "romance": 4,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
@@ -4966,15 +4966,15 @@
       "energy": 2,
       "happiness": 6,
       "social": 3,
-      "romance": 10,
+      "nostalgia": 7,
       "drama": 2
     },
     "tags": [
       "Evening",
-      "Romantic",
+      "Calm",
       "Ballad"
     ],
-    "why": "When evening falls, you just want to be with your person. Soft, romantic and calm."
+    "why": "When evening falls, you just want your favourite people around. Soft and calm."
   },
   {
     "id": "1586787996",
@@ -4987,7 +4987,7 @@
       "energy": 2,
       "happiness": 5,
       "social": 3,
-      "romance": 7,
+      "nostalgia": 4,
       "drama": 4
     },
     "tags": [
@@ -4995,7 +4995,7 @@
       "Hopeful",
       "Warm"
     ],
-    "why": "You're keeping a little light on for someone. Hopeful and warm."
+    "why": "You're keeping a little light on for whoever comes home late. Hopeful and warm."
   },
   {
     "id": "1845874656",
@@ -5008,15 +5008,15 @@
       "energy": 3,
       "happiness": 3,
       "social": 3,
-      "romance": 7,
+      "nostalgia": 1,
       "drama": 5
     },
     "tags": [
-      "Nobody else",
-      "Longing",
-      "Ballad"
+      "Ballad",
+      "Heartfelt",
+      "Quiet"
     ],
-    "why": "Nobody else compares. Quiet, heartfelt and a bit sad."
+    "why": "Quiet, heartfelt and a bit dramatic. A big Dutch ballad for the train home."
   },
   {
     "id": "6813491235",
@@ -5029,15 +5029,15 @@
       "energy": 3,
       "happiness": 3,
       "social": 3,
-      "romance": 7,
+      "nostalgia": 0,
       "drama": 6
     },
     "tags": [
-      "Painkiller",
       "Comfort",
-      "Emotional"
+      "Emotional",
+      "Fresh drop"
     ],
-    "why": "Someone is your painkiller and you know it. Emotional and comforting."
+    "why": "Some people are just your painkiller and you know it. Emotional and comforting."
   },
   {
     "id": "1468914247",
@@ -5050,7 +5050,7 @@
       "energy": 3,
       "happiness": 6,
       "social": 5,
-      "romance": 6,
+      "nostalgia": 6,
       "drama": 2
     },
     "tags": [
@@ -5071,15 +5071,15 @@
       "energy": 3,
       "happiness": 7,
       "social": 5,
-      "romance": 10,
+      "nostalgia": 4,
       "drama": 2
     },
     "tags": [
       "Golden",
-      "Love",
-      "Warm"
+      "Warm",
+      "Good people"
     ],
-    "why": "You and your person are worth gold. Warm and lovely."
+    "why": "Your people are worth gold. Warm and glowing."
   },
   {
     "id": "1525342810",
@@ -5092,15 +5092,15 @@
       "energy": 3,
       "happiness": 3,
       "social": 3,
-      "romance": 6,
+      "nostalgia": 5,
       "drama": 5
     },
     "tags": [
       "Other side",
-      "Longing",
-      "Duet"
+      "Wistful",
+      "Two voices"
     ],
-    "why": "Someone feels far away, on the other side. Gentle and longing."
+    "why": "Your old friends feel far away, on the other side. Gentle and wistful."
   },
   {
     "id": "1586787694",
@@ -5113,15 +5113,15 @@
       "energy": 2,
       "happiness": 6,
       "social": 2,
-      "romance": 10,
+      "nostalgia": 4,
       "drama": 4
     },
     "tags": [
-      "Just the two of you",
-      "Romantic",
-      "Soft"
+      "Close friends",
+      "Soft",
+      "Calm"
     ],
-    "why": "Just you and one other person, and nothing else matters. Soft and romantic."
+    "why": "Just you and your closest friend, and nothing else matters. Soft and calm."
   },
   {
     "id": "1641071588",
@@ -5134,15 +5134,15 @@
       "energy": 2,
       "happiness": 2,
       "social": 2,
-      "romance": 7,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
       "Lost",
-      "Heartbreak",
-      "Quiet"
+      "Quiet",
+      "Searching"
     ],
-    "why": "You lost something important and you feel it. Quiet and heartbroken."
+    "why": "You lost something important and you're still looking. Quiet and searching."
   },
   {
     "id": "1659415213",
@@ -5155,7 +5155,7 @@
       "energy": 2,
       "happiness": 2,
       "social": 1,
-      "romance": 7,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
@@ -5163,7 +5163,7 @@
       "Overthinking",
       "Late night"
     ],
-    "why": "It's 3am and you can't sleep because of someone. Restless and overthinking."
+    "why": "It's 3am and your brain won't stop. Restless and overthinking."
   },
   {
     "id": "1476535255",
@@ -5176,7 +5176,7 @@
       "energy": 1,
       "happiness": 5,
       "social": 2,
-      "romance": 6,
+      "nostalgia": 6,
       "drama": 2
     },
     "tags": [
@@ -5197,7 +5197,7 @@
       "energy": 3,
       "happiness": 6,
       "social": 3,
-      "romance": 6,
+      "nostalgia": 2,
       "drama": 2
     },
     "tags": [
@@ -5218,7 +5218,7 @@
       "energy": 7,
       "happiness": 9,
       "social": 7,
-      "romance": 9,
+      "nostalgia": 1,
       "drama": 2
     },
     "tags": [
@@ -5226,7 +5226,7 @@
       "Catchy",
       "Feel good"
     ],
-    "why": "You and someone special against the world. Catchy and full of good mood."
+    "why": "You and your best friend against the world. Catchy and full of good mood."
   },
   {
     "id": "1769284802",
@@ -5239,7 +5239,7 @@
       "energy": 6,
       "happiness": 5,
       "social": 6,
-      "romance": 6,
+      "nostalgia": 3,
       "drama": 6
     },
     "tags": [
@@ -5260,7 +5260,7 @@
       "energy": 9,
       "happiness": 7,
       "social": 7,
-      "romance": 4,
+      "nostalgia": 1,
       "drama": 6
     },
     "tags": [
@@ -5281,7 +5281,7 @@
       "energy": 5,
       "happiness": 6,
       "social": 5,
-      "romance": 9,
+      "nostalgia": 3,
       "drama": 4
     },
     "tags": [
@@ -5289,7 +5289,7 @@
       "Sweet",
       "Grown-up"
     ],
-    "why": "You're dreaming about a future together. Sweet and a bit grown-up."
+    "why": "You're dreaming about a future life. Sweet and a bit grown-up."
   },
   {
     "id": "1769284798",
@@ -5302,15 +5302,15 @@
       "energy": 7,
       "happiness": 3,
       "social": 6,
-      "romance": 5,
+      "nostalgia": 3,
       "drama": 9
     },
     "tags": [
-      "Love-hate",
+      "Mixed feelings",
       "Dramatic",
       "Loud"
     ],
-    "why": "You hate them, kind of, maybe not. Dramatic and loud."
+    "why": "You hate it, kind of, maybe not. Dramatic and loud."
   },
   {
     "id": "1769284805",
@@ -5323,15 +5323,15 @@
       "energy": 6,
       "happiness": 7,
       "social": 6,
-      "romance": 9,
+      "nostalgia": 3,
       "drama": 4
     },
     "tags": [
       "Dedication",
       "Warm",
-      "Love"
+      "Shout-out"
     ],
-    "why": "This one's for someone special. Warm and heartfelt."
+    "why": "This one's a shout-out to your people. Warm and heartfelt."
   },
   {
     "id": "1769318090",
@@ -5344,7 +5344,7 @@
       "energy": 9,
       "happiness": 3,
       "social": 7,
-      "romance": 2,
+      "nostalgia": 3,
       "drama": 10
     },
     "tags": [
@@ -5365,7 +5365,7 @@
       "energy": 7,
       "happiness": 6,
       "social": 7,
-      "romance": 2,
+      "nostalgia": 1,
       "drama": 7
     },
     "tags": [
@@ -5373,7 +5373,7 @@
       "Chaos",
       "Fun"
     ],
-    "why": "Your life is a mess and somehow it's fun. Chaotic and playful."
+    "why": "Your room is a mess and somehow it's fun. Chaotic and playful."
   },
   {
     "id": "1769284796",
@@ -5386,7 +5386,7 @@
       "energy": 5,
       "happiness": 6,
       "social": 5,
-      "romance": 7,
+      "nostalgia": 3,
       "drama": 4
     },
     "tags": [
@@ -5394,7 +5394,7 @@
       "Warm",
       "Gentle"
     ],
-    "why": "You really see someone, and they see you. Warm and gentle."
+    "why": "You really see your friends, and they see you. Warm and gentle."
   },
   {
     "id": "1769284797",
@@ -5407,7 +5407,7 @@
       "energy": 5,
       "happiness": 7,
       "social": 7,
-      "romance": 3,
+      "nostalgia": 3,
       "drama": 4
     },
     "tags": [
@@ -5428,7 +5428,7 @@
       "energy": 9,
       "happiness": 9,
       "social": 9,
-      "romance": 5,
+      "nostalgia": 4,
       "drama": 4
     },
     "tags": [
@@ -5449,7 +5449,7 @@
       "energy": 9,
       "happiness": 5,
       "social": 7,
-      "romance": 4,
+      "nostalgia": 1,
       "drama": 10
     },
     "tags": [
@@ -5470,15 +5470,15 @@
       "energy": 9,
       "happiness": 6,
       "social": 7,
-      "romance": 7,
+      "nostalgia": 1,
       "drama": 7
     },
     "tags": [
       "Racing heart",
       "Panic",
-      "Flirty"
+      "Hype"
     ],
-    "why": "Your heart is racing and you can barely breathe. Flirty and a little panicked."
+    "why": "Your heart is racing and you can barely breathe. Hyped and a little panicked."
   },
   {
     "id": "1790959110",
@@ -5488,18 +5488,18 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/80/fc/a880fcbd-97c6-f77d-e6ee-43bf17300085/5021732619815.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/beetje-van-mij/1790959109?i=1790959110&uo=4",
     "traits": {
-      "energy": 6,
+      "energy": 5,
       "happiness": 7,
-      "social": 6,
-      "romance": 9,
-      "drama": 4
+      "social": 5,
+      "nostalgia": 2,
+      "drama": 3
     },
     "tags": [
       "A bit of me",
       "Sweet",
       "Pop"
     ],
-    "why": "You're giving someone a little piece of yourself. Sweet and catchy."
+    "why": "You're giving a little piece of yourself to the world. Sweet and catchy."
   },
   {
     "id": "1842004272",
@@ -5512,7 +5512,7 @@
       "energy": 7,
       "happiness": 7,
       "social": 7,
-      "romance": 4,
+      "nostalgia": 1,
       "drama": 5
     },
     "tags": [
@@ -5533,15 +5533,15 @@
       "energy": 5,
       "happiness": 6,
       "social": 5,
-      "romance": 10,
+      "nostalgia": 0,
       "drama": 4
     },
     "tags": [
       "The one",
-      "Romantic",
-      "Pop"
+      "Warm",
+      "Fresh drop"
     ],
-    "why": "You found the one, and you're telling everyone. Warm and romantic."
+    "why": "You found the one thing that makes everything better. Warm and brand new."
   },
   {
     "id": "1842004262",
@@ -5551,18 +5551,18 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/9a/ec/909aec47-6fe3-10d3-24e9-d6772e27fc79/8718521067663.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/hallo/1842004261?i=1842004262&uo=4",
     "traits": {
-      "energy": 6,
-      "happiness": 7,
-      "social": 6,
-      "romance": 6,
-      "drama": 4
+      "energy": 7,
+      "happiness": 8,
+      "social": 7,
+      "nostalgia": 1,
+      "drama": 3
     },
     "tags": [
       "Hello",
       "Fresh start",
       "Light"
     ],
-    "why": "A fresh hello to someone new. Light and hopeful."
+    "why": "A fresh hello to a brand new week. Light and hopeful."
   },
   {
     "id": "1841540145",
@@ -5572,18 +5572,18 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/35/72/bb357263-ff27-f68d-5e45-d95c0738f006/8718521068646.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/centraal-station/1841540142?i=1841540145&uo=4",
     "traits": {
-      "energy": 6,
-      "happiness": 6,
-      "social": 6,
-      "romance": 7,
-      "drama": 5
+      "energy": 5,
+      "happiness": 4,
+      "social": 5,
+      "nostalgia": 3,
+      "drama": 6
     },
     "tags": [
       "Station",
       "Goodbye",
-      "Duet"
+      "Two voices"
     ],
-    "why": "A goodbye at the station and a lot of feelings. Catchy and a bit sad."
+    "why": "A goodbye on the platform at Centraal and a lot of feelings. Catchy and a bit wistful."
   },
   {
     "id": "1841540135",
@@ -5596,7 +5596,7 @@
       "energy": 7,
       "happiness": 9,
       "social": 9,
-      "romance": 2,
+      "nostalgia": 1,
       "drama": 4
     },
     "tags": [
@@ -5617,15 +5617,15 @@
       "energy": 6,
       "happiness": 6,
       "social": 5,
-      "romance": 9,
+      "nostalgia": 1,
       "drama": 6
     },
     "tags": [
-      "Crush",
+      "Catchy",
       "Pop",
       "Name drop"
     ],
-    "why": "You can't stop thinking about one person. Catchy and a bit obsessed."
+    "why": "You can't stop humming this all day. Catchy and a bit obsessed."
   },
   {
     "id": "1724840610",
@@ -5638,15 +5638,15 @@
       "energy": 5,
       "happiness": 6,
       "social": 5,
-      "romance": 10,
+      "nostalgia": 2,
       "drama": 5
     },
     "tags": [
       "Trust",
-      "Romantic",
-      "All in"
+      "All in",
+      "Pop"
     ],
-    "why": "You'd follow someone blindly. Romantic and all in."
+    "why": "You'd follow your friends blindly. Loyal and all in."
   },
   {
     "id": "1841541100",
@@ -5656,11 +5656,11 @@
     "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/a2/0d/d6a20dc2-09e8-7fb2-52aa-df17b5eb5364/8718521069698.jpg/600x600bb.jpg",
     "appleMusicUrl": "https://music.apple.com/nl/album/meteoriet/1841541097?i=1841541100&uo=4",
     "traits": {
-      "energy": 7,
+      "energy": 8,
       "happiness": 6,
       "social": 6,
-      "romance": 6,
-      "drama": 6
+      "nostalgia": 1,
+      "drama": 7
     },
     "tags": [
       "Meteor",
@@ -5680,7 +5680,7 @@
       "energy": 10,
       "happiness": 9,
       "social": 10,
-      "romance": 4,
+      "nostalgia": 1,
       "drama": 5
     },
     "tags": [
@@ -5701,7 +5701,7 @@
       "energy": 6,
       "happiness": 10,
       "social": 10,
-      "romance": 2,
+      "nostalgia": 1,
       "drama": 1
     },
     "tags": [
@@ -5722,7 +5722,7 @@
       "energy": 10,
       "happiness": 9,
       "social": 10,
-      "romance": 2,
+      "nostalgia": 1,
       "drama": 5
     },
     "tags": [
@@ -5730,7 +5730,7 @@
       "Party",
       "Hype"
     ],
-    "why": "Afro-beats and a packed dance floor. Hype and fun."
+    "why": "Afrobeats and a packed dance floor. Hype and fun."
   },
   {
     "id": "1735304218",
@@ -5743,15 +5743,15 @@
       "energy": 7,
       "happiness": 9,
       "social": 9,
-      "romance": 6,
+      "nostalgia": 1,
       "drama": 4
     },
     "tags": [
-      "Flirty",
       "Smooth",
-      "Night out"
+      "Night out",
+      "Looking good"
     ],
-    "why": "You're out with the crew and looking good. Smooth and flirty."
+    "why": "You're out with the crew and looking good. Smooth and confident."
   },
   {
     "id": "1451490911",
@@ -5764,15 +5764,15 @@
       "energy": 7,
       "happiness": 6,
       "social": 6,
-      "romance": 7,
+      "nostalgia": 7,
       "drama": 7
     },
     "tags": [
       "Rollercoaster",
       "Ups and downs",
-      "Love"
+      "Throwback"
     ],
-    "why": "Your love life is a rollercoaster right now. Thrilling and a bit dizzy."
+    "why": "Your week is a rollercoaster right now. Thrilling, a bit dizzy and straight from your first party playlist."
   },
   {
     "id": "1746520593",
@@ -5785,7 +5785,7 @@
       "energy": 7,
       "happiness": 7,
       "social": 7,
-      "romance": 4,
+      "nostalgia": 1,
       "drama": 6
     },
     "tags": [
@@ -5806,7 +5806,7 @@
       "energy": 3,
       "happiness": 2,
       "social": 3,
-      "romance": 6,
+      "nostalgia": 7,
       "drama": 6
     },
     "tags": [
@@ -5827,7 +5827,7 @@
       "energy": 9,
       "happiness": 9,
       "social": 9,
-      "romance": 6,
+      "nostalgia": 4,
       "drama": 2
     },
     "tags": [
@@ -5848,15 +5848,15 @@
       "energy": 5,
       "happiness": 7,
       "social": 5,
-      "romance": 10,
+      "nostalgia": 6,
       "drama": 2
     },
     "tags": [
-      "Only you",
       "Smooth",
-      "Love"
+      "Late night",
+      "Mellow"
     ],
-    "why": "Only one person matters to you right now. Smooth and romantic."
+    "why": "Smooth, mellow and a bit dreamy. The perfect song for a late tram ride."
   },
   {
     "id": "1591423775",
@@ -5869,7 +5869,7 @@
       "energy": 7,
       "happiness": 7,
       "social": 7,
-      "romance": 5,
+      "nostalgia": 4,
       "drama": 5
     },
     "tags": [
@@ -5890,15 +5890,15 @@
       "energy": 6,
       "happiness": 7,
       "social": 7,
-      "romance": 7,
+      "nostalgia": 6,
       "drama": 4
     },
     "tags": [
       "Crew",
       "Smooth",
-      "Love"
+      "Throwback"
     ],
-    "why": "The whole crew on one track, smooth and romantic."
+    "why": "The whole crew on one track. Smooth, sunny and a little throwback."
   },
   {
     "id": "1443500161",
@@ -5911,15 +5911,15 @@
       "energy": 7,
       "happiness": 7,
       "social": 7,
-      "romance": 7,
+      "nostalgia": 7,
       "drama": 4
     },
     "tags": [
       "Latin",
-      "Flirty",
-      "Dance"
+      "Dance",
+      "Throwback"
     ],
-    "why": "Flirty Latin vibes and a smooth groove. Danceable and warm."
+    "why": "Latin vibes and a smooth groove straight from an old summer playlist. Danceable and warm."
   },
   {
     "id": "1443499981",
@@ -5932,7 +5932,7 @@
       "energy": 5,
       "happiness": 6,
       "social": 5,
-      "romance": 4,
+      "nostalgia": 7,
       "drama": 5
     },
     "tags": [
@@ -5953,15 +5953,15 @@
       "energy": 5,
       "happiness": 4,
       "social": 4,
-      "romance": 6,
+      "nostalgia": 4,
       "drama": 6
     },
     "tags": [
-      "Over you",
       "Smooth",
-      "Moving on"
+      "Moving on",
+      "Cool"
     ],
-    "why": "You're getting over someone, smoothly. Cool and calm."
+    "why": "You're leaving the old stuff behind, smoothly. Cool and calm."
   },
   {
     "id": "1440868375",
@@ -5974,7 +5974,7 @@
       "energy": 7,
       "happiness": 3,
       "social": 7,
-      "romance": 5,
+      "nostalgia": 7,
       "drama": 7
     },
     "tags": [
@@ -5995,7 +5995,7 @@
       "energy": 7,
       "happiness": 6,
       "social": 7,
-      "romance": 2,
+      "nostalgia": 6,
       "drama": 6
     },
     "tags": [
@@ -6016,7 +6016,7 @@
       "energy": 9,
       "happiness": 3,
       "social": 9,
-      "romance": 1,
+      "nostalgia": 8,
       "drama": 9
     },
     "tags": [
@@ -6037,7 +6037,7 @@
       "energy": 7,
       "happiness": 5,
       "social": 6,
-      "romance": 4,
+      "nostalgia": 8,
       "drama": 6
     },
     "tags": [
@@ -6058,7 +6058,7 @@
       "energy": 7,
       "happiness": 5,
       "social": 7,
-      "romance": 2,
+      "nostalgia": 8,
       "drama": 6
     },
     "tags": [
@@ -6079,7 +6079,7 @@
       "energy": 6,
       "happiness": 3,
       "social": 5,
-      "romance": 6,
+      "nostalgia": 7,
       "drama": 6
     },
     "tags": [
@@ -6100,7 +6100,7 @@
       "energy": 6,
       "happiness": 5,
       "social": 6,
-      "romance": 5,
+      "nostalgia": 7,
       "drama": 5
     },
     "tags": [
@@ -6108,7 +6108,7 @@
       "Anthem",
       "Hopeful"
     ],
-    "why": "You're trying to build a bridge to someone. Hopeful and big."
+    "why": "You're trying to fix things with an old friend. Hopeful and big."
   },
   {
     "id": "1440813222",
@@ -6121,7 +6121,7 @@
       "energy": 7,
       "happiness": 3,
       "social": 6,
-      "romance": 4,
+      "nostalgia": 8,
       "drama": 7
     },
     "tags": [
@@ -6142,12 +6142,12 @@
       "energy": 7,
       "happiness": 3,
       "social": 6,
-      "romance": 4,
+      "nostalgia": 8,
       "drama": 7
     },
     "tags": [
       "Done",
-      "Over it",
+      "Fed up",
       "Rock"
     ],
     "why": "You're officially done with it. Loud and fed up."
@@ -6163,7 +6163,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 6,
-      "romance": 5,
+      "nostalgia": 7,
       "drama": 5
     },
     "tags": [
@@ -6184,7 +6184,7 @@
       "energy": 6,
       "happiness": 6,
       "social": 7,
-      "romance": 2,
+      "nostalgia": 6,
       "drama": 5
     },
     "tags": [
@@ -6205,7 +6205,7 @@
       "energy": 7,
       "happiness": 5,
       "social": 7,
-      "romance": 2,
+      "nostalgia": 7,
       "drama": 7
     },
     "tags": [

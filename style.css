@@ -315,19 +315,36 @@ svg { display: block; }
 /* ---------- QUESTION ---------- */
 .progress {
   width: 100%;
-  height: 16px;
+  display: flex;
+  gap: 4px;
+  margin: -8px 0 14px;
+}
+/* Each segment is a 44px-tall button with a thick bar drawn in the middle */
+.progress-seg {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  padding: 0;
+  background: none;
+  border: 0;
+  display: flex;
+  align-items: center;
+  -webkit-tap-highlight-color: transparent;
+}
+.progress-seg span {
+  display: block;
+  width: 100%;
+  height: 14px;
   background: var(--ink);
   border-radius: 999px;
-  padding: 3px;
-  margin-bottom: 26px;
+  transition: background-color 200ms ease, transform 120ms ease;
 }
-.progress-fill {
-  height: 100%;
-  width: 0;
-  background: var(--yellow);
-  border-radius: 999px;
-  transition: width 300ms ease;
-}
+.progress-seg.is-done span { background: var(--yellow); box-shadow: inset 0 0 0 2px var(--ink); }
+.progress-seg.is-here span { background: var(--pink); box-shadow: inset 0 0 0 2px var(--ink); transform: scaleY(1.25); }
+.progress-seg:disabled { cursor: default; }
+.progress-seg:not(:disabled) { cursor: pointer; }
+.progress-seg:not(:disabled):hover span { transform: scaleY(1.3); }
+.progress-seg:not(:disabled):active span { transform: scaleY(0.9); }
 
 .question-body {
   width: 100%;
@@ -578,6 +595,7 @@ svg { display: block; }
 .debug-answers { list-style: none; padding: 0; margin: 0; }
 .debug-answers li { margin-bottom: 2px; }
 .debug-answers li.is-live { color: var(--yellow); }
+.debug-answers li.is-saved { color: #8f90d9; }
 .debug li.is-pool { color: var(--yellow); }
 .debug li.is-winner { color: var(--pink); font-weight: 700; }
 .debug .debug-note { color: var(--muted); margin: 6px 0 0; }

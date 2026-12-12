@@ -4,93 +4,93 @@
     "resultLabel": "Your song twin for today",
     "questions": [
       {
-        "q": "How did you wake up today?",
+        "q": "Your alarm went off this morning. You...",
         "answers": [
-          { "text": "Before my alarm, like a wellness influencer", "effects": { "energy": 2, "happiness": 2, "drama": -1 } },
-          { "text": "Snoozed 6 times and negotiated with the ceiling", "effects": { "energy": -2, "happiness": -2 } },
-          { "text": "To 47 unread group chat messages", "effects": { "social": 1, "drama": 1 } },
-          { "text": "On the couch, still in last night's outfit", "effects": { "energy": -1, "social": 1, "happiness": 1 } }
+          { "text": "Got up on the first ring and felt superior", "effects": { "energy": 2, "happiness": 1, "drama": -1 } },
+          { "text": "Snoozed 5 times, 9 minutes each", "effects": { "energy": -2, "happiness": -2 } },
+          { "text": "Woke up 2 minutes before it, out of spite", "effects": { "energy": 1, "drama": 2 } },
+          { "text": "Alarm? It's still yesterday for me", "effects": { "social": 1, "energy": -1 } }
         ]
       },
       {
-        "q": "Plans tonight?",
+        "q": "NS says: train delayed 25 minutes. You...",
         "answers": [
-          { "text": "Pre-drinks in someone's tiny kitchen", "effects": { "social": 3, "energy": 1 } },
-          { "text": "Sofa, snacks and a series I've seen 4 times", "effects": { "energy": -2, "social": -2, "happiness": 1 } },
-          { "text": "Somehow said yes to 3 things at once", "effects": { "drama": 2, "energy": 1 } },
-          { "text": "A cute date, outfit already picked", "effects": { "romance": 3, "happiness": 1 } }
+          { "text": "Screenshot it to the group chat with \"lol\"", "effects": { "social": 2, "drama": 1 } },
+          { "text": "Get a stroopwafel and accept your fate", "effects": { "drama": -2, "nostalgia": 1 } },
+          { "text": "Sprint to another platform with zero info", "effects": { "energy": 2, "drama": 1 } },
+          { "text": "Put on my 2016 playlist and stare out the window", "effects": { "nostalgia": 3, "energy": -1, "social": -1 } }
         ]
       },
       {
-        "q": "Your mood as a snack?",
+        "q": "Your phone is at 3%. You...",
         "answers": [
-          { "text": "Sour gummies: sweet but chaotic", "effects": { "drama": 1, "happiness": 1 } },
-          { "text": "Warm stroopwafel: soft and cozy", "effects": { "energy": -2, "social": -1, "romance": 1 } },
-          { "text": "Energy drink, no further questions", "effects": { "energy": 3, "romance": -1 } },
-          { "text": "Plain cracker. Just existing.", "effects": { "energy": -1, "drama": -2, "happiness": -2 } }
+          { "text": "Low power mode and pray", "effects": { "drama": 1, "happiness": -2 } },
+          { "text": "Ask the whole café for a charger", "effects": { "social": 2 } },
+          { "text": "Let it die. Freedom.", "effects": { "drama": -2, "social": -2 } },
+          { "text": "Send \"phone dying\" to the group chat and vanish", "effects": { "drama": 2 } }
         ]
       },
       {
-        "q": "What's the weather doing?",
+        "q": "First sunny day of the year. You're...",
         "answers": [
-          { "text": "Sun's out, every terrace is full", "effects": { "happiness": 3, "social": 1 } },
-          { "text": "Classic Dutch drizzle, sideways", "effects": { "happiness": -2, "energy": -1 } },
-          { "text": "A storm so dramatic it needs a soundtrack", "effects": { "drama": 2, "energy": 1 } },
-          { "text": "No idea, the curtains are still closed", "effects": { "social": -2, "drama": -1 } }
+          { "text": "On a terrace by noon with the whole squad", "effects": { "social": 2, "happiness": 3 } },
+          { "text": "In shorts already, even though it's 14 degrees", "effects": { "energy": 2, "drama": 1, "nostalgia": -1 } },
+          { "text": "Inside. The sun is too much commitment.", "effects": { "energy": -2, "social": -2 } },
+          { "text": "Instantly back in childhood summer holiday mode", "effects": { "nostalgia": 2, "happiness": 1 } }
         ]
       },
       {
-        "q": "What's for dinner?",
+        "q": "Quick Albert Heijn run. What's in your basket?",
         "answers": [
-          { "text": "Kapsalon at 2am", "effects": { "social": 1, "energy": 1, "romance": -2 } },
-          { "text": "Pasta for two, candles optional", "effects": { "romance": 2, "happiness": 1 } },
-          { "text": "One egg and whatever's left in the fridge", "effects": { "happiness": -2, "social": -1 } },
-          { "text": "Bitterballen at the borrel", "effects": { "social": 2, "romance": -1 } }
+          { "text": "The new limited-edition flavour from TikTok", "effects": { "nostalgia": -3 } },
+          { "text": "Kinder chocolate, like it's 2008", "effects": { "nostalgia": 3, "happiness": 1 } },
+          { "text": "A meal deal and a protein shake", "effects": { "energy": 1, "nostalgia": -2, "social": -1 } },
+          { "text": "Chips for the whole group, obviously", "effects": { "social": 1, "happiness": 1 } }
         ]
       },
       {
-        "q": "Battery level right now?",
+        "q": "Cycling to school or work and it starts pouring. You...",
         "answers": [
-          { "text": "120%. I could run a marathon (I won't)", "effects": { "energy": 3, "happiness": 1 } },
-          { "text": "62%, functioning", "effects": { "energy": 1, "drama": -1 } },
-          { "text": "15%, low power mode on", "effects": { "energy": -2, "happiness": -2 } },
-          { "text": "1%, speaking only in voice notes", "effects": { "energy": -2, "social": 1 } }
+          { "text": "Hood up, headphones in, starring in my own music video", "effects": { "drama": 2, "social": -2 } },
+          { "text": "Rain pants on. Dutch and proud.", "effects": { "drama": -2, "energy": 1 } },
+          { "text": "Turn around and work from home", "effects": { "energy": -2, "social": -1 } },
+          { "text": "Scream-laugh with the stranger next to you at the red light", "effects": { "social": 1, "happiness": 2, "energy": 1 } }
         ]
       },
       {
-        "q": "Your crush just liked your story. You...",
+        "q": "What's in your headphones right now?",
         "answers": [
-          { "text": "Screenshot it to the group chat. Instantly.", "effects": { "social": 2, "romance": 1 } },
-          { "text": "Draft 11 replies, send none", "effects": { "romance": 2, "energy": -1 } },
-          { "text": "Play it cool, then scream into a pillow", "effects": { "romance": 1, "drama": 1, "happiness": 1 } },
-          { "text": "What crush? I'm busy being iconic", "effects": { "romance": -3, "happiness": 1 } }
+          { "text": "Whatever came out this Friday", "effects": { "nostalgia": -3 } },
+          { "text": "The playlist I made in high school", "effects": { "nostalgia": 3 } },
+          { "text": "A podcast I'll forget in 10 minutes", "effects": { "energy": -1, "social": -1, "drama": -1 } },
+          { "text": "Voice notes from the group chat", "effects": { "social": 1, "drama": 1 } }
         ]
       },
       {
-        "q": "Soundtrack for the bike ride?",
+        "q": "Weekend plans so far?",
         "answers": [
-          { "text": "Something LOUD, headwind be damned", "effects": { "energy": 2, "drama": 1 } },
-          { "text": "Moody songs, staring at canals like it's a music video", "effects": { "energy": -2, "romance": 1, "happiness": -2 } },
-          { "text": "Friends' voice notes at 2x speed", "effects": { "social": 1, "romance": -1 } },
-          { "text": "Nothing. Just me and my bike bell.", "effects": { "drama": -3, "social": -1 } }
+          { "text": "Brunch, party, afterparty. All booked.", "effects": { "energy": 2, "social": 2 } },
+          { "text": "Sunday dinner at my parents' (they're cooking)", "effects": { "nostalgia": 1, "happiness": 1, "drama": -1 } },
+          { "text": "Nothing. Glorious, empty nothing.", "effects": { "energy": -2, "social": -1, "drama": -2 } },
+          { "text": "Three plans that will all get cancelled by Thursday", "effects": { "drama": 1, "happiness": -2 } }
         ]
       },
       {
-        "q": "If today was a movie, it's a...",
+        "q": "Your vibe today in one Dutch word?",
         "answers": [
-          { "text": "Rom-com. The meet-cute is coming.", "effects": { "romance": 3, "happiness": 1 } },
-          { "text": "Action movie. I'm late for everything.", "effects": { "energy": 3, "romance": -1 } },
-          { "text": "Slow indie film. Nothing happens. It's beautiful.", "effects": { "energy": -2, "drama": -3, "social": -1 } },
-          { "text": "Reality show. None of this is scripted.", "effects": { "drama": 3 } }
+          { "text": "Gezellig", "effects": { "social": 1, "happiness": 2 } },
+          { "text": "Moe", "effects": { "energy": -2, "happiness": -2 } },
+          { "text": "Lekker bezig", "effects": { "energy": 2, "drama": -1, "nostalgia": -1 } },
+          { "text": "Chaos", "effects": { "drama": 3, "energy": 1 } }
         ]
       },
       {
-        "q": "Text the group chat one word.",
+        "q": "Last photo on your phone?",
         "answers": [
-          { "text": "TONIGHT??", "effects": { "social": 2, "energy": 2, "romance": -1 } },
-          { "text": "lunch?", "effects": { "happiness": 1, "drama": -1 } },
-          { "text": "GOSSIP. Call me.", "effects": { "drama": 3, "social": 1 } },
-          { "text": "brb hibernating", "effects": { "social": -2, "energy": -2 } }
+          { "text": "A meme saved for the group chat", "effects": { "nostalgia": -2, "happiness": 1 } },
+          { "text": "A blurry party pic from last night", "effects": { "social": 2, "energy": 1, "nostalgia": -1 } },
+          { "text": "An old photo from 2012 that popped up in Memories", "effects": { "nostalgia": 3, "happiness": 1 } },
+          { "text": "The NS departure board. For evidence.", "effects": { "drama": 1, "happiness": -2 } }
         ]
       }
     ]
@@ -100,93 +100,93 @@
     "resultLabel": "Your personality twin",
     "questions": [
       {
-        "q": "At a party you're...",
+        "q": "In the friend group, you're...",
         "answers": [
-          { "text": "On the table by 11pm", "effects": { "energy": 3, "drama": 1, "social": 1 } },
-          { "text": "In the kitchen, deep talks with a stranger", "effects": { "social": 1, "energy": -1, "romance": 1 } },
-          { "text": "Petting the host's cat", "effects": { "social": -2, "drama": -1 } },
-          { "text": "On the aux. Nobody asked.", "effects": { "drama": 2, "energy": 1 } }
+          { "text": "The planner with a shared calendar", "effects": { "drama": -2, "social": 1, "nostalgia": -1 } },
+          { "text": "Always 15 minutes late, with snacks as an apology", "effects": { "drama": 2, "happiness": 1 } },
+          { "text": "The one who leaves without saying bye", "effects": { "social": -2, "energy": -1 } },
+          { "text": "The one who says \"one more drink\" and means five", "effects": { "energy": 2, "social": 2, "drama": 1 } }
         ]
       },
       {
-        "q": "Your texting style?",
+        "q": "Your group chat habit?",
         "answers": [
-          { "text": "9 messages in a row, one thought each", "effects": { "drama": 2, "social": 1 } },
-          { "text": "4-minute voice notes, podcast style", "effects": { "social": 2, "energy": 1 } },
-          { "text": "Replies in 3–5 business days", "effects": { "social": -2, "happiness": -1 } },
-          { "text": "Only memes, no words", "effects": { "social": 1, "drama": -1, "romance": -1 } }
+          { "text": "30 messages while everyone's asleep", "effects": { "drama": 2, "nostalgia": -1 } },
+          { "text": "A thumbs up on everything", "effects": { "drama": -2, "social": -1 } },
+          { "text": "Bringing back a meme from 2015", "effects": { "nostalgia": 2, "happiness": 1 } },
+          { "text": "Muted, but secretly reading everything", "effects": { "social": -2, "drama": 1 } }
         ]
       },
       {
-        "q": "Group chat drama kicks off. You...",
+        "q": "Your role in the family group chat?",
         "answers": [
-          { "text": "Grab popcorn and read in silence", "effects": { "social": -1, "happiness": 1 } },
-          { "text": "Fix it like the group mom", "effects": { "drama": -2, "social": 1 } },
-          { "text": "Mute it and go to bed", "effects": { "energy": -2, "drama": -3, "happiness": -1 } },
-          { "text": "Accidentally become the main character", "effects": { "drama": 3, "social": 1 } }
+          { "text": "Tech support for everyone. Again.", "effects": { "energy": 1, "drama": -1, "nostalgia": -1 } },
+          { "text": "Posting old baby pictures of my siblings", "effects": { "nostalgia": 2, "drama": 1 } },
+          { "text": "Replying \"haha\" to my dad's jokes out of kindness", "effects": { "happiness": 3, "drama": -2 } },
+          { "text": "Muted since 2019", "effects": { "social": -2, "happiness": -2 } }
         ]
       },
       {
-        "q": "How do you flirt?",
+        "q": "Birthday visit, everyone in a circle. You...",
         "answers": [
-          { "text": "Shoot my shot. Zero shame.", "effects": { "romance": 3, "energy": 1 } },
-          { "text": "Send memes until they get the hint", "effects": { "romance": 1, "social": -1 } },
-          { "text": "Stare across the room for 3 months", "effects": { "romance": 1, "energy": -2, "drama": 1 } },
-          { "text": "Flirt? I only roast people.", "effects": { "romance": -3, "happiness": -2, "social": 1 } }
+          { "text": "Congratulate every single person, Dutch style", "effects": { "social": 2, "drama": -1 } },
+          { "text": "Guard the cheese cubes like your life depends on it", "effects": { "happiness": 2, "social": -1 } },
+          { "text": "Tell the same childhood story as every year", "effects": { "nostalgia": 2, "social": 1 } },
+          { "text": "Plan your escape for 21:30 sharp", "effects": { "social": -2, "happiness": -2 } }
         ]
       },
       {
-        "q": "Cringiest first date you'd survive?",
+        "q": "Your Sunday reset looks like...",
         "answers": [
-          { "text": "Mini golf, and I'm way too competitive", "effects": { "energy": 2, "drama": 1, "romance": -2 } },
-          { "text": "Picnic in the rain, still cute", "effects": { "romance": 2, "happiness": 1 } },
-          { "text": "Their whole friend group tags along", "effects": { "social": 2, "romance": -2, "drama": 1 } },
-          { "text": "Movie night with one very long silence", "effects": { "energy": -2, "happiness": -2 } }
+          { "text": "A long run and a green smoothie", "effects": { "energy": 2, "nostalgia": -2 } },
+          { "text": "Rewatching a show I've seen 6 times", "effects": { "nostalgia": 1, "energy": -2, "social": -1 } },
+          { "text": "Clean room, week planned, feeling like a CEO", "effects": { "drama": -2, "happiness": 1 } },
+          { "text": "On the couch, gossiping about Saturday", "effects": { "drama": 2, "energy": -1 } }
         ]
       },
       {
-        "q": "Your friends call you...",
+        "q": "Your all-time comfort food?",
         "answers": [
-          { "text": "The sunshine", "effects": { "happiness": 3, "social": 1 } },
-          { "text": "The chaos", "effects": { "drama": 3, "energy": 2 } },
-          { "text": "The one with the spreadsheet", "effects": { "drama": -3, "romance": -1 } },
-          { "text": "The mysterious one", "effects": { "social": -2, "happiness": -2, "drama": 1 } }
+          { "text": "Pancakes the way grandma made them", "effects": { "nostalgia": 3, "happiness": 1 } },
+          { "text": "Whatever's trending on TikTok this week", "effects": { "nostalgia": -3 } },
+          { "text": "Fries with way too much mayo at 2am", "effects": { "energy": 1, "social": 1, "drama": 1 } },
+          { "text": "A plain cheese sandwich. Every day. No notes.", "effects": { "drama": -2, "happiness": -1 } }
         ]
       },
       {
-        "q": "Ideal Saturday?",
+        "q": "Group project at school or work. You...",
         "answers": [
-          { "text": "Festival. Wristband stays on for a week.", "effects": { "energy": 3, "social": 2 } },
-          { "text": "Brunch, then a 3-hour nap", "effects": { "energy": -2, "happiness": 1 } },
-          { "text": "Thrifting alone with headphones in", "effects": { "social": -2, "happiness": 1 } },
-          { "text": "A picnic with someone cute", "effects": { "romance": 2, "energy": -1, "drama": -1 } }
+          { "text": "Do everything the night before on energy drinks", "effects": { "energy": 2, "drama": 2, "happiness": -1 } },
+          { "text": "Make a colour-coded plan on day one", "effects": { "drama": -2, "happiness": 1 } },
+          { "text": "Bring the vibes and the snacks", "effects": { "social": 2, "happiness": 2 } },
+          { "text": "Quietly do your part and disappear", "effects": { "social": -2, "energy": -1 } }
         ]
       },
       {
-        "q": "Karaoke night. You...",
+        "q": "How do you text?",
         "answers": [
-          { "text": "Hog the mic, zero shame", "effects": { "energy": 2, "social": 1 } },
-          { "text": "Duet with your crush, voice crack included", "effects": { "romance": 2, "happiness": 1 } },
-          { "text": "Hype everyone from the back", "effects": { "happiness": 2, "social": 1, "drama": -1 } },
-          { "text": "Say you'll sing, then hide in the bathroom", "effects": { "social": -2, "happiness": -1 } }
+          { "text": "ALL CAPS WHEN EXCITED, SO ALWAYS", "effects": { "energy": 1, "happiness": 1, "nostalgia": -1 } },
+          { "text": "Full sentences. Full stops. Like a letter.", "effects": { "nostalgia": 1, "drama": -1 } },
+          { "text": "Voice notes, minimum 3 minutes", "effects": { "social": 2, "drama": 1 } },
+          { "text": "One-word replies that sound angry but aren't", "effects": { "happiness": -2, "drama": 1 } }
         ]
       },
       {
-        "q": "Pick a slightly useless superpower.",
+        "q": "Best part of a Dutch summer?",
         "answers": [
-          { "text": "Always find the best spot at a festival", "effects": { "social": 2 } },
-          { "text": "Know who's typing in the group chat", "effects": { "drama": 2, "social": 1 } },
-          { "text": "Your bike never gets stolen", "effects": { "happiness": 1, "drama": -2 } },
-          { "text": "Any crush texts back within 5 minutes", "effects": { "romance": 3 } }
+          { "text": "Koningsdag, orange from head to toe", "effects": { "social": 3, "energy": 2 } },
+          { "text": "Camping trips, just like when you were a kid", "effects": { "nostalgia": 2, "social": 1 } },
+          { "text": "A festival every single weekend", "effects": { "energy": 3, "nostalgia": -2 } },
+          { "text": "The three warm days, spent inside with a fan", "effects": { "energy": -2, "happiness": -2 } }
         ]
       },
       {
-        "q": "Your life motto?",
+        "q": "Your phone screen time?",
         "answers": [
-          { "text": "Go big or go home (then go out again)", "effects": { "energy": 2, "social": 1, "romance": -1 } },
-          { "text": "Good vibes only", "effects": { "happiness": 3, "drama": -1 } },
-          { "text": "Plans are just suggestions", "effects": { "drama": 1, "energy": 1 } },
-          { "text": "Sorry, I have plans (with my bed)", "effects": { "social": -2, "energy": -2 } }
+          { "text": "9 hours, all group chats", "effects": { "social": 2, "nostalgia": -1 } },
+          { "text": "2 hours. I'm basically a monk.", "effects": { "drama": -2, "nostalgia": -1 } },
+          { "text": "Mostly scrolling through old photos", "effects": { "nostalgia": 2 } },
+          { "text": "No idea, my phone is always at 3%", "effects": { "drama": 2, "energy": -1 } }
         ]
       }
     ]

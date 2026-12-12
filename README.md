@@ -40,7 +40,8 @@ trait scores and the 5 closest songs.
 
 ## How the scoring works
 
-1. You start with 5 out of 10 on each trait: energy, happiness, social, romance, drama.
+1. You start with 5 out of 10 on each trait: energy, happiness, social, nostalgia, drama.
+   (Nostalgia: 0 = brand-new, fresh, of-the-moment; 10 = throwback, childhood, "remember when".)
 2. Every answer nudges a few traits up or down (between -3 and +3). On each question you
    can pick 1 or 2 answers. With 2 answers, the app uses the **average** of their effects,
    so picking two never counts double. Traits stay between 0 and 10.
@@ -65,7 +66,7 @@ trait scores and the 5 closest songs.
    again and it picks up where it stopped. Use `--fresh` to start from zero.
 3. Songs that were already in `songs.json` keep their scores. New songs get
    `"traits": null`; the app skips those until they're scored.
-4. Give each new song `traits` (energy, happiness, social, romance, drama, each 0–10),
+4. Give each new song `traits` (energy, happiness, social, nostalgia, drama, each 0–10),
    three `tags` and a `why` text. Describe the vibe in your own words, never use lyrics.
 5. Run `node scripts/check-balance.js` to see if the new songs make the quiz lopsided.
 

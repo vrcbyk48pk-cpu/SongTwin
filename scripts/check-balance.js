@@ -25,7 +25,7 @@ const songs = require(path.join(ROOT, 'data', 'songs.json')).filter((s) => s.tra
 const modes = require(path.join(ROOT, 'data', 'questions.json'));
 
 // ---------- same rules as app.js ----------
-const TRAITS = ['energy', 'happiness', 'social', 'romance', 'drama'];
+const TRAITS = ['energy', 'happiness', 'social', 'nostalgia', 'drama'];
 const START_VALUE = 5;
 const MIN = 0;
 const MAX = 10;
@@ -153,7 +153,7 @@ function report(modeKey) {
     for (const x of list.slice(0, max)) console.log(`   ${lpad(x.w, 5)}  ${pad(traitStr(x.s.traits), 22)} ${label(x.s)}`);
     if (list.length > max) console.log(`   ... and ${list.length - max} more`);
   };
-  if (never.length) { console.log('NEVER WIN  (wins, traits E H S R D, song)'); show(never); console.log(); }
+  if (never.length) { console.log('NEVER WIN  (wins, traits E H S N D, song)'); show(never); console.log(); }
   if (rare.length) { console.log('ALMOST NEVER WIN'); show(rare, 10); console.log(); }
   if (often.length) { console.log('WIN WAY TOO OFTEN'); show(often); console.log(); }
 
