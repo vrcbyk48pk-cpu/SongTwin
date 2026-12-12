@@ -1,0 +1,13 @@
+# Node stuff (only used by the scripts in /scripts)
+node_modules/
+npm-debug.log*
+
+# Temporary progress file written by scripts/fetch-songs.js while it runs
+scripts/.cache/
+
+# Editor and OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

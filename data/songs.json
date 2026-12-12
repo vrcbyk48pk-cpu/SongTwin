@@ -1,0 +1,112 @@
+[
+  {
+    "id": "demo-1",
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "album": "Hot Fuss",
+    "artworkUrl": "",
+    "appleMusicUrl": "",
+    "traits": { "energy": 9, "happiness": 4, "social": 10, "romance": 6, "drama": 9 },
+    "tags": ["High energy", "Group mood", "Very dramatic"],
+    "why": "It's 1am, everyone is arm in arm and screaming at the ceiling. You feel everything at full volume and you want company while you do it."
+  },
+  {
+    "id": "demo-2",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "album": "After Hours",
+    "artworkUrl": "",
+    "appleMusicUrl": "",
+    "traits": { "energy": 8, "happiness": 6, "social": 7, "romance": 6, "drama": 6 },
+    "tags": ["Night drive", "Fast pace", "A bit of longing"],
+    "why": "Windows down, city lights flying past. You've got places to be and somebody on your mind, and honestly you're enjoying both."
+  },
+  {
+    "id": "demo-3",
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "album": "Endless Summer Vacation",
+    "artworkUrl": "",
+    "appleMusicUrl": "",
+    "traits": { "energy": 5, "happiness": 8, "social": 4, "romance": 3, "drama": 4 },
+    "tags": ["Self-love", "Feeling good", "Unbothered"],
+    "why": "You took yourself on a date and it went great. Who needs anyone when you've got good skin, good snacks and good vibes?"
+  },
+  {
+    "id": "demo-4",
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "album": "SOUR",
+    "artworkUrl": "",
+    "appleMusicUrl": "",
+    "traits": { "energy": 2, "happiness": 1, "social": 2, "romance": 8, "drama": 8 },
+    "tags": ["Heartbroken", "Alone time", "Big feelings"],
+    "why": "You're in the car, parked, not going anywhere. Just you, your thoughts and a slightly too dramatic stare out the window."
+  },
+  {
+    "id": "demo-5",
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "album": "Future Nostalgia",
+    "artworkUrl": "",
+    "appleMusicUrl": "",
+    "traits": { "energy": 8, "happiness": 9, "social": 7, "romance": 7, "drama": 3 },
+    "tags": ["Dance floor", "On a high", "Flirty"],
+    "why": "You're glowing and everyone can tell. Light on your feet, a little flirty, and the night is only getting better."
+  },
+  {
+    "id": "demo-6",
+    "title": "HUMBLE.",
+    "artist": "Kendrick Lamar",
+    "album": "DAMN.",
+    "artworkUrl": "",
+    "appleMusicUrl": "",
+    "traits": { "energy": 8, "happiness": 6, "social": 6, "romance": 0, "drama": 7 },
+    "tags": ["Confident", "No love songs", "Hard hitting"],
+    "why": "You walked in and the room noticed. No time for romance today, you're too busy being the main event."
+  },
+  {
+    "id": "demo-7",
+    "title": "Kill Bill",
+    "artist": "SZA",
+    "album": "SOS",
+    "artworkUrl": "",
+    "appleMusicUrl": "",
+    "traits": { "energy": 5, "happiness": 4, "social": 4, "romance": 6, "drama": 9 },
+    "tags": ["Petty", "Chaotic", "Smooth on the outside"],
+    "why": "You seem calm, but there's a whole plot twist going on in your head. Smiling sweetly, thinking about your ex a bit too much."
+  },
+  {
+    "id": "demo-8",
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "album": "Harry's House",
+    "artworkUrl": "",
+    "appleMusicUrl": "",
+    "traits": { "energy": 6, "happiness": 5, "social": 5, "romance": 4, "drama": 4 },
+    "tags": ["Bittersweet", "Easy groove", "Missing the old days"],
+    "why": "Things are fine, mostly. You're dancing in the kitchen but also a little nostalgic for how things used to be."
+  },
+  {
+    "id": "demo-9",
+    "title": "Zoutelande",
+    "artist": "BLØF",
+    "album": "Aan",
+    "artworkUrl": "",
+    "appleMusicUrl": "",
+    "traits": { "energy": 4, "happiness": 7, "social": 6, "romance": 8, "drama": 2 },
+    "tags": ["Beach day", "Cosy love", "Sing-along"],
+    "why": "A windy Dutch beach, a hoodie, and your favourite person next to you. Nothing fancy, and that's exactly the point."
+  },
+  {
+    "id": "demo-10",
+    "title": "Espresso",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet",
+    "artworkUrl": "",
+    "appleMusicUrl": "",
+    "traits": { "energy": 6, "happiness": 9, "social": 6, "romance": 6, "drama": 4 },
+    "tags": ["Cheeky", "Summer mood", "Too cool"],
+    "why": "You're the snack and you know it. Sunglasses on, iced coffee in hand, and someone is definitely thinking about you right now."
+  }
+]

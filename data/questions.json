@@ -1,0 +1,194 @@
+{
+  "today": {
+    "name": "Twin for today",
+    "resultLabel": "Your song twin for today",
+    "questions": [
+      { "q": "How much did you sleep?", "answers": [
+        { "text": "8+ hours, glowing", "effects": { "energy": 2, "happiness": 2 } },
+        { "text": "6-ish, functioning", "effects": { "energy": -1 } },
+        { "text": "3. Don't talk to me", "effects": { "energy": -2, "happiness": -1, "drama": 1 } },
+        { "text": "Haven't slept yet", "effects": { "energy": 1, "social": 2, "drama": 2 } }
+      ]},
+      { "q": "Plans tonight?", "answers": [
+        { "text": "Going OUT out", "effects": { "energy": 3, "social": 2 } },
+        { "text": "Dinner with the besties", "effects": { "social": 2, "happiness": 1 } },
+        { "text": "Date night", "effects": { "romance": 3 } },
+        { "text": "Bed by 10, no regrets", "effects": { "energy": -2, "social": -2 } }
+      ]},
+      { "q": "Mood right now?", "answers": [
+        { "text": "Main character", "effects": { "drama": 2, "happiness": 1 } },
+        { "text": "Soft and cozy", "effects": { "energy": -2, "romance": 1 } },
+        { "text": "Low-key sad", "effects": { "happiness": -3 } },
+        { "text": "Chaotic good", "effects": { "energy": 2, "drama": 2 } }
+      ]},
+      { "q": "What's the weather doing?", "answers": [
+        { "text": "Sunny, finally", "effects": { "happiness": 2, "energy": 1 } },
+        { "text": "Grey Dutch drizzle", "effects": { "happiness": -1, "energy": -1 } },
+        { "text": "Storm, sideways rain", "effects": { "drama": 2 } },
+        { "text": "No idea, haven't been outside", "effects": { "social": -2 } }
+      ]},
+      { "q": "What's for dinner?", "answers": [
+        { "text": "Kapsalon at 3am", "effects": { "social": 1, "drama": 1, "energy": 1 } },
+        { "text": "Homemade pasta for two", "effects": { "romance": 2, "happiness": 1 } },
+        { "text": "Cereal over the sink", "effects": { "happiness": -1, "social": -1 } },
+        { "text": "Bitterballen at the borrel", "effects": { "social": 2, "happiness": 1 } }
+      ]},
+      { "q": "Energy level, 1 to 10?", "answers": [
+        { "text": "11, two coffees deep", "effects": { "energy": 3 } },
+        { "text": "A solid 7", "effects": { "energy": 1, "happiness": 1 } },
+        { "text": "4, battery saver mode", "effects": { "energy": -2 } },
+        { "text": "I'm a puddle", "effects": { "energy": -3, "drama": 1 } }
+      ]},
+      { "q": "Someone texts \"you up?\" You...", "answers": [
+        { "text": "Already putting shoes on", "effects": { "social": 2, "drama": 1, "energy": 1 } },
+        { "text": "Depends who it is", "effects": { "romance": 3 } },
+        { "text": "Leave it on read", "effects": { "social": -2, "drama": 1 } },
+        { "text": "Phone's on do not disturb", "effects": { "social": -1, "energy": -1 } }
+      ]},
+      { "q": "Soundtrack for the bike ride?", "answers": [
+        { "text": "Something LOUD", "effects": { "energy": 2, "drama": 1 } },
+        { "text": "Sad songs, obviously", "effects": { "happiness": -2, "romance": 1 } },
+        { "text": "Voice notes from friends", "effects": { "social": 2 } },
+        { "text": "Just wind and rain", "effects": { "energy": -1, "happiness": -1 } }
+      ]},
+      { "q": "Best thing today so far?", "answers": [
+        { "text": "A cute text", "effects": { "romance": 2, "happiness": 1 } },
+        { "text": "Nothing yet, give it time", "effects": { "happiness": -1 } },
+        { "text": "The group chat is on fire", "effects": { "social": 2, "drama": 1 } },
+        { "text": "Free coffee", "effects": { "happiness": 2 } }
+      ]},
+      { "q": "How's the to-do list?", "answers": [
+        { "text": "Crushed it", "effects": { "happiness": 2, "energy": 1 } },
+        { "text": "What list?", "effects": { "drama": -1, "energy": -1 } },
+        { "text": "On fire. Literally.", "effects": { "drama": 3 } },
+        { "text": "Moved it to tomorrow", "effects": { "energy": -2, "happiness": 1 } }
+      ]},
+      { "q": "Outfit today?", "answers": [
+        { "text": "Full fit, I want to be seen", "effects": { "drama": 2, "social": 1 } },
+        { "text": "Hoodie and sweatpants", "effects": { "energy": -2 } },
+        { "text": "Date-ready, just in case", "effects": { "romance": 2 } },
+        { "text": "Festival leftovers", "effects": { "energy": 2, "social": 1 } }
+      ]},
+      { "q": "If today was a movie, it's a...", "answers": [
+        { "text": "Rom-com", "effects": { "romance": 3, "happiness": 1 } },
+        { "text": "Action movie", "effects": { "energy": 3, "drama": 1 } },
+        { "text": "Indie film, nothing happens", "effects": { "energy": -2, "drama": -2 } },
+        { "text": "Reality TV", "effects": { "drama": 3, "social": 1 } }
+      ]},
+      { "q": "Who are you seeing today?", "answers": [
+        { "text": "The whole squad", "effects": { "social": 3 } },
+        { "text": "My crush, hopefully", "effects": { "romance": 2, "drama": 1 } },
+        { "text": "Nobody, and I love it", "effects": { "social": -3, "happiness": 1 } },
+        { "text": "My mom", "effects": { "happiness": 1, "drama": -1 } }
+      ]},
+      { "q": "Perfect end to the night?", "answers": [
+        { "text": "Dancing till the lights come on", "effects": { "energy": 3, "social": 2 } },
+        { "text": "Deep talks on the balcony", "effects": { "romance": 1, "energy": -1, "drama": 1 } },
+        { "text": "Netflix and a blanket", "effects": { "energy": -2, "social": -2 } },
+        { "text": "A little cry, then sleep", "effects": { "happiness": -2, "drama": 1 } }
+      ]},
+      { "q": "Text the group chat one word.", "answers": [
+        { "text": "TONIGHT?", "effects": { "social": 2, "energy": 2 } },
+        { "text": "help", "effects": { "drama": 2, "happiness": -1 } },
+        { "text": "love you guys", "effects": { "happiness": 2, "romance": 1 } },
+        { "text": "...", "effects": { "social": -2 } }
+      ]}
+    ]
+  },
+  "personality": {
+    "name": "Your personality twin",
+    "resultLabel": "Your personality twin",
+    "questions": [
+      { "q": "At a party you're...", "answers": [
+        { "text": "On the table, obviously", "effects": { "energy": 3, "drama": 2 } },
+        { "text": "In the kitchen, deep talks", "effects": { "social": 1, "energy": -1, "romance": 1 } },
+        { "text": "Petting the host's cat", "effects": { "social": -2 } },
+        { "text": "The one who knows everyone", "effects": { "social": 3 } }
+      ]},
+      { "q": "Your texting style?", "answers": [
+        { "text": "15 messages in a row", "effects": { "drama": 2, "social": 1 } },
+        { "text": "4-minute voice notes", "effects": { "social": 2, "energy": 1 } },
+        { "text": "Reply in 3–5 business days", "effects": { "social": -2 } },
+        { "text": "Just a thumbs up", "effects": { "drama": -2, "social": -1 } }
+      ]},
+      { "q": "Drama in the group chat. You...", "answers": [
+        { "text": "Grab popcorn", "effects": { "drama": 2, "happiness": 1 } },
+        { "text": "Fix it, like a mom", "effects": { "drama": -2, "social": 1 } },
+        { "text": "Mute it", "effects": { "social": -2, "drama": -1 } },
+        { "text": "I AM the drama", "effects": { "drama": 3 } }
+      ]},
+      { "q": "Your love life is...", "answers": [
+        { "text": "A rom-com in progress", "effects": { "romance": 3, "happiness": 1 } },
+        { "text": "A situationship mess", "effects": { "romance": 1, "drama": 2 } },
+        { "text": "Healing era", "effects": { "happiness": -2, "romance": -1 } },
+        { "text": "Love? I love my friends", "effects": { "romance": -3, "social": 2 } }
+      ]},
+      { "q": "Friends call you...", "answers": [
+        { "text": "The sunshine", "effects": { "happiness": 3 } },
+        { "text": "The chaos", "effects": { "drama": 2, "energy": 2 } },
+        { "text": "The therapist", "effects": { "energy": -1, "drama": -2 } },
+        { "text": "The mysterious one", "effects": { "social": -2, "drama": 1 } }
+      ]},
+      { "q": "Ideal Saturday?", "answers": [
+        { "text": "Festival, all day", "effects": { "energy": 3, "social": 2 } },
+        { "text": "Brunch, then a nap", "effects": { "energy": -2, "happiness": 1 } },
+        { "text": "Long walk, alone", "effects": { "social": -2, "energy": -1 } },
+        { "text": "Spa day with my person", "effects": { "romance": 2, "energy": -1 } }
+      ]},
+      { "q": "When you're sad you...", "answers": [
+        { "text": "Blast sad songs and cry", "effects": { "happiness": -2, "drama": 2 } },
+        { "text": "Call a friend right away", "effects": { "social": 2 } },
+        { "text": "Hit the gym", "effects": { "energy": 2 } },
+        { "text": "Pretend it's all fine", "effects": { "happiness": 1, "drama": -1 } }
+      ]},
+      { "q": "Your ex texts. You...", "answers": [
+        { "text": "Screenshot to the group chat", "effects": { "social": 2, "drama": 2 } },
+        { "text": "Reply. Regret. Repeat.", "effects": { "romance": 2, "drama": 2, "happiness": -1 } },
+        { "text": "Block, no hesitation", "effects": { "romance": -2, "drama": 1 } },
+        { "text": "Wish them well. Genuinely.", "effects": { "drama": -2, "happiness": 1 } }
+      ]},
+      { "q": "Pick a superpower.", "answers": [
+        { "text": "Teleport to any party", "effects": { "social": 2, "energy": 2 } },
+        { "text": "Read minds", "effects": { "drama": 2 } },
+        { "text": "Invisibility", "effects": { "social": -3 } },
+        { "text": "Make anyone fall for me", "effects": { "romance": 3 } }
+      ]},
+      { "q": "You at karaoke?", "answers": [
+        { "text": "Mic hog, zero shame", "effects": { "energy": 2, "social": 2, "drama": 1 } },
+        { "text": "Duet with my crush", "effects": { "romance": 2, "social": 1 } },
+        { "text": "Hyping everyone else", "effects": { "happiness": 2, "social": 1 } },
+        { "text": "I'm not going", "effects": { "social": -2, "energy": -1 } }
+      ]},
+      { "q": "Your room is...", "answers": [
+        { "text": "Clean and calm", "effects": { "drama": -2, "energy": -1 } },
+        { "text": "Chaos, but I know where stuff is", "effects": { "drama": 1, "energy": 1 } },
+        { "text": "Fairy lights and candles", "effects": { "romance": 2 } },
+        { "text": "Basically a club", "effects": { "energy": 2, "social": 1 } }
+      ]},
+      { "q": "Biggest red flag?", "answers": [
+        { "text": "Doesn't dance", "effects": { "energy": 2 } },
+        { "text": "Hates rom-coms", "effects": { "romance": 2 } },
+        { "text": "Too much drama", "effects": { "drama": -2 } },
+        { "text": "Never texts back", "effects": { "social": 1, "drama": 1 } }
+      ]},
+      { "q": "Your lock screen?", "answers": [
+        { "text": "Me and the besties", "effects": { "social": 2, "happiness": 1 } },
+        { "text": "My partner", "effects": { "romance": 3 } },
+        { "text": "Moody aesthetic", "effects": { "happiness": -2, "drama": 1 } },
+        { "text": "The default one", "effects": { "drama": -2, "energy": -1 } }
+      ]},
+      { "q": "After a breakup you...", "answers": [
+        { "text": "New haircut, new me", "effects": { "drama": 2, "energy": 1 } },
+        { "text": "Same sad song, 80 times", "effects": { "happiness": -3, "romance": 1 } },
+        { "text": "Night out with the crew", "effects": { "social": 2, "energy": 2 } },
+        { "text": "Journal and heal", "effects": { "energy": -2, "drama": -1 } }
+      ]},
+      { "q": "Your life motto?", "answers": [
+        { "text": "Go big or go home", "effects": { "energy": 2, "drama": 2 } },
+        { "text": "Good vibes only", "effects": { "happiness": 3 } },
+        { "text": "Love wins", "effects": { "romance": 2, "happiness": 1 } },
+        { "text": "Let me be", "effects": { "social": -2, "energy": -1 } }
+      ]}
+    ]
+  }
+}
