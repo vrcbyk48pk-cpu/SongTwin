@@ -7,15 +7,17 @@
  * Options:  --players 20000   how many fake players per mode (default 10000)
  *           --two 0.4         chance a player picks 2 answers instead of 1 (default 0.4)
  *           --seed 42         same seed = same results every run
+ *           --bonus 3         theme bonus to test (default: THEME_BONUS from app.js)
  *
  * It plays the quiz with random answers, exactly like app.js scores it
  * (pick 1 or 2 answers, average their effects, start at 5, clamp 0–10,
- *  Manhattan distance, random pick from top 3),
+ *  Manhattan distance minus the theme bonus, random pick from the top 5),
  * then reports:
  *   1. songs that never or almost never win
  *   2. songs that win way too often
  *   3. traits that the answers push up or down much more than the others
  *   4. win share per genre and per decade (vs. their share of the catalog)
+ *   4b. win share per number of themes a song has, and per theme
  *   5. suggestions for fixes
  */
 'use strict';
@@ -24,13 +26,18 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const songs = require(path.join(ROOT, 'data', 'songs.json')).filter((s) => s.traits);
 const modes = require(path.join(ROOT, 'data', 'questions.json'));
+const themeList = require(path.join(ROOT, 'data', 'themes.json')).themes;
+const fs = require('fs');
 
 // ---------- same rules as app.js ----------
 const TRAITS = ['energy', 'happiness', 'social', 'nostalgia', 'drama'];
 const START_VALUE = 5;
 const MIN = 0;
 const MAX = 10;
-const PICK_FROM_TOP = 3;
+// read the settings straight from app.js, so this check always matches the app
+const appJs = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
+const setting = (name) => Number((appJs.match(new RegExp(`const ${name} = ([0-9.]+)`)) || [])[1]);
+const PICK_FROM_TOP = setting('PICK_FROM_TOP');
 const clamp = (n) => Math.min(MAX, Math.max(MIN, n));
 const distance = (a, b) => TRAITS.reduce((sum, t) => sum + Math.abs(a[t] - b[t]), 0);
 
@@ -43,6 +50,10 @@ function arg(name, fallback) {
 const PLAYERS = arg('--players', Math.max(10000, songs.length * 20));
 const SEED = arg('--seed', 12345);
 const TWO_PICK_CHANCE = arg('--two', 0.4);
+const THEME_BONUS = arg('--bonus', setting('THEME_BONUS'));
+// themes as numbers, for speed
+const themeIndex = new Map(themeList.map((t, i) => [t.id, i]));
+const songThemes = songs.map((s) => (s.themes || []).map((t) => themeIndex.get(t)).filter((i) => i !== undefined));
 
 // "never" = 0 wins, "almost never" = under 25% of a fair share, "too often" = over 3x a fair share
 const RARE_FACTOR = 0.25;
@@ -75,9 +86,10 @@ function averageEffects(question, answerIndexes) {
   return total;
 }
 
-/** A random player: picks 1 answer, or sometimes 2 different ones. */
+/** A random player: picks 1 answer, or sometimes 2 different ones. Also counts their themes. */
 function playOnce(questions, random) {
   const traits = Object.fromEntries(TRAITS.map((t) => [t, START_VALUE]));
+  const themeCounts = new Array(themeList.length).fill(0);
   for (const q of questions) {
     const n = q.answers.length;
     const first = Math.floor(random() * n);
@@ -86,15 +98,19 @@ function playOnce(questions, random) {
     for (const [t, change] of Object.entries(averageEffects(q, picked))) {
       traits[t] = clamp(traits[t] + change);
     }
+    for (const i of picked) for (const t of q.answers[i].themes || []) themeCounts[themeIndex.get(t)]++;
   }
-  return traits;
+  return { traits, themeCounts };
 }
 
-function pickWinner(traits, random) {
-  // keep only the closest few while walking the list once (faster than sorting 1000+ songs)
+/** Same as rankSongs() in app.js: vibe distance minus THEME_BONUS per shared theme (with counts). */
+function pickWinner({ traits, themeCounts }, random) {
+  // keep only the best few while walking the list once (faster than sorting 1000+ songs)
   const pool = [];
   for (let i = 0; i < songs.length; i++) {
-    const d = distance(traits, songs[i].traits);
+    let bonus = 0;
+    for (const t of songThemes[i]) bonus += themeCounts[t];
+    const d = distance(traits, songs[i].traits) - THEME_BONUS * bonus;
     if (pool.length < PICK_FROM_TOP || d < pool[pool.length - 1].d) {
       pool.push({ i, d });
       pool.sort((x, y) => x.d - y.d);
@@ -128,6 +144,39 @@ function shareTable(title, wins, keyOf) {
   return list.filter((r) => r.songs >= MIN_GROUP && (r.ratio > OVER_SHARE || r.ratio < UNDER_SHARE));
 }
 
+/**
+ * Per theme: how many answers in this mode carry it, how many songs have it,
+ * and how often songs with that theme win compared to their share of the catalog.
+ * Flags a theme that answers use but no song has (it can never give a bonus),
+ * and themes whose songs win far too often or too rarely.
+ */
+function themeTable(modeKey, wins) {
+  const total = wins.reduce((a, b) => a + b, 0);
+  const inAnswers = {};
+  for (const q of modes[modeKey].questions) for (const a of q.answers) {
+    const list = a.themes || [];
+    if (list.length < 1 || list.length > 2) console.warn(`  Answer should have 1-2 themes: ${a.text}`);
+    for (const t of list) {
+      if (!themeIndex.has(t)) console.warn(`  Unknown theme "${t}" in: ${a.text}`);
+      inAnswers[t] = (inAnswers[t] || 0) + 1;
+    }
+  }
+  const rows = themeList.map((th) => {
+    let n = 0; let w = 0;
+    songs.forEach((s, i) => { if ((s.themes || []).includes(th.id)) { n++; w += wins[i]; } });
+    const ratio = n ? (w / total) / (n / songs.length) : 0;
+    let flag = '';
+    if (inAnswers[th.id] && !n) flag = 'is in answers but no song has it, so it never gives a bonus';
+    else if (n >= MIN_GROUP && inAnswers[th.id] && ratio > 2.5) flag = `songs win ${ratio.toFixed(2)}x their share (theme is in ${inAnswers[th.id]} answers, only ${n} songs)`;
+    return { id: th.id, answers: inAnswers[th.id] || 0, songs: n, ratio, flag };
+  }).sort((a, b) => b.ratio - a.ratio);
+  console.log('\nTHEMES  (answers in this mode that carry it, songs that have it, win ratio of those songs)');
+  for (const r of rows) {
+    console.log(`   ${pad(r.id, 16)}${lpad(r.answers, 3)} answers ${lpad(r.songs, 5)} songs   ${r.songs ? r.ratio.toFixed(2) : '  - '}${r.flag ? '  <-- ' + r.flag : ''}`);
+  }
+  return rows;
+}
+
 const mean = (xs) => xs.reduce((a, b) => a + b, 0) / xs.length;
 const stdev = (xs) => { const m = mean(xs); return Math.sqrt(mean(xs.map((x) => (x - m) ** 2))); };
 const pct = (n, total) => `${((n / total) * 100).toFixed(2)}%`;
@@ -142,13 +191,16 @@ function simulate(modeKey) {
   const random = makeRandom(SEED);
   const wins = new Array(songs.length).fill(0);
   const finals = Object.fromEntries(TRAITS.map((t) => [t, []]));
+  let sharedWins = 0; // players whose song shares at least one theme with them
 
   for (let p = 0; p < PLAYERS; p++) {
-    const traits = playOnce(questions, random);
-    for (const t of TRAITS) finals[t].push(traits[t]);
-    wins[pickWinner(traits, random)]++;
+    const player = playOnce(questions, random);
+    for (const t of TRAITS) finals[t].push(player.traits[t]);
+    const w = pickWinner(player, random);
+    wins[w]++;
+    if (songThemes[w].some((t) => player.themeCounts[t] > 0)) sharedWins++;
   }
-  return { wins, finals };
+  return { wins, finals, sharedWins };
 }
 
 // ---------- 3: how hard do the answers push each trait? ----------
@@ -169,12 +221,13 @@ function effectStats(modeKey) {
 // ---------- report ----------
 function report(modeKey) {
   const fair = PLAYERS / songs.length;
-  const { wins, finals } = simulate(modeKey);
+  const { wins, finals, sharedWins } = simulate(modeKey);
   const stats = effectStats(modeKey);
 
   console.log(`\n${'='.repeat(70)}\nMODE: ${modes[modeKey].name}  (${PLAYERS} random players, ${modes[modeKey].questions.length} questions, ${songs.length} songs)`);
   console.log(`Players pick 2 answers ${Math.round(TWO_PICK_CHANCE * 100)}% of the time (effects averaged).`);
-  console.log(`A fair share would be about ${fair.toFixed(1)} wins per song.\n`);
+  console.log(`A fair share would be about ${fair.toFixed(1)} wins per song.`);
+  console.log(`Theme bonus ${THEME_BONUS}: ${pct(sharedWins, PLAYERS)} of players get a song that shares at least one theme with their answers.\n`);
 
   // Songs that (almost) never win
   const order = wins.map((w, i) => ({ w, s: songs[i] })).sort((a, b) => a.w - b.w);
@@ -209,6 +262,8 @@ function report(modeKey) {
 
   const badGenres = shareTable('WIN SHARE PER GENRE', wins, groupOf);
   const badDecades = shareTable('WIN SHARE PER DECADE', wins, decadeOf);
+  const badCounts = shareTable('WIN SHARE BY NUMBER OF THEMES', wins, (s) => `${(s.themes || []).length} themes`);
+  const themeRows = themeTable(modeKey, wins);
 
   // Suggestions
   const tips = [];
@@ -265,13 +320,19 @@ function report(modeKey) {
   if (!tips.length) console.log('   Looks balanced. Nothing to fix.');
   for (const tip of tips) console.log(`   - ${tip}`);
 
-  return { never: never.length, rare: rare.length, often: often.length, winnersCount, genres: badGenres.length, decades: badDecades.length };
+  for (const g of badCounts) {
+    tips.push(`Songs with ${g.k} win ${g.ratio.toFixed(2)}x their share. ` +
+      (g.ratio > 1 ? 'Themes count too much: try a smaller THEME_BONUS.' : 'Themes count too much against them: try a smaller THEME_BONUS, or give more answers fitting themes.'));
+  }
+  for (const r of themeRows.filter((x) => x.flag)) tips.push(`Theme "${r.id}" ${r.flag}.`);
+
+  return { never: never.length, rare: rare.length, often: often.length, winnersCount, shared: sharedWins / PLAYERS, genres: badGenres.length, decades: badDecades.length, themeCounts: badCounts.length, themes: themeRows.filter((x) => x.flag).length };
 }
 
 const summary = Object.keys(modes).map((m) => ({ mode: m, ...report(m) }));
 console.log(`\n${'='.repeat(70)}\nSUMMARY`);
 for (const s of summary) {
-  console.log(`   ${pad(s.mode, 12)} winners ${s.winnersCount}/${songs.length}   never ${s.never}   almost never ${s.rare}   too often ${s.often}   genres off ${s.genres}   decades off ${s.decades}`);
+  console.log(`   ${pad(s.mode, 12)} winners ${s.winnersCount}/${songs.length}   theme match ${(s.shared * 100).toFixed(0)}%   never ${s.never}   almost never ${s.rare}   too often ${s.often}   genres off ${s.genres}   decades off ${s.decades}   theme-count groups off ${s.themeCounts}   themes off ${s.themes}`);
 }
 console.log('\nNote: random players answer without a personality, so they cluster in the middle.');
 console.log('Real players answer more consistently and reach the edges more often.');

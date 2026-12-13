@@ -12,7 +12,9 @@
   const START_VALUE = 5;   // every trait starts in the middle
   const MIN = 0;
   const MAX = 10;
-  const PICK_FROM_TOP = 3; // pick randomly among the 3 closest songs
+  const THEME_BONUS = 0.25;// points taken off a song's score for every theme you share with it
+  const PICK_FROM_TOP = 5; // pick randomly among the 5 best scores
+  const SEEN_KEY = 'songtwin-seen'; // songs you already got this session (sessionStorage)
   const MAX_PICKS = 2;     // you may choose 1 or 2 answers per question
 
   const DEBUG = new URLSearchParams(location.search).get('debug') === '1';
@@ -21,12 +23,14 @@
   const state = {
     songs: [],
     modes: {},
+    themes: {},     // theme id -> { label, phrase } from data/themes.json
     mode: null,     // "today" or "personality"
     answers: [],    // saved picks per question, e.g. [[0], [1, 3], [], ...] (oldest pick first)
     index: 0,       // the question you're looking at right now
     reached: 0,     // furthest question you've opened (so you can jump forward again)
     pool: [],
     winner: null,
+    why: '',        // the generated "Why it's you" text
     friendView: false, // true when someone opened a shared result link
     card: null,        // promise of the share picture for the current result
   };
@@ -106,11 +110,54 @@
     return TRAITS.reduce((sum, t) => sum + Math.abs(a[t] - b[t]), 0);
   }
 
-  /** All songs, sorted from closest to furthest. */
-  function rankSongs(traits) {
+  /** Every answer you picked so far (only questions that count), as answer objects. */
+  function pickedAnswers(mode = state.mode, upTo = state.index, answers = state.answers) {
+    const questions = state.modes[mode]?.questions || [];
+    const list = [];
+    answers.slice(0, upTo).forEach((picks, qIndex) => {
+      for (const i of picks || []) if (questions[qIndex]?.answers[i]) list.push(questions[qIndex].answers[i]);
+    });
+    return list;
+  }
+
+  /** Your themes with a count: a theme picked twice counts twice. e.g. { summer: 2, food: 1 } */
+  function playerThemes(picks) {
+    const counts = {};
+    for (const answer of picks) for (const t of answer.themes || []) counts[t] = (counts[t] || 0) + 1;
+    return counts;
+  }
+
+  /**
+   * Score every song and sort, best first.
+   *   vibe   = Manhattan distance on the 5 traits (lower = more alike)
+   *   bonus  = for each of the song's themes, how many times you picked it
+   *   score  = vibe - THEME_BONUS x bonus   (lowest score wins)
+   */
+  function rankSongs(traits, themeCounts = {}) {
     return state.songs
-      .map((song) => ({ song, d: distance(traits, song.traits) }))
-      .sort((x, y) => x.d - y.d);
+      .map((song) => {
+        const d = distance(traits, song.traits);
+        const shared = (song.themes || []).filter((t) => themeCounts[t]);
+        const bonus = shared.reduce((sum, t) => sum + themeCounts[t], 0);
+        return { song, d, shared, bonus, score: d - THEME_BONUS * bonus };
+      })
+      .sort((x, y) => x.score - y.score || x.d - y.d);
+  }
+
+  /** Songs you already got this session (so "Try again" gives you something new). */
+  function seenSongs() {
+    try { return JSON.parse(sessionStorage.getItem(SEEN_KEY)) || []; } catch { return []; }
+  }
+  function markSeen(id) {
+    const seen = seenSongs().filter((x) => x !== id);
+    seen.push(id);
+    try { sessionStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch { /* private mode: fine */ }
+  }
+
+  /** The "Why it's you" text, built from what you actually picked. */
+  function writeWhy(song, picks) {
+    if (!window.SongTwinWhy) return '';
+    return window.SongTwinWhy.write({ song, picks, themeInfo: state.themes });
   }
 
   // ---------- Screens ----------
@@ -266,6 +313,7 @@
     state.reached = 0;
     state.winner = null;
     state.pool = [];
+    state.why = '';
     leaveFriendView();
     renderQuestion();
     show('question');
@@ -274,10 +322,16 @@
   // ---------- Result ----------
   function finish() {
     const traits = computeTraits();
-    const ranking = rankSongs(traits);
-    state.pool = ranking.slice(0, PICK_FROM_TOP);
+    const picks = pickedAnswers();
+    const ranking = rankSongs(traits, playerThemes(picks));
+    // skip songs you already got this session (unless you've somehow seen them all)
+    const seen = new Set(seenSongs());
+    const fresh = ranking.filter((r) => !seen.has(r.song.id));
+    state.pool = (fresh.length ? fresh : ranking).slice(0, PICK_FROM_TOP);
     const choice = state.pool[Math.floor(Math.random() * state.pool.length)];
     state.winner = choice.song;
+    markSeen(choice.song.id);
+    state.why = writeWhy(choice.song, picks);
     renderResult(choice.song);
     show('result');
   }
@@ -307,10 +361,11 @@
     $('#r-own').hidden = !state.friendView;
     // start drawing the share picture right away, so it's ready when Share is tapped
     // (phones only allow sharing straight after a tap, there's no time to wait)
-    state.card = state.friendView || !window.SongTwinCard ? null : window.SongTwinCard.draw(song, 'My song twin');
+    const why = state.why || writeWhy(song, []);
+    state.card = state.friendView || !window.SongTwinCard ? null : window.SongTwinCard.draw({ ...song, why }, 'My song twin');
     $('#r-title').textContent = song.title;
     $('#r-artist').textContent = song.artist;
-    $('#r-why').textContent = song.why;
+    $('#r-why').textContent = why;
     $('#r-tags').replaceChildren(...(song.tags || []).map((t) => el('li', {}, t)));
 
     const cover = $('#r-cover');
@@ -343,9 +398,21 @@
   // so friends only saw the start screen. Now Share sends a PICTURE of your result,
   // and "Copy result link" copies a link that opens your exact result card.
 
-  /** Link to this exact result: ?r=<songId>&m=<mode> */
+  /**
+   * Link to this exact result: ?r=<songId>&m=<mode>&a=<answers>
+   * a = one letter per question, which answers you picked (so the friend sees the same
+   * "Why it's you" text). Each letter is a number 1-15: A=1, B=2, C=4, D=8, added up.
+   */
   function resultUrl(song = state.winner) {
-    return `${location.origin}${location.pathname}?r=${encodeURIComponent(song.id)}&m=${encodeURIComponent(state.mode)}`;
+    const a = state.answers.map((picks) => (picks || []).reduce((n, i) => n | (1 << i), 0).toString(16)).join('');
+    return `${location.origin}${location.pathname}?r=${encodeURIComponent(song.id)}&m=${encodeURIComponent(state.mode)}&a=${a}`;
+  }
+
+  /** Turn the a=... code back into picks per question. Bad codes give no picks. */
+  function decodeAnswers(code, mode) {
+    const questions = state.modes[mode]?.questions || [];
+    if (!code || !/^[0-9a-f]+$/.test(code) || code.length !== questions.length) return [];
+    return [...code].map((ch) => [0, 1, 2, 3].filter((i) => parseInt(ch, 16) & (1 << i)));
   }
 
   function fileName(song) {
@@ -369,7 +436,7 @@
     const button = $('#r-share');
     button.disabled = true;
     try {
-      if (!state.card && window.SongTwinCard) state.card = window.SongTwinCard.draw(song, 'My song twin');
+      if (!state.card && window.SongTwinCard) state.card = window.SongTwinCard.draw({ ...song, why: state.why }, 'My song twin');
       const { blob } = await state.card;
       const file = new File([blob], fileName(song), { type: 'image/png' });
       const text = `My song twin is ${song.title} by ${song.artist}`;
@@ -410,6 +477,8 @@
     state.mode = mode;
     state.winner = song;
     state.friendView = true;
+    const answers = decodeAnswers(params.get('a'), mode);
+    state.why = writeWhy(song, pickedAnswers(mode, answers.length, answers));
     renderResult(song);
     show('result');
     return true;
@@ -422,6 +491,7 @@
     const params = new URLSearchParams(location.search);
     params.delete('r');
     params.delete('m');
+    params.delete('a');
     const query = params.toString();
     history.replaceState(null, '', location.pathname + (query ? `?${query}` : ''));
   }
@@ -485,7 +555,8 @@
     }
 
     const traits = computeTraits();
-    const ranking = rankSongs(traits).slice(0, 5);
+    const themeCounts = playerThemes(pickedAnswers());
+    const ranking = rankSongs(traits, themeCounts).slice(0, PICK_FROM_TOP);
     const poolIds = new Set(state.pool.map((r) => r.song.id));
     const onResult = !$('#screen-result').hidden && state.winner;
 
@@ -511,8 +582,17 @@
       else if (picks.length) answerItems.push(answerLine(qi, picks, 'saved'));
     });
 
+    const themeLine = Object.entries(themeCounts)
+      .sort((a, b) => b[1] - a[1])
+      .map(([t, n]) => `${state.themes[t]?.label || t} ×${n}`)
+      .join(', ') || 'none yet';
+
     const items = ranking.map((r) => {
-      const li = el('li', {}, `${r.song.title} – ${r.song.artist}  d=${fmt(r.d)}`);
+      const shared = r.shared.map((t) => `${t} ×${themeCounts[t]}`).join(', ') || 'no shared themes';
+      const li = el('li', {},
+        `${r.song.title} – ${r.song.artist}`,
+        el('br'),
+        el('small', {}, `vibe ${fmt(r.d)} − ${THEME_BONUS}×${r.bonus} (${shared}) = ${fmt(r.score)}`));
       if (onResult && poolIds.has(r.song.id)) li.classList.add('is-pool');
       if (onResult && r.song.id === state.winner.id) li.classList.add('is-winner');
       return li;
@@ -526,12 +606,15 @@
       el('ul', { className: 'debug-answers' }, ...answerItems),
       el('p', { className: 'debug-note' }, 'Yellow = this question (counts after Next). Grey = saved answers further on, counted once you pass them again.'),
       el('hr'),
-      el('h4', {}, 'Closest songs'),
+      el('h4', {}, 'Your themes'),
+      el('p', { className: 'debug-note' }, themeLine),
+      el('hr'),
+      el('h4', {}, `Best ${PICK_FROM_TOP} scores`),
       el('ol', {}, ...items),
       el('p', { className: 'debug-note' },
         onResult
-          ? 'Yellow = top 3 pool, pink = the random pick.'
-          : 'd = distance (lower is closer).')
+          ? `Yellow = top ${PICK_FROM_TOP} pool (songs seen this session are skipped), pink = the random pick.`
+          : `score = vibe distance − ${THEME_BONUS} per shared theme. Lowest wins.`)
     );
   }
 
@@ -561,10 +644,12 @@
   async function init() {
     bindEvents();
     try {
-      const [songs, modes] = await Promise.all([
+      const [songs, modes, themes] = await Promise.all([
         loadJSON('data/songs.json'),
         loadJSON('data/questions.json'),
+        loadJSON('data/themes.json'),
       ]);
+      state.themes = Object.fromEntries(themes.themes.map((t) => [t.id, t]));
       state.songs = songs.filter((s) => s.traits); // skip songs that aren't scored yet
       state.modes = modes;
       openSharedResult();

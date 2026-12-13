@@ -186,6 +186,7 @@ function toSong(t, entry, group) {
     group,
     traits: entry.traits,
     tags: entry.tags || [],
+    themes: entry.themes || [],
     why: entry.why || '',
   };
 }
