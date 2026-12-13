@@ -9,14 +9,14 @@
           {"text":"Before the alarm, like a hero","effects":{"energy":2,"happiness":1,"drama":-1},"themes":["mornings","confidence"],"recap":"waking up before the alarm"},
           {"text":"Alarm, snooze, alarm, snooze","effects":{"energy":-1,"drama":1},"themes":["mornings"],"recap":"the snooze-button loop"},
           {"text":"Fine, honestly. Normal wake-up.","effects":{"drama":-1},"themes":["chilling"],"recap":"a perfectly normal wake-up"},
-          {"text":"Still tired. Send help.","effects":{"energy":-3,"happiness":-2,"drama":2},"themes":["staying-in"],"recap":"waking up still tired"}
+          {"text":"Still tired. Send help.","effects":{"energy":-3},"themes":["staying-in"],"recap":"waking up still tired"}
         ]
       },
       {
         "q": "Breakfast?",
         "answers": [
           {"text":"Never heard of her","effects":{"happiness":-1,"drama":2},"themes":["busy","rebel"],"recap":"skipping breakfast"},
-          {"text":"Coffee counts as breakfast","effects":{"energy":1,"happiness":-1,"drama":1},"themes":["busy"],"recap":"coffee as breakfast"},
+          {"text":"Coffee counts as breakfast","effects":{"energy":1},"themes":["busy"],"recap":"coffee as breakfast"},
           {"text":"Whatever I grab on my way out","effects":{"energy":1,"social":1},"themes":["busy","city"],"recap":"grabbing whatever on the way out"},
           {"text":"Full breakfast, I'm a functioning adult","effects":{"happiness":2,"drama":-1},"themes":["food","mornings"],"recap":"a proper breakfast"}
         ]
@@ -27,7 +27,7 @@
           {"text":"Fully charged, let's go","effects":{"energy":4,"social":1},"themes":["confidence","adventure"],"recap":"being fully charged"},
           {"text":"Normal human amount","effects":{"drama":-1},"themes":["chilling"],"recap":"a normal amount of energy"},
           {"text":"Running on snacks and willpower","effects":{"energy":-1,"drama":1},"themes":["busy","food"],"recap":"running on snacks and willpower"},
-          {"text":"Phone-at-2% energy","effects":{"energy":-3,"happiness":-1,"social":-1},"themes":["doing-nothing","staying-in"],"recap":"running on 2% energy"}
+          {"text":"Phone-at-2% energy","effects":{"energy":-3,"social":-1},"themes":["doing-nothing","staying-in"],"recap":"running on 2% energy"}
         ]
       },
       {
@@ -54,7 +54,7 @@
           {"text":"Coffee number two (or three)","effects":{"energy":1,"happiness":-1,"drama":1},"themes":["busy"],"recap":"another coffee"},
           {"text":"Snack. Obviously. Immediately.","effects":{"happiness":1},"themes":["food"],"recap":"an emergency snack"},
           {"text":"Go for a little walk","effects":{"energy":1,"drama":-1},"themes":["nature","freedom"],"recap":"a little walk"},
-          {"text":"Stare into the distance, buffering","effects":{"energy":-2,"happiness":-1,"social":-1},"themes":["daydreaming"],"recap":"staring into the distance"}
+          {"text":"Stare into the distance, buffering","effects":{"energy":-2,"social":-1},"themes":["daydreaming"],"recap":"staring into the distance"}
         ]
       },
       {
@@ -71,7 +71,7 @@
         "answers": [
           {"text":"Cooking something proper, chef mode","effects":{"energy":1,"happiness":2,"drama":-1},"themes":["food","home"],"recap":"cooking something proper"},
           {"text":"The usual. It works, why change","effects":{"nostalgia":2,"drama":-1},"themes":["home"],"recap":"your trusty usual dinner"},
-          {"text":"Takeaway. I've earned it.","effects":{"happiness":1,"social":-1,"drama":1},"themes":["staying-in","celebrating"],"recap":"takeaway because you earned it"},
+          {"text":"Takeaway. I've earned it.","effects":{"happiness":1,"social":-1},"themes":["staying-in","celebrating"],"recap":"takeaway because you earned it"},
           {"text":"Trying somewhere new","effects":{"energy":1,"social":2,"nostalgia":-2},"themes":["city","adventure"],"recap":"trying somewhere new"}
         ]
       },
@@ -89,7 +89,7 @@
         "answers": [
           {"text":"Early. Like ten. Proudly.","effects":{"energy":-1,"happiness":1,"drama":-2},"themes":["home"],"recap":"an early bedtime"},
           {"text":"Midnight-ish, like a normal person","effects":{"drama":-1},"themes":["chilling"],"recap":"a normal-ish bedtime"},
-          {"text":"'One more episode' (three episodes)","effects":{"energy":-1,"social":-1,"drama":1},"themes":["late-nights","staying-in"],"recap":"one more episode (three episodes)"},
+          {"text":"'One more episode' (three episodes)","effects":{"energy":-1,"social":-1},"themes":["late-nights","staying-in"],"recap":"one more episode (three episodes)"},
           {"text":"Who knows. The night is young.","effects":{"energy":2,"social":2,"drama":1},"themes":["late-nights","freedom"],"recap":"a night that's still young"}
         ]
       }
@@ -103,7 +103,7 @@
         "q": "Your morning routine, honestly?",
         "answers": [
           {"text":"Same routine every day, like clockwork","effects":{"social":-1,"nostalgia":1,"drama":-2},"themes":["mornings","home"],"recap":"the same routine every day"},
-          {"text":"Snooze until it's an emergency","effects":{"energy":-1,"happiness":-1,"drama":3},"themes":["busy","rebel"],"recap":"snoozing until it's an emergency"},
+          {"text":"Snooze until it's an emergency","effects":{"energy":-1,"drama":3},"themes":["busy","rebel"],"recap":"snoozing until it's an emergency"},
           {"text":"Depends on the day, I improvise","effects":{"social":1,"nostalgia":-1},"themes":["freedom","adventure"],"recap":"improvising your mornings"},
           {"text":"Up early and weirdly cheerful","effects":{"energy":1,"happiness":2,"drama":-1},"themes":["mornings","confidence"],"recap":"being weirdly cheerful in the morning"}
         ]
@@ -140,7 +140,7 @@
         "answers": [
           {"text":"Fill it immediately, can't sit still","effects":{"energy":2,"social":3},"themes":["adventure","busy"],"recap":"filling a free day immediately"},
           {"text":"Sleep in, then see what happens","effects":{"energy":-1,"drama":-1},"themes":["weekend","chilling"],"recap":"sleeping in on a free day"},
-          {"text":"Long walk, headphones in, main character","effects":{"happiness":-1,"social":-2,"drama":1},"themes":["nature","main-character"],"recap":"a long walk with headphones in"},
+          {"text":"Long walk, headphones in, main character","effects":{"social":-2,"drama":1},"themes":["nature","main-character"],"recap":"a long walk with headphones in"},
           {"text":"Couch. Snacks. Not moving. Bliss.","effects":{"energy":-3,"happiness":1,"social":-1},"themes":["staying-in","doing-nothing"],"recap":"a couch-and-snacks day"}
         ]
       },
@@ -148,7 +148,7 @@
         "q": "Running late. You...",
         "answers": [
           {"text":"Late? Never. I'm always early.","effects":{"drama":-2},"themes":["confidence"],"recap":"always being early"},
-          {"text":"Text 'on my way' from the shower","effects":{"happiness":-1,"drama":2},"themes":["rebel","busy"],"recap":"texting 'on my way' from the shower"},
+          {"text":"Text 'on my way' from the shower","effects":{"drama":2},"themes":["rebel","busy"],"recap":"texting 'on my way' from the shower"},
           {"text":"A bit late, very calm about it","effects":{"energy":-1,"drama":-1},"themes":["chilling","freedom"],"recap":"being calmly a little late"},
           {"text":"Sprinting. Every. Single. Time.","effects":{"energy":2,"happiness":-1,"drama":1},"themes":["busy","city"],"recap":"sprinting every time"}
         ]
