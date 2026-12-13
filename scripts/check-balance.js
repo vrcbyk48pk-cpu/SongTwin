@@ -4,7 +4,7 @@
  * Checks whether the quiz is fair: does every song have a chance to win?
  *
  * Run it from the project folder:  node scripts/check-balance.js
- * Options:  --players 20000   how many fake players per mode (default 10000)
+ * Options:  --players 20000   how many fake players per mode (default 100000)
  *           --two 0.4         chance a player picks 2 answers instead of 1 (default 0.4)
  *           --seed 42         same seed = same results every run
  *           --bonus 3         theme bonus to test (default: THEME_BONUS from app.js)
@@ -46,8 +46,8 @@ function arg(name, fallback) {
   const i = process.argv.indexOf(name);
   return i > -1 ? Number(process.argv[i + 1]) : fallback;
 }
-// more songs need more players for a fair test: at least 20 per song
-const PLAYERS = arg('--players', Math.max(10000, songs.length * 20));
+// 100,000 players per mode: enough to tell songs that are just unlucky apart from songs that can't win
+const PLAYERS = arg('--players', Math.max(100000, songs.length * 20));
 const SEED = arg('--seed', 12345);
 const TWO_PICK_CHANCE = arg('--two', 0.4);
 const THEME_BONUS = arg('--bonus', setting('THEME_BONUS'));
@@ -243,7 +243,7 @@ function report(modeKey) {
     for (const x of list.slice(0, max)) console.log(`   ${lpad(x.w, 5)}  ${pad(traitStr(x.s.traits), 22)} ${label(x.s)}`);
     if (list.length > max) console.log(`   ... and ${list.length - max} more`);
   };
-  if (never.length) { console.log('NEVER WIN  (wins, traits E H S N D, song)'); show(never); console.log(); }
+  if (never.length) { console.log('NEVER WIN  (wins, traits E H S N D, song)'); show(never, 40); console.log(); }
   if (rare.length) { console.log('ALMOST NEVER WIN'); show(rare, 10); console.log(); }
   if (often.length) { console.log('WIN WAY TOO OFTEN'); show(often); console.log(); }
 

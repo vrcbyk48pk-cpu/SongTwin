@@ -9,7 +9,7 @@
           {"text":"Before the alarm, like a hero","effects":{"energy":2,"happiness":1,"drama":-1},"themes":["mornings","confidence"],"recap":"waking up before the alarm"},
           {"text":"Alarm, snooze, alarm, snooze","effects":{"energy":-1,"drama":1},"themes":["mornings"],"recap":"the snooze-button loop"},
           {"text":"Fine, honestly. Normal wake-up.","effects":{"drama":-1},"themes":["chilling"],"recap":"a perfectly normal wake-up"},
-          {"text":"Still tired. Send help.","effects":{"energy":-2,"happiness":-2,"drama":1},"themes":["staying-in"],"recap":"waking up still tired"}
+          {"text":"Still tired. Send help.","effects":{"energy":-3,"happiness":-2,"drama":2},"themes":["staying-in"],"recap":"waking up still tired"}
         ]
       },
       {
@@ -24,17 +24,17 @@
       {
         "q": "Current energy level?",
         "answers": [
-          {"text":"Fully charged, let's go","effects":{"energy":3,"social":1},"themes":["confidence","adventure"],"recap":"being fully charged"},
+          {"text":"Fully charged, let's go","effects":{"energy":4,"social":1},"themes":["confidence","adventure"],"recap":"being fully charged"},
           {"text":"Normal human amount","effects":{"drama":-1},"themes":["chilling"],"recap":"a normal amount of energy"},
           {"text":"Running on snacks and willpower","effects":{"energy":-1,"drama":1},"themes":["busy","food"],"recap":"running on snacks and willpower"},
-          {"text":"Phone-at-2% energy","effects":{"energy":-2,"happiness":-1,"social":-1},"themes":["doing-nothing","staying-in"],"recap":"running on 2% energy"}
+          {"text":"Phone-at-2% energy","effects":{"energy":-3,"happiness":-1,"social":-1},"themes":["doing-nothing","staying-in"],"recap":"running on 2% energy"}
         ]
       },
       {
         "q": "The weather today is...",
         "answers": [
-          {"text":"Sunny! Everyone act normal","effects":{"happiness":3,"social":2,"drama":-1},"themes":["summer"],"recap":"a sunny day"},
-          {"text":"Grey drizzle. Very Dutch of it.","effects":{"happiness":-2,"social":-1,"drama":1},"themes":["rain"],"recap":"grey Dutch drizzle"},
+          {"text":"Sunny! Everyone act normal","effects":{"happiness":4,"social":2,"drama":-1},"themes":["summer"],"recap":"a sunny day"},
+          {"text":"Grey drizzle. Very Dutch of it.","effects":{"happiness":-3,"social":-1,"drama":1},"themes":["rain"],"recap":"grey Dutch drizzle"},
           {"text":"Cold. Where's my big coat?","effects":{"energy":-1,"happiness":-1,"social":-1},"themes":["winter"],"recap":"big-coat weather"},
           {"text":"No idea, I haven't been outside","effects":{"energy":-1,"social":-2},"themes":["staying-in","home"],"recap":"not even checking the weather"}
         ]
@@ -42,8 +42,8 @@
       {
         "q": "What's in your headphones today?",
         "answers": [
-          {"text":"The new album everyone's talking about","effects":{"energy":1,"nostalgia":-3},"themes":["music"],"recap":"the new album everyone's talking about"},
-          {"text":"The classics. Old favourites never miss.","effects":{"happiness":1,"nostalgia":3},"themes":["music","growing-up"],"recap":"your old favourites"},
+          {"text":"The new album everyone's talking about","effects":{"energy":1,"nostalgia":-4},"themes":["music"],"recap":"the new album everyone's talking about"},
+          {"text":"The classics. Old favourites never miss.","effects":{"happiness":1,"nostalgia":4},"themes":["music","growing-up"],"recap":"your old favourites"},
           {"text":"One song on repeat. Don't judge.","effects":{"nostalgia":-2,"drama":1},"themes":["music","daydreaming"],"recap":"one song on repeat"},
           {"text":"A podcast, or just silence","effects":{"energy":-1,"social":-1,"drama":-1},"themes":["chilling"],"recap":"a podcast or silence"}
         ]
@@ -60,17 +60,17 @@
       {
         "q": "Your screen time today?",
         "answers": [
-          {"text":"Don't look. I'm begging.","effects":{"social":1,"nostalgia":-1,"drama":2},"themes":["main-character"],"recap":"screen time you'd rather not see"},
+          {"text":"Don't look. I'm begging.","effects":{"social":1,"nostalgia":-1,"drama":3},"themes":["main-character"],"recap":"screen time you'd rather not see"},
           {"text":"Normal-ish, honestly","effects":{"drama":-1},"themes":["chilling"],"recap":"normal-ish screen time"},
           {"text":"Barely touched it, I'm out living","effects":{"energy":2,"social":1},"themes":["nature","freedom"],"recap":"barely touching your phone"},
-          {"text":"Deep in my own old photos","effects":{"happiness":1,"nostalgia":3},"themes":["childhood","growing-up"],"recap":"scrolling through your old photos"}
+          {"text":"Deep in my own old photos","effects":{"nostalgia":4,"drama":1},"themes":["childhood","growing-up"],"recap":"scrolling through your old photos"}
         ]
       },
       {
         "q": "Dinner plan tonight?",
         "answers": [
           {"text":"Cooking something proper, chef mode","effects":{"energy":1,"happiness":2,"drama":-1},"themes":["food","home"],"recap":"cooking something proper"},
-          {"text":"The usual. It works, why change","effects":{"nostalgia":1,"drama":-1},"themes":["home"],"recap":"your trusty usual dinner"},
+          {"text":"The usual. It works, why change","effects":{"nostalgia":2,"drama":-1},"themes":["home"],"recap":"your trusty usual dinner"},
           {"text":"Takeaway. I've earned it.","effects":{"happiness":1,"social":-1,"drama":1},"themes":["staying-in","celebrating"],"recap":"takeaway because you earned it"},
           {"text":"Trying somewhere new","effects":{"energy":1,"social":2,"nostalgia":-2},"themes":["city","adventure"],"recap":"trying somewhere new"}
         ]
@@ -78,8 +78,8 @@
       {
         "q": "Tonight's vibe?",
         "answers": [
-          {"text":"Out and about, don't wait up","effects":{"energy":3,"social":3,"drama":1},"themes":["late-nights","party"],"recap":"going out tonight"},
-          {"text":"Couch, blanket, a show I've seen before","effects":{"energy":-2,"social":-1,"nostalgia":2},"themes":["staying-in","home"],"recap":"a rewatch under a blanket"},
+          {"text":"Out and about, don't wait up","effects":{"energy":3,"social":4,"drama":1},"themes":["late-nights","party"],"recap":"going out tonight"},
+          {"text":"Couch, blanket, a show I've seen before","effects":{"energy":-3,"social":-1,"nostalgia":2},"themes":["staying-in","home"],"recap":"a rewatch under a blanket"},
           {"text":"Music on, tidying, very productive","effects":{"energy":1,"happiness":1,"drama":-1},"themes":["music","home"],"recap":"tidying with music on"},
           {"text":"Gaming, fully zoned in","effects":{"social":-1,"nostalgia":-1,"drama":1},"themes":["adventure","daydreaming"],"recap":"zoning into a game"}
         ]
@@ -103,7 +103,7 @@
         "q": "Your morning routine, honestly?",
         "answers": [
           {"text":"Same routine every day, like clockwork","effects":{"social":-1,"nostalgia":1,"drama":-2},"themes":["mornings","home"],"recap":"the same routine every day"},
-          {"text":"Snooze until it's an emergency","effects":{"energy":-1,"happiness":-1,"drama":2},"themes":["busy","rebel"],"recap":"snoozing until it's an emergency"},
+          {"text":"Snooze until it's an emergency","effects":{"energy":-1,"happiness":-1,"drama":3},"themes":["busy","rebel"],"recap":"snoozing until it's an emergency"},
           {"text":"Depends on the day, I improvise","effects":{"social":1,"nostalgia":-1},"themes":["freedom","adventure"],"recap":"improvising your mornings"},
           {"text":"Up early and weirdly cheerful","effects":{"energy":1,"happiness":2,"drama":-1},"themes":["mornings","confidence"],"recap":"being weirdly cheerful in the morning"}
         ]
@@ -111,8 +111,8 @@
       {
         "q": "Plans get cancelled. Your face:",
         "answers": [
-          {"text":"Fake sad. Pyjamas already on.","effects":{"happiness":1,"social":-3},"themes":["staying-in","chilling"],"recap":"pyjamas the second plans get cancelled"},
-          {"text":"Actually a bit gutted","effects":{"happiness":-2,"social":1,"drama":2},"themes":["main-character"],"recap":"being a bit gutted about cancelled plans"},
+          {"text":"Fake sad. Pyjamas already on.","effects":{"happiness":1,"social":-4},"themes":["staying-in","chilling"],"recap":"pyjamas the second plans get cancelled"},
+          {"text":"Actually a bit gutted","effects":{"happiness":-2,"social":1,"drama":3},"themes":["main-character"],"recap":"being a bit gutted about cancelled plans"},
           {"text":"Fine, I'll find something else","effects":{"social":1,"drama":-1},"themes":["adventure","freedom"],"recap":"just finding something else to do"},
           {"text":"I rarely make plans anyway","effects":{"social":-1,"drama":-1},"themes":["freedom","doing-nothing"],"recap":"hardly ever making plans"}
         ]
@@ -121,7 +121,7 @@
         "q": "Your phone, in one word?",
         "answers": [
           {"text":"Chaos. 4,000 unread.","effects":{"social":1,"nostalgia":-1,"drama":2},"themes":["busy"],"recap":"4,000 unread notifications"},
-          {"text":"Tidy. Folders. Inbox zero.","effects":{"drama":-2},"themes":["confidence"],"recap":"inbox zero"},
+          {"text":"Tidy. Folders. Inbox zero.","effects":{"drama":-3},"themes":["confidence"],"recap":"inbox zero"},
           {"text":"Mostly photos of food","effects":{"happiness":1},"themes":["food","main-character"],"recap":"a camera roll full of food"},
           {"text":"Same apps since forever","effects":{"nostalgia":1,"drama":-1},"themes":["growing-up","home"],"recap":"the same apps since forever"}
         ]
@@ -129,10 +129,10 @@
       {
         "q": "Your music taste is...",
         "answers": [
-          {"text":"Whatever's new this week","effects":{"energy":1,"social":1,"nostalgia":-3},"themes":["music","party"],"recap":"whatever is new this week"},
-          {"text":"Stuck in my teenage years, happily","effects":{"nostalgia":3},"themes":["music","growing-up"],"recap":"your teenage-years playlist"},
+          {"text":"Whatever's new this week","effects":{"energy":1,"social":1,"nostalgia":-4},"themes":["music","party"],"recap":"whatever is new this week"},
+          {"text":"Stuck in my teenage years, happily","effects":{"nostalgia":4},"themes":["music","growing-up"],"recap":"your teenage-years playlist"},
           {"text":"Loud. The neighbours know my playlist.","effects":{"energy":2,"social":1,"drama":1},"themes":["music","dancing"],"recap":"music the neighbours know too"},
-          {"text":"Soft and calm, background vibes","effects":{"energy":-2,"social":-1,"drama":-1},"themes":["chilling","daydreaming"],"recap":"soft background music"}
+          {"text":"Soft and calm, background vibes","effects":{"energy":-3,"social":-1,"drama":-1},"themes":["chilling","daydreaming"],"recap":"soft background music"}
         ]
       },
       {
@@ -141,7 +141,7 @@
           {"text":"Fill it immediately, can't sit still","effects":{"energy":2,"social":3},"themes":["adventure","busy"],"recap":"filling a free day immediately"},
           {"text":"Sleep in, then see what happens","effects":{"energy":-1,"drama":-1},"themes":["weekend","chilling"],"recap":"sleeping in on a free day"},
           {"text":"Long walk, headphones in, main character","effects":{"happiness":-1,"social":-2,"drama":1},"themes":["nature","main-character"],"recap":"a long walk with headphones in"},
-          {"text":"Couch. Snacks. Not moving. Bliss.","effects":{"energy":-2,"happiness":1,"social":-1},"themes":["staying-in","doing-nothing"],"recap":"a couch-and-snacks day"}
+          {"text":"Couch. Snacks. Not moving. Bliss.","effects":{"energy":-3,"happiness":1,"social":-1},"themes":["staying-in","doing-nothing"],"recap":"a couch-and-snacks day"}
         ]
       },
       {
@@ -156,8 +156,8 @@
       {
         "q": "Pick your comfort food.",
         "answers": [
-          {"text":"Something from when I was little","effects":{"happiness":1,"nostalgia":3},"themes":["childhood","food"],"recap":"a dish from when you were little"},
-          {"text":"Pizza. It's always pizza.","effects":{"happiness":1},"themes":["food","party"],"recap":"always pizza"},
+          {"text":"Something from when I was little","effects":{"happiness":1,"nostalgia":4},"themes":["childhood","food"],"recap":"a dish from when you were little"},
+          {"text":"Pizza. It's always pizza.","effects":{"drama":-1},"themes":["food"],"recap":"always pizza"},
           {"text":"Whatever's trending online right now","effects":{"nostalgia":-3},"themes":["adventure"],"recap":"whatever food is trending"},
           {"text":"Fries at midnight, no regrets","effects":{"energy":1,"social":1,"drama":1},"themes":["late-nights","food"],"recap":"midnight fries"}
         ]
@@ -165,25 +165,25 @@
       {
         "q": "Your ideal weather?",
         "answers": [
-          {"text":"Hot. Beach. Ice cream. Done.","effects":{"happiness":3,"social":1},"themes":["summer","sea"],"recap":"hot beach weather"},
-          {"text":"Rain on the window, me inside","effects":{"energy":-1,"happiness":-2,"drama":2},"themes":["rain","staying-in"],"recap":"rain on the window"},
+          {"text":"Hot. Beach. Ice cream. Done.","effects":{"happiness":4,"social":1},"themes":["summer","sea"],"recap":"hot beach weather"},
+          {"text":"Rain on the window, me inside","effects":{"happiness":-2,"nostalgia":1,"drama":3},"themes":["rain","staying-in"],"recap":"rain on the window"},
           {"text":"Crisp and fresh, big scarf energy","effects":{"energy":1,"drama":-1},"themes":["nature"],"recap":"crisp scarf weather"},
-          {"text":"Snow day and hot chocolate","effects":{"energy":-1,"nostalgia":2},"themes":["winter","childhood"],"recap":"a snowy hot-chocolate day"}
+          {"text":"Snow day and hot chocolate","effects":{"energy":-1,"nostalgia":3},"themes":["winter","childhood"],"recap":"a snowy hot-chocolate day"}
         ]
       },
       {
         "q": "When music comes on, you...",
         "answers": [
-          {"text":"Dance. Even in the supermarket.","effects":{"energy":3,"happiness":1,"social":1},"themes":["dancing","confidence"],"recap":"dancing even in the supermarket"},
+          {"text":"Dance. Even in the supermarket.","effects":{"energy":4,"happiness":2,"social":1},"themes":["dancing","confidence"],"recap":"dancing even in the supermarket"},
           {"text":"Tap my foot, very subtly","effects":{"social":-1,"drama":-1},"themes":["music"],"recap":"very subtle foot-tapping"},
           {"text":"Sing every word, badly but proudly","effects":{"social":1,"drama":2},"themes":["music","main-character"],"recap":"singing along badly but proudly"},
-          {"text":"Close my eyes and drift off","effects":{"energy":-1,"happiness":-1,"drama":2},"themes":["daydreaming","space"],"recap":"drifting off to music"}
+          {"text":"Close my eyes and drift off","effects":{"energy":-2,"happiness":-2,"drama":2},"themes":["daydreaming","space"],"recap":"drifting off to music"}
         ]
       },
       {
         "q": "Best part of the week?",
         "answers": [
-          {"text":"Friday night, obviously","effects":{"energy":2,"social":3,"nostalgia":-1},"themes":["weekend","party"],"recap":"Friday night"},
+          {"text":"Friday night, obviously","effects":{"energy":2,"social":4,"nostalgia":-1},"themes":["weekend","party"],"recap":"Friday night"},
           {"text":"Sunday morning, slow and quiet","effects":{"energy":-2,"social":-1,"drama":-1},"themes":["mornings","chilling"],"recap":"a slow Sunday morning"},
           {"text":"Monday. Fresh start. Don't laugh.","effects":{"energy":1,"drama":-2},"themes":["starting-over"],"recap":"a fresh-start Monday"},
           {"text":"Any day the sun is out","effects":{"happiness":2},"themes":["summer","freedom"],"recap":"any day the sun is out"}
