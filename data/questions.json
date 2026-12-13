@@ -34,7 +34,7 @@
         "q": "The weather today is...",
         "answers": [
           {"text":"Sunny! Everyone act normal","effects":{"happiness":4,"social":2,"drama":-1},"themes":["summer"],"recap":"a sunny day"},
-          {"text":"Grey drizzle. Very Dutch of it.","effects":{"happiness":-3,"social":-1,"drama":1},"themes":["rain"],"recap":"grey Dutch drizzle"},
+          {"text":"Grey drizzle. Very Dutch of it.","effects":{"happiness":-2,"social":-1,"drama":1},"themes":["rain"],"recap":"grey Dutch drizzle"},
           {"text":"Cold. Where's my big coat?","effects":{"energy":-1,"happiness":-1,"social":-1},"themes":["winter"],"recap":"big-coat weather"},
           {"text":"No idea, I haven't been outside","effects":{"energy":-1,"social":-2},"themes":["staying-in","home"],"recap":"not even checking the weather"}
         ]
@@ -166,7 +166,7 @@
         "q": "Your ideal weather?",
         "answers": [
           {"text":"Hot. Beach. Ice cream. Done.","effects":{"happiness":4,"social":1},"themes":["summer","sea"],"recap":"hot beach weather"},
-          {"text":"Rain on the window, me inside","effects":{"happiness":-2,"nostalgia":1,"drama":3},"themes":["rain","staying-in"],"recap":"rain on the window"},
+          {"text":"Rain on the window, me inside","effects":{"energy":-2,"social":-1},"themes":["rain","staying-in"],"recap":"rain on the window"},
           {"text":"Crisp and fresh, big scarf energy","effects":{"energy":1,"drama":-1},"themes":["nature"],"recap":"crisp scarf weather"},
           {"text":"Snow day and hot chocolate","effects":{"energy":-1,"nostalgia":3},"themes":["winter","childhood"],"recap":"a snowy hot-chocolate day"}
         ]
@@ -177,7 +177,7 @@
           {"text":"Dance. Even in the supermarket.","effects":{"energy":4,"happiness":2,"social":1},"themes":["dancing","confidence"],"recap":"dancing even in the supermarket"},
           {"text":"Tap my foot, very subtly","effects":{"social":-1,"drama":-1},"themes":["music"],"recap":"very subtle foot-tapping"},
           {"text":"Sing every word, badly but proudly","effects":{"social":1,"drama":2},"themes":["music","main-character"],"recap":"singing along badly but proudly"},
-          {"text":"Close my eyes and drift off","effects":{"energy":-2,"happiness":-2,"drama":2},"themes":["daydreaming","space"],"recap":"drifting off to music"}
+          {"text":"Close my eyes and drift off","effects":{"energy":-3},"themes":["daydreaming","space"],"recap":"drifting off to music"}
         ]
       },
       {
