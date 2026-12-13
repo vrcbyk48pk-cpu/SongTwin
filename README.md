@@ -1,6 +1,9 @@
 # SongTwin
 
-A quiz for the group chat: answer 10 quick questions and get matched to your song twin.
+A quiz for the group chat. The home screen asks "What are we matching today?":
+- **Song**: answer 10 quick questions and get matched to your song twin.
+- **Movie**: answer 8 quick questions and find what to watch tonight.
+
 Plain HTML, CSS and JavaScript. No framework, no build step. Hosted on GitHub Pages.
 
 ## Run it on your computer
@@ -23,17 +26,20 @@ npx serve -l 8000
 Then open <http://localhost:8000> in your browser. Stop the server with `Ctrl + C`.
 
 **Debug mode:** open <http://localhost:8000/?debug=1> to see a panel with your live
-trait scores and the 5 closest songs.
+trait scores and the 5 closest songs (or movies: then it also shows how many movies
+are left after the filters).
 
 ## Files
 
 | File | What it does |
 | --- | --- |
-| `index.html` | The page itself: all 4 screens (start, mode, question, result). |
+| `index.html` | The page itself: all screens (home, song mode, question, song result, movie result). |
 | `style.css` | All the colours, fonts and the "sticker" look. |
-| `app.js` | Switches screens, keeps score, finds your song twin, sharing, debug panel. |
+| `app.js` | Switches screens, runs the quiz, shows results, sharing, debug panel. Settings at the top. |
+| `engine.js` | The matching maths, shared by songs and movies (and by `check-balance.js`). |
+| `movie-match.js` | Movie filters (time, who's watching, subtitles, apps) and the "Why tonight" text. |
 | `why.js` | Writes the "Why it's you" text from the answers you picked (sentence templates). |
-| `share-card.js` | Draws your result as a 1080x1920 picture (story size) for the Share button. |
+| `share-card.js` | Draws your result as a 1080x1920 picture (story size) for the Share button, with an album cover or a movie poster. |
 | `share-preview.png` | An example of that picture. |
 | `data/questions.json` | The two quiz modes, 10 questions each. Every answer has trait `effects`, 1–2 `themes` and a short `recap` (used in "Why it's you"). |
 | `data/themes.json` | The fixed list of 33 everyday themes (summer, late nights, staying in...). |
@@ -41,7 +47,12 @@ trait scores and the 5 closest songs.
 | `data/artists.json` | The 184 artists, each with a genre group. |
 | `data/songlist.json` | Which songs we want per artist, with their scores, tags, themes and "why" text. Written by hand. |
 | `scripts/fetch-songs.js` | Looks up the songs from `songlist.json` on iTunes and adds them to `songs.json` (run by hand). |
-| `scripts/check-balance.js` | Simulates thousands of players to check the scoring is fair. |
+| `data/movie-questions.json` | The 8 movie questions: 4 filters and 4 mood questions. |
+| `data/movies.json` | The movie catalog (980 movies) with TMDB facts, our trait scores, themes, tags and pitch. The app reads this. |
+| `data/movielist.json` | Which movies we want, with hand-written scores, themes, tags and pitch. |
+| `scripts/fetch-movies.js` | Looks up the movies from `movielist.json` on TMDB and writes `movies.json` (run by hand). |
+| `.env.example` | Template for `.env`, where your TMDB token goes. `.env` itself is never committed. |
+| `scripts/check-balance.js` | Simulates thousands of players to check the scoring is fair, for songs and movies. |
 
 ## Sharing
 
@@ -109,6 +120,56 @@ players end up, and songs that were stuck in a crowded spot were moved a step or
 a quieter one (at most 3 points per trait, the original songs at most 1). A song that was
 rated more energetic than another stays more energetic; only the scale changed.
 
+## Movies
+
+### How a movie is picked
+
+1. **Filters first.** The first 4 questions remove movies before any scoring:
+   - *How long can you stay awake?* Under 1.5 hours = 95 minutes or less, about 2 hours =
+     2h15 or less, long movie = 2 hours or more, no limit = anything. Two picks = either.
+   - *Who's watching?* "Family, kids included" only keeps movies with a Dutch age rating
+     (Kijkwijzer) of AL, 6, 9 or 12. If a movie has no Dutch rating, the American one is used
+     (G, PG or PG-13). Watching alone or with a group also nudges the *social* trait.
+   - *Subtitles?* "Nay" only keeps English and Dutch movies.
+   - *Which apps?* Netflix, Prime Video, Disney+, HBO Max, Videoland, Pathé Thuis (rental) or
+     "Doesn't matter".
+2. **Dark movies** (horror and heavy dramas, marked `"dark": true`) only take part if you
+   picked "Scared to turn the lights off" or "Still on the edge of my seat".
+3. **Then the same engine as songs**: the 4 mood questions move the 5 traits and add themes,
+   every movie gets a score, and you get a random pick from the best 5.
+   "Show me another" shows the next one of those 5.
+4. **Not enough left?** If fewer than 5 movies pass the filters, the app first ignores your
+   apps, then your time limit, then subtitles, and shows a small note saying so.
+   The kids rule and the dark rule are never loosened.
+5. **Why tonight** is one sentence built from 1–2 things you really picked, plus the movie's
+   own short pitch (written by us, no spoilers).
+
+### Shared links
+
+**Copy result link** gives `?movie=<TMDB id>&a=<answers>` (two characters per question).
+A friend who opens it sees that movie, marked "A friend's movie for tonight", with the same
+"Why tonight" text. Song links (`?r=...`) work exactly as before.
+
+### Update the movie data
+
+The app itself never talks to TMDB, except to load poster pictures. All other movie facts
+are fetched once, by you, with a script:
+
+1. Get a free TMDB account, then *Settings → API* and copy the **API Read Access Token**
+   (the long one).
+2. Copy `.env.example` to `.env` and paste the token after `TMDB_TOKEN=`. `.env` is in
+   `.gitignore`, so it is never committed. Never put the token anywhere else.
+3. Run `node scripts/fetch-movies.js`. For each movie in `data/movielist.json` it searches
+   TMDB, then saves runtime, genres, poster, Dutch age rating, language and Dutch streaming
+   services (JustWatch data via TMDB) to `data/movies.json`. It saves every 100 movies and
+   caches the answers in `scripts/.cache/`, so a second run is quick. `--fresh` fetches
+   everything again (do this now and then: streaming services change).
+4. If a title matches the wrong movie, pin the right one in `movielist.json` with
+   `"tmdbId": "12345"` (the number in the movie's TMDB address).
+
+Movie data from TMDB. Streaming info from JustWatch. This product uses the TMDB API but is
+not endorsed or certified by TMDB.
+
 ## Add or change artists
 
 1. Add the artist to `data/artists.json` with a genre group. Spell the name exactly like
@@ -133,6 +194,7 @@ rated more energetic than another stays more energetic; only the scale changed.
    of the script sets the maximum songs per artist (30).
 4. Songs already in `songs.json` are never removed or changed; the script only adds.
 5. Run `node scripts/check-balance.js` to see if the new songs make the quiz lopsided.
+   (`--songs` or `--movies` checks only one of them.)
 
 > Behind a company or cloud proxy, Node's `fetch` may need `NODE_USE_ENV_PROXY=1` in
 > front of the command. On a normal home computer you don't need this.

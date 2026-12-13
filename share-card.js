@@ -1,7 +1,8 @@
 /* =========================================================
    SongTwin share card
    Draws a result as a 1080x1920 picture (Instagram story size) on a <canvas>
-   and returns it as a PNG file. app.js uses it for the Share button.
+   and returns it as a PNG file. app.js uses it for the Share button,
+   for songs (square album cover) and movies (tall poster).
 
    About the album cover: a canvas may only be saved as a picture if every image
    on it is allowed to be used by other websites (this is called CORS). So we load
@@ -22,6 +23,7 @@
   const BODY = '"Inter", system-ui, -apple-system, "Segoe UI", sans-serif';
   const STAR = 'M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z';
   const NOTE = ['M9 18V5l11-2v13', 'M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0z', 'M20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z'];
+  const FILM = ['M4 5h16v14H4z', 'M8 5v14M16 5v14M4 9h4M4 15h4M16 9h4M16 15h4'];
 
   // ---------- image loading ----------
   function loadImage(src) {
@@ -48,11 +50,11 @@
     }
   }
 
-  /** Apple directly, then through the image proxy, then give up (placeholder). */
-  async function loadCover(url) {
+  /** The image directly, then through the image proxy, then give up (placeholder). */
+  async function loadCover(url, w = 720, h = 720) {
     if (!url) return null;
     const proxied = 'https://images.weserv.nl/?url=' +
-      encodeURIComponent(url.replace(/^https?:\/\//, '')) + '&w=720&h=720&fit=cover';
+      encodeURIComponent(url.replace(/^https?:\/\//, '')) + `&w=${w}&h=${h}&fit=cover`;
     for (const src of [url, proxied]) {
       try {
         const img = await loadImage(src);
@@ -111,29 +113,32 @@
     let size = start;
     for (; size > min; size -= 4) {
       ctx.font = font(size);
-      if (wrap(ctx, text, maxWidth, 99).length <= maxLines) break;
+      const lines = wrap(ctx, text, maxWidth, 99);
+      // also check that no single long word sticks out
+      if (lines.length <= maxLines && lines.every((l) => ctx.measureText(l).width <= maxWidth)) break;
     }
     ctx.font = font(size);
     return { size, lines: wrap(ctx, text, maxWidth, maxLines) };
   }
 
-  function drawPlaceholder(ctx, song, x, y, s) {
+  /** A coloured stand-in cover (w x h) with an icon and the title. */
+  function drawPlaceholder(ctx, item, x, y, w, h) {
     const palettes = [[C.pink, C.yellow], [C.yellow, C.pink], [C.cream, C.pink], [C.yellow, C.cream], [C.pink, C.cream]];
     let hash = 0;
-    for (const ch of song.title + song.artist) hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
+    for (const ch of item.title + (item.subtitle || '')) hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
     const [a, b] = palettes[hash % palettes.length];
     ctx.fillStyle = a;
-    ctx.fillRect(x, y, s, s);
+    ctx.fillRect(x, y, w, h);
     ctx.fillStyle = b;
     ctx.beginPath();
-    ctx.moveTo(x + s * 1.1, y + s * 0.45);
-    ctx.lineTo(x + s, y + s);
-    ctx.lineTo(x + s * 0.45, y + s * 1.1);
-    ctx.lineTo(x - s * 0.1, y + s * 1.1);
-    ctx.lineTo(x + s * 1.1, y - s * 0.1);
+    ctx.moveTo(x + w * 1.1, y + h * 0.45);
+    ctx.lineTo(x + w, y + h);
+    ctx.lineTo(x + w * 0.45, y + h * 1.1);
+    ctx.lineTo(x - w * 0.1, y + h * 1.1);
+    ctx.lineTo(x + w * 1.1, y - h * 0.1);
     ctx.closePath();
     ctx.fill();
-    // music note icon
+    // music note (songs) or film strip (movies)
     ctx.save();
     ctx.translate(x + 50, y + 50);
     ctx.scale(6, 6);
@@ -141,12 +146,13 @@
     ctx.lineWidth = 2;
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
-    for (const d of NOTE) ctx.stroke(new Path2D(d));
+    for (const d of item.shape === 'poster' ? FILM : NOTE) ctx.stroke(new Path2D(d));
     ctx.restore();
     // title in the corner
     ctx.fillStyle = C.ink;
-    const t = fitText(ctx, song.title, (n) => `800 ${n}px ${HEAD}`, 96, 48, s - 100, 3);
-    t.lines.reverse().forEach((line, i) => ctx.fillText(line, x + 50, y + s - 50 - i * t.size * 1.02));
+    ctx.textAlign = 'left';
+    const t = fitText(ctx, item.title, (n) => `800 ${n}px ${HEAD}`, 96, 48, w - 100, 3);
+    t.lines.reverse().forEach((line, i) => ctx.fillText(line, x + 50, y + h - 50 - i * t.size * 1.02));
   }
 
   function appAddress() {
@@ -155,7 +161,12 @@
   }
 
   // ---------- the card ----------
-  async function draw(song, label, address = appAddress()) {
+  /**
+   * draw(item, label, address)
+   *   item: { title, subtitle, tags, why, imageUrl, shape: 'square' | 'poster', whyTitle, footer }
+   */
+  async function draw(item, label, address = appAddress()) {
+    const poster = item.shape === 'poster';
     // fonts must be loaded, or the canvas uses a plain fallback font
     if (document.fonts) {
       await Promise.all([
@@ -164,7 +175,7 @@
         document.fonts.load(`400 40px ${BODY}`),
       ]).catch(() => {});
     }
-    const cover = await loadCover(song.artworkUrl);
+    const cover = poster ? await loadCover(item.imageUrl, 500, 750) : await loadCover(item.imageUrl);
 
     const canvas = document.createElement('canvas');
     canvas.width = W;
@@ -210,22 +221,23 @@
     ctx.fillText(pillText, 0, 14);
     ctx.restore();
 
-    // album cover, slightly tilted
+    // album cover (square) or movie poster (2:3), slightly tilted; both 600 tall
     const S = 600;
+    const CW = poster ? 400 : S;
     const coverY = 320;
     ctx.save();
     ctx.translate(W / 2, coverY + S / 2);
-    ctx.rotate(-2 * Math.PI / 180);
+    ctx.rotate((poster ? -3 : -2) * Math.PI / 180);
     ctx.fillStyle = C.ink;
-    roundRect(ctx, -S / 2, -S / 2 + 18, S, S, 40);
+    roundRect(ctx, -CW / 2, -S / 2 + 18, CW, S, 40);
     ctx.fill();
     ctx.save();
-    roundRect(ctx, -S / 2, -S / 2, S, S, 40);
+    roundRect(ctx, -CW / 2, -S / 2, CW, S, 40);
     ctx.clip();
-    if (cover) ctx.drawImage(cover, -S / 2, -S / 2, S, S);
-    else drawPlaceholder(ctx, song, -S / 2, -S / 2, S);
+    if (cover) ctx.drawImage(cover, -CW / 2, -S / 2, CW, S);
+    else drawPlaceholder(ctx, item, -CW / 2, -S / 2, CW, S);
     ctx.restore();
-    roundRect(ctx, -S / 2, -S / 2, S, S, 40);
+    roundRect(ctx, -CW / 2, -S / 2, CW, S, 40);
     ctx.lineWidth = 8;
     ctx.strokeStyle = C.ink;
     ctx.stroke();
@@ -235,18 +247,18 @@
     ctx.textAlign = 'center';
     ctx.fillStyle = C.white;
     let y = coverY + S + 120;
-    const title = fitText(ctx, song.title, (n) => `800 ${n}px ${HEAD}`, 92, 56, 940, 2);
+    const title = fitText(ctx, item.title, (n) => `800 ${n}px ${HEAD}`, 92, 56, 940, 2);
     for (const line of title.lines) { ctx.fillText(line, W / 2, y); y += title.size * 1.05; }
     y += 6;
     ctx.fillStyle = C.muted;
     ctx.font = `600 42px ${BODY}`;
-    ctx.fillText(wrap(ctx, song.artist, 940, 1)[0], W / 2, y);
+    ctx.fillText(wrap(ctx, item.subtitle || '', 940, 1)[0], W / 2, y);
     y += 50;
 
     // the 3 tags as chips (white, yellow, pink like on screen)
     const chipColors = [C.white, C.yellow, C.pink];
     ctx.font = `600 32px ${BODY}`;
-    const tags = (song.tags || []).slice(0, 3);
+    const tags = (item.tags || []).slice(0, 3);
     const chipW = tags.map((t) => ctx.measureText(t).width + 52);
     const gap = 16;
     let rows = [[]];
@@ -273,10 +285,12 @@
     }
     y += 20;
 
-    // "Why it's you" card
-    ctx.font = `400 36px ${BODY}`;
-    const whyLines = wrap(ctx, song.why || '', 820, 5);
-    const cardH = 70 + 50 + whyLines.length * 50 + 30;
+    // "Why it's you" / "Why tonight" card (movie texts are longer: a bit smaller)
+    const whySize = poster ? 32 : 36;
+    const whyGap = poster ? 44 : 50;
+    ctx.font = `400 ${whySize}px ${BODY}`;
+    const whyLines = wrap(ctx, item.why || '', 820, poster ? 6 : 5);
+    const cardH = 70 + 50 + whyLines.length * whyGap + 30;
     ctx.save();
     ctx.translate(W / 2, y + cardH / 2);
     ctx.rotate(1 * Math.PI / 180);
@@ -284,16 +298,16 @@
     ctx.textAlign = 'left';
     ctx.fillStyle = C.ink;
     ctx.font = `800 44px ${HEAD}`;
-    ctx.fillText("Why it's you", -400, -cardH / 2 + 82);
-    ctx.font = `400 36px ${BODY}`;
-    whyLines.forEach((line, i) => ctx.fillText(line, -400, -cardH / 2 + 142 + i * 50));
+    ctx.fillText(item.whyTitle || "Why it's you", -400, -cardH / 2 + 82);
+    ctx.font = `400 ${whySize}px ${BODY}`;
+    whyLines.forEach((line, i) => ctx.fillText(line, -400, -cardH / 2 + 142 + i * whyGap));
     ctx.restore();
 
     // footer
     ctx.textAlign = 'center';
     ctx.fillStyle = C.yellow;
     ctx.font = `800 56px ${HEAD}`;
-    ctx.fillText('Find your song twin', W / 2, H - 100);
+    ctx.fillText(item.footer || 'Find your song twin', W / 2, H - 100);
     ctx.fillStyle = C.muted;
     ctx.font = `500 30px ${BODY}`;
     ctx.fillText(address, W / 2, H - 52);

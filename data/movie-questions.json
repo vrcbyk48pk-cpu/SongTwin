@@ -1,0 +1,91 @@
+{
+  "_about": "Movie questions. The first 4 are FILTERS: they remove movies before scoring (filter + value), the last 4 are MOOD questions: they move traits and add themes, exactly like the song questions. maxPicks: how many answers you may pick (default 2). allowDark: picking this answer lets horror and heavy dramas in. exclusive: picking this answer clears the others.",
+  "tonight": {
+    "name": "What to watch tonight",
+    "resultLabel": "Watch this tonight",
+    "questions": [
+      {
+        "q": "Be honest: how long can you stay awake?",
+        "filter": "time",
+        "answers": [
+          {"text": "Under 1.5 hours", "value": "short", "effects": {}, "themes": [], "recap": ""},
+          {"text": "About 2 hours", "value": "two", "effects": {}, "themes": [], "recap": ""},
+          {"text": "Long movie, I'm committed", "value": "long", "effects": {}, "themes": [], "recap": ""},
+          {"text": "No limit", "value": "any", "effects": {}, "themes": [], "recap": ""}
+        ]
+      },
+      {
+        "q": "Who's fighting over the remote tonight?",
+        "filter": "audience",
+        "maxPicks": 1,
+        "answers": [
+          {"text": "Just me, the remote is mine", "value": "solo", "effects": {"social": -2}, "themes": [], "recap": "a solo movie night"},
+          {"text": "Me and one other person", "value": "duo", "effects": {}, "themes": [], "recap": "a movie night for two"},
+          {"text": "Family, kids included", "value": "kids", "effects": {"social": 2}, "themes": [], "recap": "a family movie night"},
+          {"text": "A bunch of grown-ups", "value": "group", "effects": {"social": 3}, "themes": [], "recap": "a full room of grown-ups"}
+        ]
+      },
+      {
+        "q": "Subtitles: yay or nay?",
+        "filter": "subtitles",
+        "maxPicks": 1,
+        "answers": [
+          {"text": "Yay, I read fast", "value": "yes", "effects": {}, "themes": [], "recap": ""},
+          {"text": "Fine, if it's worth it", "value": "yes", "effects": {}, "themes": [], "recap": ""},
+          {"text": "Nay, English or Dutch only", "value": "no", "effects": {}, "themes": [], "recap": ""}
+        ]
+      },
+      {
+        "q": "Which apps can you actually open?",
+        "filter": "streaming",
+        "maxPicks": 7,
+        "hint": "Pick all that apply",
+        "answers": [
+          {"text": "Netflix", "value": "Netflix", "effects": {}, "themes": [], "recap": ""},
+          {"text": "Prime Video", "value": "Prime Video", "effects": {}, "themes": [], "recap": ""},
+          {"text": "Disney+", "value": "Disney+", "effects": {}, "themes": [], "recap": ""},
+          {"text": "HBO Max", "value": "HBO Max", "effects": {}, "themes": [], "recap": ""},
+          {"text": "Videoland", "value": "Videoland", "effects": {}, "themes": [], "recap": ""},
+          {"text": "Pathé Thuis", "value": "Pathé Thuis", "effects": {}, "themes": [], "recap": ""},
+          {"text": "Doesn't matter", "value": "any", "exclusive": true, "effects": {}, "themes": [], "recap": ""}
+        ]
+      },
+      {
+        "q": "Battery check: how much is left in you?",
+        "answers": [
+          {"text": "Fully charged, let's go", "effects": {"energy": 4}, "themes": [], "recap": "a full battery"},
+          {"text": "Running on snacks and vibes", "effects": {"energy": 1, "happiness": 1}, "themes": [], "recap": "snacks-and-vibes energy"},
+          {"text": "Low battery, need something cosy", "effects": {"energy": -2}, "themes": ["staying-in"], "recap": "a low battery and a cosy mood"},
+          {"text": "Horizontal. Don't make me think.", "effects": {"energy": -4, "drama": -3}, "themes": ["doing-nothing"], "recap": "a lying-down, no-thinking mood"}
+        ]
+      },
+      {
+        "q": "When the credits roll, you want to be…",
+        "answers": [
+          {"text": "Laughing so hard I snort", "effects": {"happiness": 4, "drama": -2}, "themes": [], "recap": "a proper laugh"},
+          {"text": "Warm and fuzzy inside", "effects": {"happiness": 2, "energy": -1, "drama": -1}, "themes": ["home"], "recap": "that warm and fuzzy feeling"},
+          {"text": "Scared to turn the lights off", "effects": {"happiness": -3, "drama": 4}, "themes": [], "recap": "a proper scare", "allowDark": true},
+          {"text": "Still on the edge of my seat", "effects": {"energy": 2, "drama": 4}, "themes": [], "recap": "edge-of-your-seat tension", "allowDark": true}
+        ]
+      },
+      {
+        "q": "What's the snack situation?",
+        "answers": [
+          {"text": "Popcorn, the classic way", "effects": {"nostalgia": 2}, "themes": [], "recap": "classic popcorn"},
+          {"text": "Pizza, extra large", "effects": {"energy": 1, "social": 1}, "themes": ["food"], "recap": "an extra-large pizza"},
+          {"text": "That new snack everyone's posting", "effects": {"nostalgia": -3}, "themes": [], "recap": "the newest snack around"},
+          {"text": "A proper home-cooked dinner", "effects": {"energy": -1, "happiness": 1}, "themes": ["cooking", "food"], "recap": "a home-cooked dinner"}
+        ]
+      },
+      {
+        "q": "How did today actually go?",
+        "answers": [
+          {"text": "Great, I'm celebrating", "effects": {"happiness": 2, "energy": 1}, "themes": ["celebrating"], "recap": "a day worth celebrating"},
+          {"text": "Long and busy, I'm done", "effects": {"energy": -2}, "themes": ["busy"], "recap": "a long, busy day"},
+          {"text": "Too boring, I need adventure", "effects": {"energy": 2}, "themes": ["adventure"], "recap": "a day that needed more adventure"},
+          {"text": "Made me miss the old days", "effects": {"nostalgia": 3}, "themes": ["childhood"], "recap": "missing the old days"}
+        ]
+      }
+    ]
+  }
+}

@@ -1,34 +1,42 @@
 /* =========================================================
    SongTwin app logic
-   - loads data/songs.json and data/questions.json
-   - switches between the 4 screens
-   - keeps score on 5 traits and finds your closest song
+   - loads the songs, the movies and their questions
+   - switches between the screens
+   - keeps score on 5 traits and finds your closest song or movie
+     (the maths lives in engine.js, shared by songs and movies)
    ========================================================= */
 (() => {
   'use strict';
 
   // ---------- Settings ----------
-  const TRAITS = ['energy', 'happiness', 'social', 'nostalgia', 'drama'];
-  const START_VALUE = 5;   // every trait starts in the middle
-  const MIN = 0;
-  const MAX = 10;
-  const THEME_BONUS = 0.25;// points taken off a song's score for every theme you share with it
+  const THEME_BONUS = 0.25;// points taken off a song's (or movie's) score for every theme you share with it
   const PICK_FROM_TOP = 5; // pick randomly among the 5 best scores
   const SEEN_KEY = 'songtwin-seen'; // songs you already got this session (sessionStorage)
-  const MAX_PICKS = 2;     // you may choose 1 or 2 answers per question
+  const SEEN_MOVIES_KEY = 'songtwin-seen-movies'; // same for movies
+  const MAX_PICKS = 2;     // you may choose 1 or 2 answers per question (a question can change this)
+  const LETTERS = 'ABCDEFGH';
+
+  const E = window.TwinEngine;   // engine.js
+  const MM = window.MovieMatch;  // movie-match.js
+  const TRAITS = E.TRAITS;
 
   const DEBUG = new URLSearchParams(location.search).get('debug') === '1';
 
   // ---------- State (everything the app remembers) ----------
   const state = {
     songs: [],
-    modes: {},
+    movies: [],
+    modes: {},      // song modes from data/questions.json
+    movieModes: {}, // movie mode(s) from data/movie-questions.json
     themes: {},     // theme id -> { label, phrase } from data/themes.json
-    mode: null,     // "today" or "personality"
+    kind: 'song',   // "song" or "movie"
+    mode: null,     // "today" or "personality" (songs) or "tonight" (movies)
     answers: [],    // saved picks per question, e.g. [[0], [1, 3], [], ...] (oldest pick first)
     index: 0,       // the question you're looking at right now
     reached: 0,     // furthest question you've opened (so you can jump forward again)
     pool: [],
+    poolIndex: 0,   // movies: which of the top 5 you're looking at ("Show me another")
+    filterInfo: null, // movies: what the filters did
     winner: null,
     why: '',        // the generated "Why it's you" text
     friendView: false, // true when someone opened a shared result link
@@ -37,7 +45,6 @@
 
   // ---------- Small helpers ----------
   const $ = (sel) => document.querySelector(sel);
-  const clamp = (n) => Math.min(MAX, Math.max(MIN, n));
 
   /** Create an element: el('li', { className: 'x' }, 'text') */
   function el(tag, props = {}, ...children) {
@@ -65,93 +72,37 @@
   }
   const ICON_CHECK = ['M5 12.5l4.5 4.5L19 7.5'];
   const ICON_NOTE = ['M9 18V5l11-2v13', 'M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0z', 'M20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z'];
+  const ICON_FILM = ['M4 5h16v14H4z', 'M8 5v14M16 5v14M4 9h4M4 15h4M16 9h4M16 15h4'];
 
-  // ---------- Scoring ----------
+  // ---------- Scoring (the maths is in engine.js) ----------
+  function modesOf(kind = state.kind) { return kind === 'movie' ? state.movieModes : state.modes; }
+  function questionsOf(mode = state.mode, kind = state.kind) { return modesOf(kind)[mode]?.questions || []; }
 
-  /**
-   * The effect of one question: the AVERAGE of the picked answers' effects.
-   * Picking 2 answers therefore never counts double.
-   * Example: A = { energy: 2 }, B = { energy: -2, social: 2 }  ->  { energy: 0, social: 1 }
-   */
-  function averageEffects(question, answerIndexes) {
-    const total = {};
-    for (const i of answerIndexes) {
-      for (const [trait, change] of Object.entries(question.answers[i].effects || {})) {
-        total[trait] = (total[trait] || 0) + change;
-      }
-    }
-    const avg = {};
-    for (const [trait, sum] of Object.entries(total)) avg[trait] = sum / answerIndexes.length;
-    return avg;
-  }
-
-  /**
-   * Work out the player's traits from scratch:
-   * start at 5, add each question's (averaged) effects, clamp to 0–10 after every step.
-   * Only the questions BEFORE the one you're on count. Because the traits are
-   * rebuilt from scratch every time, changing an old answer simply replaces its
-   * old effect with the new one: nothing ever counts double.
-   */
+  /** Your traits from the questions BEFORE the one you're on (changing an old answer never counts double). */
   function computeTraits(mode = state.mode, upTo = state.index) {
-    const traits = Object.fromEntries(TRAITS.map((t) => [t, START_VALUE]));
-    const questions = state.modes[mode]?.questions || [];
-    state.answers.slice(0, upTo).forEach((answerIndexes, qIndex) => {
-      if (!answerIndexes || !answerIndexes.length) return;
-      const effects = averageEffects(questions[qIndex], answerIndexes);
-      for (const [trait, change] of Object.entries(effects)) {
-        if (trait in traits) traits[trait] = clamp(traits[trait] + change);
-      }
-    });
-    return traits;
+    return E.computeTraits(questionsOf(mode), state.answers, upTo);
   }
-
-  /** Manhattan distance: add up the gap on each trait. Lower = more alike. */
-  function distance(a, b) {
-    return TRAITS.reduce((sum, t) => sum + Math.abs(a[t] - b[t]), 0);
-  }
+  function averageEffects(question, picks) { return E.averageEffects(question, picks); }
 
   /** Every answer you picked so far (only questions that count), as answer objects. */
-  function pickedAnswers(mode = state.mode, upTo = state.index, answers = state.answers) {
-    const questions = state.modes[mode]?.questions || [];
-    const list = [];
-    answers.slice(0, upTo).forEach((picks, qIndex) => {
-      for (const i of picks || []) if (questions[qIndex]?.answers[i]) list.push(questions[qIndex].answers[i]);
-    });
-    return list;
+  function pickedAnswers(mode = state.mode, upTo = state.index, answers = state.answers, kind = state.kind) {
+    return E.pickedAnswers(questionsOf(mode, kind), answers, upTo);
   }
+  const playerThemes = E.playerThemes;
 
-  /** Your themes with a count: a theme picked twice counts twice. e.g. { summer: 2, food: 1 } */
-  function playerThemes(picks) {
-    const counts = {};
-    for (const answer of picks) for (const t of answer.themes || []) counts[t] = (counts[t] || 0) + 1;
-    return counts;
-  }
-
-  /**
-   * Score every song and sort, best first.
-   *   vibe   = Manhattan distance on the 5 traits (lower = more alike)
-   *   bonus  = for each of the song's themes, how many times you picked it
-   *   score  = vibe - THEME_BONUS x bonus   (lowest score wins)
-   */
+  /** Score every song (best first). Each row: { item, song, d, shared, bonus, score }. */
   function rankSongs(traits, themeCounts = {}) {
-    return state.songs
-      .map((song) => {
-        const d = distance(traits, song.traits);
-        const shared = (song.themes || []).filter((t) => themeCounts[t]);
-        const bonus = shared.reduce((sum, t) => sum + themeCounts[t], 0);
-        return { song, d, shared, bonus, score: d - THEME_BONUS * bonus };
-      })
-      .sort((x, y) => x.score - y.score || x.d - y.d);
+    return E.rankItems(state.songs, traits, themeCounts, THEME_BONUS).map((r) => ({ ...r, song: r.item }));
   }
 
   /** Songs you already got this session (so "Try again" gives you something new). */
-  function seenSongs() {
-    try { return JSON.parse(sessionStorage.getItem(SEEN_KEY)) || []; } catch { return []; }
+  function seenSongs(key = SEEN_KEY) {
+    try { return JSON.parse(sessionStorage.getItem(key)) || []; } catch { return []; }
   }
-  function markSeen(id) {
-    const seen = seenSongs().filter((x) => x !== id);
+  function markSeen(id, key = SEEN_KEY) {
+    const seen = seenSongs(key).filter((x) => x !== id);
     seen.push(id);
-    try { sessionStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch { /* private mode: fine */ }
+    try { sessionStorage.setItem(key, JSON.stringify(seen)); } catch { /* private mode: fine */ }
   }
 
   /** The "Why it's you" text, built from what you actually picked. */
@@ -175,7 +126,8 @@
   }
 
   // ---------- Question screen ----------
-  function currentMode() { return state.modes[state.mode]; }
+  function currentMode() { return modesOf()[state.mode]; }
+  const maxPicksFor = (q) => q.maxPicks || MAX_PICKS;
 
   /** Picks saved for a question (creates an empty list the first time). */
   function picksFor(qIndex) {
@@ -202,20 +154,23 @@
     $('#q-counter').textContent = `${number}/${total}`;
     $('#q-pill').textContent = `Question ${number}`;
     $('#q-text').textContent = q.q;
+    const max = maxPicksFor(q);
+    $('#q-hint').textContent = q.hint || (max === 1 ? 'Pick 1' : max === 2 ? 'Pick 1 or 2' : 'Pick all that apply');
+    $('#q-answers').classList.toggle('is-many', q.answers.length > 4);
 
     renderProgress();
 
     const list = $('#q-answers');
     list.replaceChildren(
       ...q.answers.map((answer, i) => {
-        const letter = el('span', { className: 'answer-letter' }, 'ABCD'[i]);
+        const letter = el('span', { className: 'answer-letter' }, LETTERS[i]);
         const btn = el('button', { className: 'answer', type: 'button' }, letter, el('span', {}, answer.text));
         btn.dataset.index = i;
         btn.addEventListener('click', () => toggleAnswer(i));
         return btn;
       })
     );
-    $('#q-next').textContent = number === total ? 'See my twin' : 'Next';
+    $('#q-next').textContent = number === total ? (state.kind === 'movie' ? 'Find my movie' : 'See my twin') : 'Next';
     updateSelection();
 
     // Replay the slide-in animation
@@ -248,15 +203,21 @@
     );
   }
 
-  /** Tap = select, tap again = deselect, a 3rd pick replaces the oldest one. */
+  /**
+   * Tap = select, tap again = deselect. One pick too many replaces the oldest one.
+   * An "exclusive" answer (like "Doesn't matter") clears the others, and the other way round.
+   */
   function toggleAnswer(i) {
+    const q = currentMode().questions[state.index];
     const picks = picksFor(state.index);
     const at = picks.indexOf(i);
     if (at > -1) {
       picks.splice(at, 1);
     } else {
+      const exclusive = (j) => Boolean(q.answers[j].exclusive);
+      for (let k = picks.length - 1; k >= 0; k--) if (exclusive(i) || exclusive(picks[k])) picks.splice(k, 1);
       picks.push(i);
-      if (picks.length > MAX_PICKS) picks.shift();
+      if (picks.length > maxPicksFor(q)) picks.shift();
     }
     updateSelection();
   }
@@ -269,7 +230,7 @@
       const on = picks.includes(i);
       btn.classList.toggle('is-picked', on);
       btn.setAttribute('aria-pressed', on);
-      btn.querySelector('.answer-letter').replaceChildren(on ? icon(ICON_CHECK) : 'ABCD'[i]);
+      btn.querySelector('.answer-letter').replaceChildren(on ? icon(ICON_CHECK) : LETTERS[i]);
     });
     $('#q-next').disabled = picks.length === 0;
     renderProgress();
@@ -294,7 +255,7 @@
 
   function goBack() {
     if (state.index === 0) {
-      show('mode');
+      show(state.kind === 'movie' ? 'start' : 'mode');
       return;
     }
     goTo(state.index - 1); // your old picks are still there, ready to change
@@ -305,14 +266,18 @@
     goTo(j);
   }
 
-  function startMode(modeKey) {
-    if (!state.modes[modeKey] || !state.songs.length) return; // data not loaded yet
+  function startMode(modeKey, kind = 'song') {
+    const ready = kind === 'movie' ? state.movies.length : state.songs.length;
+    if (!modesOf(kind)[modeKey] || !ready) return; // data not loaded yet
+    state.kind = kind;
     state.mode = modeKey;
     state.answers = [];
     state.index = 0;
     state.reached = 0;
     state.winner = null;
     state.pool = [];
+    state.poolIndex = 0;
+    state.filterInfo = null;
     state.why = '';
     leaveFriendView();
     renderQuestion();
@@ -321,13 +286,12 @@
 
   // ---------- Result ----------
   function finish() {
+    if (state.kind === 'movie') { finishMovie(); return; }
     const traits = computeTraits();
     const picks = pickedAnswers();
     const ranking = rankSongs(traits, playerThemes(picks));
     // skip songs you already got this session (unless you've somehow seen them all)
-    const seen = new Set(seenSongs());
-    const fresh = ranking.filter((r) => !seen.has(r.song.id));
-    state.pool = (fresh.length ? fresh : ranking).slice(0, PICK_FROM_TOP);
+    state.pool = E.topPool(ranking, PICK_FROM_TOP, seenSongs()).map((r) => ({ ...r, song: r.item }));
     const choice = state.pool[Math.floor(Math.random() * state.pool.length)];
     state.winner = choice.song;
     markSeen(choice.song.id);
@@ -362,7 +326,7 @@
     // start drawing the share picture right away, so it's ready when Share is tapped
     // (phones only allow sharing straight after a tap, there's no time to wait)
     const why = state.why || writeWhy(song, []);
-    state.card = state.friendView || !window.SongTwinCard ? null : window.SongTwinCard.draw({ ...song, why }, 'My song twin');
+    state.card = state.friendView ? null : drawCard(song);
     $('#r-title').textContent = song.title;
     $('#r-artist').textContent = song.artist;
     $('#r-why').textContent = why;
@@ -393,6 +357,105 @@
     $('#r-lyrics').setAttribute('aria-label', `Lyrics for ${song.title} on Genius (opens in a new tab)`);
   }
 
+  // ---------- Movies ----------
+  /** Filter, score, pick: the filters first, then the same engine as songs. */
+  function rankMovies(answers = state.answers) {
+    const questions = questionsOf('tonight', 'movie');
+    const info = MM.filterMovies(state.movies, questions, answers);
+    const picks = E.pickedAnswers(questions, answers);
+    const traits = E.computeTraits(questions, answers);
+    const ranking = E.rankItems(info.list, traits, E.playerThemes(picks), THEME_BONUS);
+    return { info, picks, traits, ranking };
+  }
+
+  function finishMovie() {
+    const { info, picks, ranking } = rankMovies();
+    state.filterInfo = info;
+    state.pool = E.topPool(ranking, PICK_FROM_TOP, seenSongs(SEEN_MOVIES_KEY));
+    state.poolIndex = Math.floor(Math.random() * state.pool.length);
+    showPoolMovie(picks);
+  }
+
+  function showPoolMovie(picks = pickedAnswers()) {
+    const choice = state.pool[state.poolIndex];
+    if (!choice) return;
+    state.winner = choice.item;
+    markSeen(choice.item.id, SEEN_MOVIES_KEY);
+    state.why = MM.writeWhy({ movie: choice.item, picks, themeInfo: state.themes });
+    renderMovie(choice.item);
+    show('movie');
+  }
+
+  /** "Show me another": the next one of your top 5 (round and round). */
+  function anotherMovie() {
+    if (!state.pool.length) return;
+    state.poolIndex = (state.poolIndex + 1) % state.pool.length;
+    showPoolMovie();
+  }
+
+  const movieMeta = (m) => [m.year, MM.runtimeText(m.runtime), (m.genres || []).slice(0, 3).join(', ')].filter(Boolean).join(' · ');
+
+  /** A coloured stand-in poster, for when the real one can't load. */
+  function fallbackPoster(movie) {
+    const box = el('div', { className: 'cover-fallback' }, icon(ICON_FILM), el('strong', {}, movie.title));
+    box.style.background = `linear-gradient(160deg, #FFE15A 0%, #FFE15A 58%, #FF5FA2 58%, #FF5FA2 100%)`;
+    return box;
+  }
+
+  function renderMovie(movie) {
+    $('#m-label').textContent = state.friendView ? "A friend's movie for tonight" : currentMode().resultLabel;
+    $('#m-title').textContent = movie.title;
+    $('#m-meta').textContent = movieMeta(movie);
+    $('#m-tags').replaceChildren(...(movie.tags || []).map((t) => el('li', {}, t)));
+    $('#m-why').textContent = state.why;
+
+    const notes = state.friendView ? [] : state.filterInfo?.notes || [];
+    $('#m-note').hidden = !notes.length;
+    $('#m-note').textContent = notes.join(' ');
+
+    const where = $('#m-where');
+    if (movie.streaming.length) {
+      where.replaceChildren(...movie.streaming.map((s) => el('li', {}, s === 'Pathé Thuis' ? 'Pathé Thuis (rent)' : s)));
+    } else {
+      where.replaceChildren(el('li', { className: 'is-none' }, 'Not streaming right now'));
+    }
+
+    const poster = $('#m-poster');
+    if (movie.posterUrl) {
+      const img = el('img', { src: movie.posterUrl, alt: `Poster of ${movie.title}`, width: 500, height: 750 });
+      img.crossOrigin = 'anonymous';
+      img.addEventListener('error', () => {
+        if (img.crossOrigin) { img.removeAttribute('crossorigin'); img.src = movie.posterUrl; return; }
+        poster.replaceChildren(fallbackPoster(movie));
+      });
+      poster.replaceChildren(img);
+    } else {
+      poster.replaceChildren(fallbackPoster(movie));
+    }
+
+    $('#m-share').hidden = state.friendView;
+    $('#m-another').hidden = state.friendView || state.pool.length < 2;
+    $('#m-again').hidden = state.friendView;
+    $('#m-copy').hidden = state.friendView;
+    $('#m-own').hidden = !state.friendView;
+    state.card = state.friendView ? null : drawCard(movie);
+  }
+
+  /** The share picture: the same card system as songs, with a poster instead of a cover. */
+  function drawCard(item) {
+    if (!window.SongTwinCard) return null;
+    if (state.kind === 'movie') {
+      return window.SongTwinCard.draw({
+        title: item.title, subtitle: movieMeta(item), tags: item.tags, why: state.why,
+        imageUrl: item.posterUrl, shape: 'poster', whyTitle: 'Why tonight', footer: 'Find your movie for tonight',
+      }, 'Watch this tonight');
+    }
+    return window.SongTwinCard.draw({
+      title: item.title, subtitle: item.artist, tags: item.tags, why: state.why || writeWhy(item, []),
+      imageUrl: item.artworkUrl, shape: 'square', whyTitle: "Why it's you", footer: 'Find your song twin',
+    }, 'My song twin');
+  }
+
   // ---------- Share ----------
   // Before: Share sent location.origin + location.pathname, which is just the homepage,
   // so friends only saw the start screen. Now Share sends a PICTURE of your result,
@@ -404,19 +467,29 @@
    * "Why it's you" text). Each letter is a number 1-15: A=1, B=2, C=4, D=8, added up.
    */
   function resultUrl(song = state.winner) {
+    const base = `${location.origin}${location.pathname}`;
+    if (state.kind === 'movie') {
+      // movies have up to 7 answers per question: 2 letters per question
+      const a = state.answers.map((picks) => (picks || []).reduce((n, i) => n | (1 << i), 0).toString(16).padStart(2, '0')).join('');
+      return `${base}?movie=${encodeURIComponent(song.id)}&a=${a}`;
+    }
     const a = state.answers.map((picks) => (picks || []).reduce((n, i) => n | (1 << i), 0).toString(16)).join('');
-    return `${location.origin}${location.pathname}?r=${encodeURIComponent(song.id)}&m=${encodeURIComponent(state.mode)}&a=${a}`;
+    return `${base}?r=${encodeURIComponent(song.id)}&m=${encodeURIComponent(state.mode)}&a=${a}`;
   }
 
   /** Turn the a=... code back into picks per question. Bad codes give no picks. */
-  function decodeAnswers(code, mode) {
-    const questions = state.modes[mode]?.questions || [];
-    if (!code || !/^[0-9a-f]+$/.test(code) || code.length !== questions.length) return [];
-    return [...code].map((ch) => [0, 1, 2, 3].filter((i) => parseInt(ch, 16) & (1 << i)));
+  function decodeAnswers(code, mode, kind = 'song') {
+    const questions = questionsOf(mode, kind);
+    const width = kind === 'movie' ? 2 : 1;
+    if (!code || !/^[0-9a-f]+$/.test(code) || code.length !== questions.length * width) return [];
+    return questions.map((q, qi) => {
+      const n = parseInt(code.slice(qi * width, qi * width + width), 16);
+      return q.answers.map((_, i) => i).filter((i) => n & (1 << i));
+    });
   }
 
   function fileName(song) {
-    const slug = `${song.title}-${song.artist}`.toLowerCase().normalize('NFKD')
+    const slug = `${song.title}-${song.artist || song.year}`.toLowerCase().normalize('NFKD')
       .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
     return `songtwin-${slug || 'result'}.png`;
   }
@@ -433,13 +506,15 @@
   async function share() {
     const song = state.winner;
     if (!song) return;
-    const button = $('#r-share');
+    const button = state.kind === 'movie' ? $('#m-share') : $('#r-share');
     button.disabled = true;
     try {
-      if (!state.card && window.SongTwinCard) state.card = window.SongTwinCard.draw({ ...song, why: state.why }, 'My song twin');
+      if (!state.card) state.card = drawCard(song);
       const { blob } = await state.card;
       const file = new File([blob], fileName(song), { type: 'image/png' });
-      const text = `My song twin is ${song.title} by ${song.artist}`;
+      const text = state.kind === 'movie'
+        ? `Watching ${song.title} (${song.year}) tonight`
+        : `My song twin is ${song.title} by ${song.artist}`;
 
       // Phones (and Safari on Mac) can share files. Most desktop browsers can't.
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
@@ -471,9 +546,11 @@
   /** If the page was opened with a result link, show that result card. */
   function openSharedResult() {
     const params = new URLSearchParams(location.search);
+    if (params.get('movie')) return openSharedMovie(params);
     const song = state.songs.find((s) => s.id === params.get('r'));
     const mode = params.get('m');
     if (!song || !state.modes[mode]) return false;
+    state.kind = 'song';
     state.mode = mode;
     state.winner = song;
     state.friendView = true;
@@ -481,6 +558,22 @@
     state.why = writeWhy(song, pickedAnswers(mode, answers.length, answers));
     renderResult(song);
     show('result');
+    return true;
+  }
+
+  /** ?movie=<id>&a=<answers>: show a friend's movie (with their "Why tonight" if the answers are in the link). */
+  function openSharedMovie(params) {
+    const movie = state.movies.find((m) => m.id === params.get('movie'));
+    if (!movie) return false;
+    state.kind = 'movie';
+    state.mode = 'tonight';
+    state.winner = movie;
+    state.friendView = true;
+    state.pool = [];
+    const answers = decodeAnswers(params.get('a'), 'tonight', 'movie');
+    state.why = MM.writeWhy({ movie, picks: pickedAnswers('tonight', answers.length, answers, 'movie'), themeInfo: state.themes });
+    renderMovie(movie);
+    show('movie');
     return true;
   }
 
@@ -492,6 +585,7 @@
     params.delete('r');
     params.delete('m');
     params.delete('a');
+    params.delete('movie');
     const query = params.toString();
     history.replaceState(null, '', location.pathname + (query ? `?${query}` : ''));
   }
@@ -550,15 +644,20 @@
     if (!debugBody) setupDebug();
 
     if (!state.mode) {
-      debugBody.replaceChildren(el('p', { className: 'debug-note' }, 'Pick a mode to start scoring.'));
+      debugBody.replaceChildren(el('p', { className: 'debug-note' }, 'Pick songs or movies to start scoring.'));
       return;
     }
 
+    const isMovie = state.kind === 'movie';
     const traits = computeTraits();
     const themeCounts = playerThemes(pickedAnswers());
-    const ranking = rankSongs(traits, themeCounts).slice(0, PICK_FROM_TOP);
-    const poolIds = new Set(state.pool.map((r) => r.song.id));
-    const onResult = !$('#screen-result').hidden && state.winner;
+    // movies: the filters only use questions you've passed, just like the traits
+    const movieInfo = isMovie ? MM.filterMovies(state.movies, currentMode().questions, state.answers.slice(0, state.index)) : null;
+    const ranking = (isMovie
+      ? E.rankItems(movieInfo.list, traits, themeCounts, THEME_BONUS)
+      : rankSongs(traits, themeCounts)).slice(0, PICK_FROM_TOP);
+    const poolIds = new Set(state.pool.map((r) => r.item.id));
+    const onResult = state.winner && (!$('#screen-result').hidden || !$('#screen-movie').hidden);
 
     const rows = TRAITS.map((t) => {
       const bar = el('div', { className: 'debug-bar' }, el('span'));
@@ -569,8 +668,11 @@
     // One line per question: which answers were picked and the averaged effect
     const questions = currentMode().questions;
     const answerLine = (qIndex, picked, status) => {
-      const letters = [...picked].sort((a, b) => a - b).map((i) => 'ABCD'[i]).join('+') || '–';
-      const eff = picked.length ? effectsText(averageEffects(questions[qIndex], picked)) : 'nothing picked yet';
+      const letters = [...picked].sort((a, b) => a - b).map((i) => LETTERS[i]).join('+') || '–';
+      const q = questions[qIndex];
+      const eff = !picked.length ? 'nothing picked yet'
+        : q.filter ? `filter ${q.filter}: ${picked.map((i) => q.answers[i].value).join(' + ')}${Object.keys(averageEffects(q, picked)).length ? ' · ' + effectsText(averageEffects(q, picked)) : ''}`
+          : effectsText(averageEffects(q, picked));
       const tag = status === 'live' ? ' (now)' : status === 'saved' ? ' (saved)' : '';
       return el('li', { className: `is-${status}` }, `Q${qIndex + 1}${tag} ${letters}: ${eff}`);
     };
@@ -590,13 +692,21 @@
     const items = ranking.map((r) => {
       const shared = r.shared.map((t) => `${t} ×${themeCounts[t]}`).join(', ') || 'no shared themes';
       const li = el('li', {},
-        `${r.song.title} – ${r.song.artist}`,
+        isMovie ? `${r.item.title} (${r.item.year}, ${r.item.runtime}m, ${r.item.ageNL || r.item.ageUS || '?'}${r.item.dark ? ', dark' : ''})` : `${r.item.title} – ${r.item.artist}`,
         el('br'),
         el('small', {}, `vibe ${fmt(r.d)} − ${THEME_BONUS}×${r.bonus} (${shared}) = ${fmt(r.score)}`));
-      if (onResult && poolIds.has(r.song.id)) li.classList.add('is-pool');
-      if (onResult && r.song.id === state.winner.id) li.classList.add('is-winner');
+      if (onResult && poolIds.has(r.item.id)) li.classList.add('is-pool');
+      if (onResult && r.item.id === state.winner.id) li.classList.add('is-winner');
       return li;
     });
+
+    const filterPart = !isMovie ? [] : [
+      el('hr'),
+      el('h4', {}, 'Filters'),
+      el('p', { className: 'debug-note' },
+        `${movieInfo.counts.all} movies → ${movieInfo.counts.base} after kids/dark rules (dark ${movieInfo.choices.allowDark ? 'allowed' : 'blocked'}) → ${movieInfo.counts.left} left.` +
+        (movieInfo.relaxed.length ? ` Loosened: ${movieInfo.relaxed.join(', ')}.` : '')),
+    ];
 
     debugBody.replaceChildren(
       el('h4', {}, `Traits · ${Math.min(state.index, questions.length)} counted`),
@@ -608,12 +718,13 @@
       el('hr'),
       el('h4', {}, 'Your themes'),
       el('p', { className: 'debug-note' }, themeLine),
+      ...filterPart,
       el('hr'),
       el('h4', {}, `Best ${PICK_FROM_TOP} scores`),
       el('ol', {}, ...items),
       el('p', { className: 'debug-note' },
         onResult
-          ? `Yellow = top ${PICK_FROM_TOP} pool (songs seen this session are skipped), pink = the random pick.`
+          ? `Yellow = top ${PICK_FROM_TOP} pool (${isMovie ? 'movies' : 'songs'} seen this session are skipped), pink = the ${isMovie ? 'one on screen' : 'random pick'}.`
           : `score = vibe distance − ${THEME_BONUS} per shared theme. Lowest wins.`)
     );
   }
@@ -626,12 +737,13 @@
   }
 
   function bindEvents() {
-    $('#btn-start').addEventListener('click', () => show('mode'));
+    $('#btn-songs').addEventListener('click', () => { state.kind = 'song'; show('mode'); });
+    $('#btn-movies').addEventListener('click', () => startMode('tonight', 'movie'));
     document.querySelectorAll('[data-action="home"]').forEach((b) =>
       b.addEventListener('click', () => { leaveFriendView(); state.mode = null; show('start'); })
     );
     document.querySelectorAll('[data-mode]').forEach((b) =>
-      b.addEventListener('click', () => startMode(b.dataset.mode))
+      b.addEventListener('click', () => startMode(b.dataset.mode, 'song'))
     );
     $('#q-back').addEventListener('click', goBack);
     $('#q-next').addEventListener('click', goNext);
@@ -639,26 +751,35 @@
     $('#r-copy').addEventListener('click', copyLink);
     $('#r-own').addEventListener('click', () => { leaveFriendView(); state.mode = null; show('mode'); });
     $('#r-again').addEventListener('click', () => { state.mode = null; show('mode'); });
+    $('#m-share').addEventListener('click', share);
+    $('#m-copy').addEventListener('click', copyLink);
+    $('#m-another').addEventListener('click', anotherMovie);
+    $('#m-again').addEventListener('click', () => startMode('tonight', 'movie'));
+    $('#m-own').addEventListener('click', () => { leaveFriendView(); startMode('tonight', 'movie'); });
   }
 
   async function init() {
     bindEvents();
     try {
-      const [songs, modes, themes] = await Promise.all([
+      const [songs, modes, themes, movies, movieModes] = await Promise.all([
         loadJSON('data/songs.json'),
         loadJSON('data/questions.json'),
         loadJSON('data/themes.json'),
+        loadJSON('data/movies.json'),
+        loadJSON('data/movie-questions.json'),
       ]);
       state.themes = Object.fromEntries(themes.themes.map((t) => [t.id, t]));
       state.songs = songs.filter((s) => s.traits); // skip songs that aren't scored yet
       state.modes = modes;
+      state.movies = movies.filter((m) => m.traits);
+      state.movieModes = { tonight: movieModes.tonight };
       openSharedResult();
       updateDebug();
     } catch (err) {
       console.error(err);
       $('#error-text').textContent = location.protocol === 'file:'
         ? 'Open this app through a local server, not by double-clicking the file. See README.md.'
-        : 'The song list could not be loaded. Try refreshing.';
+        : 'The song and movie lists could not be loaded. Try refreshing.';
       show('error');
     }
   }

@@ -4,7 +4,9 @@
  * Checks whether the quiz is fair: does every song have a chance to win?
  *
  * Run it from the project folder:  node scripts/check-balance.js
- * Options:  --players 20000   how many fake players per mode (default 100000)
+ * Options:  --songs           only check the songs
+ *           --movies          only check the movies
+ *           --players 20000   how many fake players per mode (default 100000)
  *           --two 0.4         chance a player picks 2 answers instead of 1 (default 0.4)
  *           --seed 42         same seed = same results every run
  *           --bonus 3         theme bonus to test (default: THEME_BONUS from app.js)
@@ -19,6 +21,10 @@
  *   4. win share per genre and per decade (vs. their share of the catalog)
  *   4b. win share per number of themes a song has, and per theme
  *   5. suggestions for fixes
+ * And for MOVIES (same engine, plus the filters):
+ *   6. movies that never win (dark ones only win when players ask for scary or intense)
+ *   7. win share per genre group and per decade
+ *   8. how often the filters leave fewer than 5 movies, and what had to be loosened
  */
 'use strict';
 
@@ -329,10 +335,139 @@ function report(modeKey) {
   return { never: never.length, rare: rare.length, often: often.length, winnersCount, shared: sharedWins / PLAYERS, genres: badGenres.length, decades: badDecades.length, themeCounts: badCounts.length, themes: themeRows.filter((x) => x.flag).length };
 }
 
-const summary = Object.keys(modes).map((m) => ({ mode: m, ...report(m) }));
+// ---------- movies ----------
+// Uses the app's own code (engine.js + movie-match.js), so the check can't drift from the app.
+function movieReport() {
+  const E = require(path.join(ROOT, 'engine.js'));
+  const MM = require(path.join(ROOT, 'movie-match.js'));
+  const movies = require(path.join(ROOT, 'data', 'movies.json')).filter((m) => m.traits);
+  const { questions, name } = require(path.join(ROOT, 'data', 'movie-questions.json')).tonight;
+  const players = arg('--players', 100000);
+  const random = makeRandom(SEED);
+  const index = new Map(movies.map((m, i) => [m.id, i]));
+  const wins = new Array(movies.length).fill(0);
+  let short = 0; let stillShort = 0; let darkAllowed = 0;
+  const relaxedBy = { apps: 0, time: 0, subtitles: 0 };
+  const shortBy = {};
+
+  /** A random player: 1 or 2 answers (or what the question allows; "pick all" = 1 to 3 apps). */
+  function answer(q) {
+    const n = q.answers.length;
+    const max = q.maxPicks || 2;
+    if (max === 1) return [Math.floor(random() * n)];
+    const want = max > 2 ? 1 + Math.floor(random() * 3) : random() < TWO_PICK_CHANCE ? 2 : 1;
+    const picks = [];
+    while (picks.length < Math.min(want, n)) {
+      const i = Math.floor(random() * n);
+      if (picks.includes(i)) continue;
+      if (q.answers[i].exclusive) return [i];
+      picks.push(i);
+    }
+    return picks;
+  }
+
+  for (let p = 0; p < players; p++) {
+    const answers = questions.map(answer);
+    const info = MM.filterMovies(movies, questions, answers);
+    if (info.choices.allowDark) darkAllowed++;
+    if (info.relaxed.length) {
+      short++;
+      for (const k of info.relaxed) relaxedBy[k]++;
+      const key = `${info.choices.audience} + ${info.choices.time.join('/')}${info.choices.subtitles === 'no' ? ' + no subs' : ''}`;
+      shortBy[key] = (shortBy[key] || 0) + 1;
+    }
+    if (info.list.length < MM.MIN_LEFT) stillShort++;
+    if (!info.list.length) continue;
+    const traits = E.computeTraits(questions, answers);
+    const themeCounts = E.playerThemes(E.pickedAnswers(questions, answers));
+    // best 5 in one walk (same result as the app's full sort)
+    const pool = [];
+    for (const m of info.list) {
+      let bonus = 0;
+      for (const t of m.themes) bonus += themeCounts[t] || 0;
+      const d = E.distance(traits, m.traits);
+      const score = d - THEME_BONUS * bonus;
+      if (pool.length < PICK_FROM_TOP || score < pool[pool.length - 1].score || (score === pool[pool.length - 1].score && d < pool[pool.length - 1].d)) {
+        pool.push({ m, score, d });
+        pool.sort((x, y) => x.score - y.score || x.d - y.d);
+        if (pool.length > PICK_FROM_TOP) pool.pop();
+      }
+    }
+    wins[index.get(pool[Math.floor(random() * pool.length)].m.id)]++;
+  }
+
+  const total = wins.reduce((a, b) => a + b, 0);
+  const fair = total / movies.length;
+  const finals = Object.fromEntries(TRAITS.map((t) => [t, []]));
+  const r2 = makeRandom(SEED + 1);
+  for (let p = 0; p < 5000; p++) {
+    const tr = E.computeTraits(questions, questions.map((q) => [Math.floor(r2() * q.answers.length)]));
+    for (const t of TRAITS) finals[t].push(tr[t]);
+  }
+  console.log(`\n${'='.repeat(70)}\nMOVIES: ${name}  (${players} random players, ${questions.length} questions, ${movies.length} movies)`);
+  console.log(`Dark movies (${movies.filter((m) => m.dark).length}) are only allowed for the ${pct(darkAllowed, players)} of players who picked scary or intense.`);
+
+  console.log('\nTRAITS  (where random players end up vs. the movies)');
+  for (const t of TRAITS) {
+    console.log(`   ${pad(t, 10)} players ${mean(finals[t]).toFixed(1)} ± ${stdev(finals[t]).toFixed(1)}   movies ${mean(movies.map((m) => m.traits[t])).toFixed(1)} ± ${stdev(movies.map((m) => m.traits[t])).toFixed(1)}`);
+  }
+  console.log();
+  const winners = wins.filter((w) => w > 0).length;
+  const order = wins.map((w, i) => ({ w, m: movies[i] })).sort((a, b) => a.w - b.w);
+  const never = order.filter((x) => x.w === 0);
+  const often = order.filter((x) => x.w > fair * OFTEN_FACTOR).reverse();
+  console.log(`Movies that won at least once: ${winners}/${movies.length} (${pct(winners, movies.length)})`);
+  console.log(`Never win: ${never.length} (of which dark: ${never.filter((x) => x.m.dark).length})   Too often (> ${Math.floor(fair * OFTEN_FACTOR)}): ${often.length}\n`);
+  const mlabel = (m) => `${m.title} (${m.year}, ${m.group}${m.dark ? ', dark' : ''})`;
+  if (never.length) {
+    console.log('NEVER WIN  (traits E H S N D, movie)');
+    for (const x of never.slice(0, 40)) console.log(`          ${pad(traitStr(x.m.traits), 22)} ${mlabel(x.m)}`);
+    if (never.length > 40) console.log(`   ... and ${never.length - 40} more`);
+    console.log();
+  }
+  if (often.length) {
+    console.log('WIN WAY TOO OFTEN');
+    for (const x of often.slice(0, 15)) console.log(`   ${lpad(x.w, 5)}  ${pad(traitStr(x.m.traits), 22)} ${mlabel(x.m)}`);
+    console.log();
+  }
+
+  const table = (title, keyOf) => {
+    const rows = {};
+    movies.forEach((m, i) => { const k = keyOf(m); rows[k] = rows[k] || { n: 0, w: 0 }; rows[k].n++; rows[k].w += wins[i]; });
+    const list = Object.entries(rows).map(([k, r]) => ({ k, ...r, ratio: (r.w / total) / (r.n / movies.length) })).sort((a, b) => b.ratio - a.ratio);
+    console.log(`${title}  (catalog share → win share, ratio 1.00 = fair)`);
+    for (const r of list) {
+      const flag = r.n < MIN_GROUP ? '  (too few to judge)' : r.ratio > OVER_SHARE ? '  <-- wins too often' : r.ratio < UNDER_SHARE ? '  <-- wins too rarely' : '';
+      console.log(`   ${pad(r.k, 14)}${lpad(r.n, 5)} movies ${lpad(pct(r.n, movies.length), 7)} → ${lpad(pct(r.w, total), 7)}   ${r.ratio.toFixed(2)}${flag}`);
+    }
+    console.log();
+    return list.filter((r) => r.n >= MIN_GROUP && (r.ratio > OVER_SHARE || r.ratio < UNDER_SHARE)).length;
+  };
+  const genresOff = table('WIN SHARE PER GENRE', (m) => m.group);
+  const decadesOff = table('WIN SHARE PER DECADE', (m) => `${Math.floor(m.year / 10) * 10}s`);
+
+  console.log('FILTERS');
+  console.log(`   Players whose filters left fewer than ${MM.MIN_LEFT} movies: ${pct(short, players)}`);
+  for (const [k, n] of Object.entries(relaxedBy)) console.log(`      loosened ${pad(k, 10)} ${pct(n, players)} of all players`);
+  console.log(`   Still fewer than ${MM.MIN_LEFT} after loosening: ${pct(stillShort, players)}`);
+  const worst = Object.entries(shortBy).sort((a, b) => b[1] - a[1]).slice(0, 6);
+  if (worst.length) {
+    console.log('   Most common combos that needed loosening (who + time):');
+    for (const [k, n] of worst) console.log(`      ${pad(k, 34)} ${pct(n, players)}`);
+  }
+  return { winners, total: movies.length, never: never.length, often: often.length, genresOff, decadesOff, short: short / players, stillShort: stillShort / players };
+}
+
+const only = process.argv.includes('--movies') ? 'movies' : process.argv.includes('--songs') ? 'songs' : 'both';
+const summary = only === 'movies' ? [] : Object.keys(modes).map((m) => ({ mode: m, ...report(m) }));
+const movieSummary = only === 'songs' ? null : movieReport();
 console.log(`\n${'='.repeat(70)}\nSUMMARY`);
 for (const s of summary) {
   console.log(`   ${pad(s.mode, 12)} winners ${s.winnersCount}/${songs.length}   theme match ${(s.shared * 100).toFixed(0)}%   never ${s.never}   almost never ${s.rare}   too often ${s.often}   genres off ${s.genres}   decades off ${s.decades}   theme-count groups off ${s.themeCounts}   themes off ${s.themes}`);
+}
+if (movieSummary) {
+  const m = movieSummary;
+  console.log(`   ${pad('movies', 12)} winners ${m.winners}/${m.total}   never ${m.never}   too often ${m.often}   genres off ${m.genresOff}   decades off ${m.decadesOff}   filters too tight ${(m.short * 100).toFixed(1)}% (still short after loosening ${(m.stillShort * 100).toFixed(1)}%)`);
 }
 console.log('\nNote: random players answer without a personality, so they cluster in the middle.');
 console.log('Real players answer more consistently and reach the edges more often.');
