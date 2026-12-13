@@ -11,3 +11,6 @@ Thumbs.db
 .vscode/
 .idea/
 *.swp
+
+# Secrets: your TMDB token lives here and must never be committed
+.env

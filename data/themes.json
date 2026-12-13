@@ -17,6 +17,7 @@
     {"id": "doing-nothing", "label": "Doing nothing", "phrase": "doing nothing at all"},
     {"id": "city", "label": "City life", "phrase": "city life"},
     {"id": "nature", "label": "Nature", "phrase": "nature"},
+    {"id": "cooking", "label": "Cooking", "phrase": "cooking"},
     {"id": "food", "label": "Food", "phrase": "food"},
     {"id": "friendship", "label": "Friendship", "phrase": "friendship"},
     {"id": "starting-over", "label": "Starting over", "phrase": "fresh starts"},
